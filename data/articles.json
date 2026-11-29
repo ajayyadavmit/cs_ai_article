@@ -11,8 +11,8 @@
     "affiliations": "Osias Educational Foundation Inc., Philippines",
     "score": 14,
     "categories": [
-      "Student Activities and Assessment",
-      "Digital Pedagogy"
+      "Digital Pedagogy",
+      "Student Activities and Assessment"
     ],
     "region": "Global",
     "country": "",
@@ -73,6 +73,30 @@
     "collected_at": "2026-11-29"
   },
   {
+    "title": "Cultural Values and Bullying Behavior Among Junior High School Students: a Comparative Study of Two Schools in Indonesia and Thailand",
+    "url": "https://doi.org/10.17977/um065.v7.i6.2027.16",
+    "rss_url": "https://doi.org/10.17977/um065.v7.i6.2027.16",
+    "publisher": "Jurnal Pembelajaran, Bimbingan, dan Pengelolaan Pendidikan",
+    "author": "Shitarani Dewi, Dini Rakhmawati",
+    "published": "2026-11-29",
+    "year": "2026",
+    "description": "Background of study: Bullying among early adolescents is a cross-national educational problem, while cultural values and norms are thought to shape how students interpret and respond to harmful behavior. Cross-cultural quantitative evidence on junior high school students remains limited.\r\n\r\n\r\nAims and scope of paper: This study aimed to examine the relationship between Javanese cultural values and bullying among students of SMP Islam Nudia Semarang, to examine the relationship between Thai cultural values and bullying among students of Songsermsasana School Thailand, and to compare bullying between two groups.\r\n\r\n\r\nMethods: A quantitative ex post facto approach with correlational and comparative designs was applied to 56 students (28 per school), selected through convenience sampling in Semarang and total sampling in Thailand. Data were collected using a four-point Likert-scale questionnaire and analyzed with Pearson Product Momentcorrelation and the Independent Samples T-Test in SPSS.\r\n\r\n\r\nResult: Both Javanese cultural values (r = -0.531; p = 0.004) and Thai cultural values (r = -0.680; p = 0.000) were significantly and negatively related to bullying behavior. Bullying scores amo",
+    "affiliations": "",
+    "score": 11,
+    "categories": [
+      "Student Activities and Assessment"
+    ],
+    "region": "Global",
+    "country": "",
+    "location_basis": "unknown",
+    "source": "Crossref",
+    "content_type": "Research paper",
+    "summary": "",
+    "summary_status": "not_requested",
+    "first_seen": "2026-11-29",
+    "collected_at": "2026-11-29"
+  },
+  {
     "title": "EMOTIONAL INTELLIGENCE AS A CRITERION OF A CHILD’S PSYCHOLOGICAL READINESS FOR SCHOOL EDUCATION",
     "url": "https://doi.org/10.25807/22224378_2026_10_217",
     "rss_url": "https://doi.org/10.25807/22224378_2026_10_217",
@@ -85,6 +109,31 @@
     "score": 10,
     "categories": [
       "Student Activities and Assessment"
+    ],
+    "region": "Global",
+    "country": "",
+    "location_basis": "unknown",
+    "source": "Crossref",
+    "content_type": "Research paper",
+    "summary": "",
+    "summary_status": "not_requested",
+    "first_seen": "2026-11-29",
+    "collected_at": "2026-11-29"
+  },
+  {
+    "title": "AI-Based Online Examination Proctoring Using Computer Vision and Behavioural Monitoring",
+    "url": "https://doi.org/10.55041/isjem08778",
+    "rss_url": "https://doi.org/10.55041/isjem08778",
+    "publisher": "International Scientific Journal of Engineering and Management",
+    "author": "Dr. Tabasum Guledgudd, Ms. Impana M",
+    "published": "2026-11-29",
+    "year": "2026",
+    "description": "Online examinations have become increasingly common in educational institutions because they allow students to attend tests from different locations. However, maintaining fairness and preventing examination malpractice in a remote environment remains a challenge [4], [13], [16]. This paper presents an AI-Powered Online Proctoring System developed to improve the monitoring and security of online examinations. The system combines web technologies, artificial intelligence and computer vision to monitor student activities during examinations [2], [5], [27]. It uses a webcam to capture the student's presence and processes video frames using OpenCV and MediaPipe. The system monitors activities such as multiple faces appearing in the camera, the absence of a face, and unusual head movements [6], [14], [30], [36]. It also maintains monitoring information such as distractions, device detection, mouse-out events and tab switches [19], [20], [29], [33]. The developed application provides separate interfaces for students and administrators. Students can log in, attend examinations, answer questions and submit their responses through the online platform. Administrators can create examinations, ",
+    "affiliations": "Department of Computer Science and Engineering  Navkis  College of Engineering,  Hassan. Department of Computer Science and Engineering  Navkis  College of Engineering,  Hassan. Department of Computer Science and Engineering  Navkis  College of Engineering,  Hassan. Department of Computer Science and Engineering  Navkis  College of Engineering,  Hassan. Department of Computer Science and Engineering  Navkis  College of Engineering,  Hassan.",
+    "score": 10,
+    "categories": [
+      "Student Activities and Assessment",
+      "AI in Education"
     ],
     "region": "Global",
     "country": "",
@@ -1627,54 +1676,6 @@
     "description": "How AI use relates to character-related judgments in madrasah education remains uncertain, particularly when learning and character are rated by the same teachers. This cross-sectional online survey analysed responses from 605 Indonesian madrasah teachers (RA–MI, n = 441; MTs–MA, n = 164) using confirmatory factor analysis and multi-group structural equation modelling. A correlated three-factor model (AI Use, Learning Perception, and Character Perception) fit better than simpler alternatives and met the tested measurement-invariance criteria. AI Use was positively associated with Learning Perception, and Learning Perception with Character Perception, whereas the direct AI Use–Character Perception paths were not statistically significant. Standardized indirect effects were 0.659 (95% bootstrap CI 0.560–0.767) for RA–MI and 0.696 (0.521–0.892) for MTs–MA. Their contrast was not statistically significant (standardized difference -0.037, CI -0.265 to 0.168), which does not establish group equivalence. Ordinal HTMT for Learning–Character was 0.930 (95% CI 0.903–0.954), indicating limited discriminant separation despite better comparative fit. Strict response-quality screening retained p",
     "affiliations": "",
     "score": 9,
-    "categories": [
-      "AI in Education"
-    ],
-    "region": "Global",
-    "country": "",
-    "location_basis": "unknown",
-    "source": "Crossref",
-    "content_type": "Research paper",
-    "summary": "",
-    "summary_status": "not_requested",
-    "first_seen": "2026-11-26",
-    "collected_at": "2026-11-29"
-  },
-  {
-    "title": "Using Generative AI to Promote Mathematical Reasoning in Classrooms",
-    "url": "https://doi.org/10.1007/s40751-026-00206-2",
-    "rss_url": "https://doi.org/10.1007/s40751-026-00206-2",
-    "publisher": "Digital Experiences in Mathematics Education",
-    "author": "Tiffany J. LaCroix, John K. Lannin",
-    "published": "2026-11-26",
-    "year": "2026",
-    "description": "",
-    "affiliations": "",
-    "score": 9,
-    "categories": [
-      "AI in Education"
-    ],
-    "region": "Global",
-    "country": "",
-    "location_basis": "unknown",
-    "source": "Crossref",
-    "content_type": "Research paper",
-    "summary": "",
-    "summary_status": "not_requested",
-    "first_seen": "2026-11-26",
-    "collected_at": "2026-11-29"
-  },
-  {
-    "title": "STUDENT EXPERIENCE OF AI IN LAW ASSESSMENT: AN EXPLORATORY STUDY",
-    "url": "https://doi.org/10.53300/001c.175830",
-    "rss_url": "https://doi.org/10.53300/001c.175830",
-    "publisher": "Legal Education Review",
-    "author": "Benedict Sheehy, Juan Diaz-Granados",
-    "published": "2026-11-26",
-    "year": "2026",
-    "description": "Legal education faces particular challenges as a result of the wide dissemination of Generative Artificial Intelligence (GenAI). GenAI can produce outputs that appear to challenge the work of licensed lawyers. This challenge requires educators and students to be knowledgeable about the powers and limitations of GenAI. This article presents a study of student experimentation with GenAI aimed at developing that knowledge. The experiment incorporated GenAI’s drafting capabilities into an assessment item required in a core subject, Tort Law. The article presents the responses and reflections of the students on the GenAI exercise and provokes further thinking about student experience, uses of and potential with GenAI in legal education. It argues that the most promising pedagogical response is neither blanket prohibition nor uncritical adoption, but a structured use-and-critique model in which students engage directly with GenAI and then evaluate its adequacy against disciplinary and professional standards.",
-    "affiliations": "University of Canberra Australian Catholic University",
-    "score": 7,
     "categories": [
       "AI in Education"
     ],
