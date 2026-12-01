@@ -23,7 +23,7 @@
     "first_seen": "2026-12-01",
     "collected_at": "2026-12-01",
     "summary_error": "ValueError: The article text or RSS description is too short to summarize.",
-    "summarised_at": "2026-12-01T11:54:35.664964+00:00"
+    "summarised_at": "2026-12-01T12:21:39.201505+00:00"
   },
   {
     "title": "The academic cost of bullying: a multivariate examination of the mediating roles of physical activity and habits of mind",
@@ -52,10 +52,10 @@
   },
   {
     "title": "The academic cost of bullying: a multivariate examination of the mediating roles of physical activity and habits of mind",
-    "url": "https://doi.org/10.11591/ijere.v15i6.39526",
+    "url": "https://ijere.iaescore.com/index.php/IJERE/article/view/39526",
     "rss_url": "https://doi.org/10.11591/ijere.v15i6.39526",
     "publisher": "International Journal of Evaluation and Research in Education (IJERE)",
-    "author": "Ahmed K. Hassan, Mustafa S. Al hamad",
+    "author": "Ahmed K Hassan; Mustafa S Al hamad; Anwar Al-Nuaim",
     "published": "2026-12-01",
     "year": "2026",
     "description": "This study examines the associative pathways between bullying victimization and academic achievement with a particular focus on the mediating roles of physical activity (PA) and habits of mind (HoM) as potential protective resources that are modifiable. As the negative consequences of bullying have been increasingly documented, the interplay of behavioral and cognitive risk factors to academic resilience is still under-researched. A cross-sectional study was undertaken with 894 secondary school students (537 males, 357 females), who completed validated questionnaires for the bullying, PA international physical activity questionnaire-short form (IPAQ-SF), and HoM dimensions, as well as the official grade point average (GPA). Partial least squares-structural equation modeling (PLS-SEM) found that the factors of bullying were significantly associated with reduced PA (β=-0.58, p<0.001) and reduced engagement in HoM (β=-0.42, p<0.001). The PA was found to be a strong partial mediator, with about 41% of the variance in academic performance explained by PA (R2=0.41), while HoM had a statistically significant but weak mediating effect (R2=0.019). The sequential mediation pathway was not si",
@@ -69,10 +69,11 @@
     "location_basis": "unknown",
     "source": "Crossref",
     "content_type": "Research paper",
-    "summary": "",
-    "summary_status": "pending",
+    "summary": "Main idea: A cross-sectional study of 894 secondary school students used partial least squares-structural equation modeling to examine how physical activity and habits of mind mediate the relationship between bullying victimization and academic achievement.\n\nClassroom use: Educators can apply the study's insights to help design multi-component, school-based interventions that improve inclusive physical activity and cognitive-behavioral skills to counteract the negative academic effects of peer victimization.\n\nWhy it is useful: It provides empirical evidence for a 'dual-pathway resilience model' showing that physical activity acts as a strong partial mediator explaining about 41% of the variance in academic performance, while habits of mind serve as a weak mediator.\n\nProblem Identified: The interplay of behavioral and cognitive risk factors regarding academic resilience remains under-researched despite increasingly documented negative consequences of bullying.",
+    "summary_status": "ok",
     "first_seen": "2026-12-01",
-    "collected_at": "2026-12-01"
+    "collected_at": "2026-12-01",
+    "summarised_at": "2026-12-01T12:21:42.548202+00:00"
   },
   {
     "title": "Implementing Individual Point Rewards to Improve Students' Verbal Courage in Islamic Religious Education",
@@ -297,9 +298,9 @@
   },
   {
     "title": "AI, Robotics, Financial Literacy: UK Gives School Curriculum A 21st-Century Makeover - Times Now",
-    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOZkpMY2o5akZSMklNY2tPZDNuMnNRVGlxZkhqMGFycUdtTkZZSU4xZ014bWxlRklqdHdXOE9lM3FmUXRnOEhfRWdNWnNRWTdlLVBGQml0WDRhRUFxMHlFbWg1c1lDZnBIUldjUHU3NEJWNk5XS2M1UDQxOHBDVEtTQVVBX0dhSnlzbk1nS0JNYjVFUjU4cVB3VHVYMUxPeExZbTFpN2Jzek1Fam9EeEc0RnlUV1JfRkhxd0hhUExOck1nSGJTandLaElUZ2FHZk5DZmRDTNIB2gFBVV95cUxOZWhLaU5reEUwRWZRQXFRNmlXanE4YVl4bXFmWWVBeVZicGNVeEhEVWFLa0ZrNmtUSkVvNkZ5R1JLR2FJMnhlcDlBYkNlUTNrT2kxVEhzeE9XbVpmUkRaLXVvYjliSGRna19hTVV1dXBTbmlhOHdEX00wekR0UDI0YXNhOVc0YmU2R3NIYjFqNnZXQmlPRndjaGxCcTJZcEFDOEhNdzZQVkVCU1o1TnhfU2U4a2xnS0FSUWF0ZEVUc1Z0aFRVNnFqZGh4RVp3bG1SUE9aRmc0V3U3dw?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOZkpMY2o5akZSMklNY2tPZDNuMnNRVGlxZkhqMGFycUdtTkZZSU4xZ014bWxlRklqdHdXOE9lM3FmUXRnOEhfRWdNWnNRWTdlLVBGQml0WDRhRUFxMHlFbWg1c1lDZnBIUldjUHU3NEJWNk5XS2M1UDQxOHBDVEtTQVVBX0dhSnlzbk1nS0JNYjVFUjU4cVB3VHVYMUxPeExZbTFpN2Jzek1Fam9EeEc0RnlUV1JfRkhxd0hhUExOck1nSGJTandLaElUZ2FHZk5DZmRDTNIB2gFBVV95cUxOZWhLaU5reEUwRWZRQXFRNmlXanE4YVl4bXFmWWVBeVZicGNVeEhEVWFLa0ZrNmtUSkVvNkZ5R1JLR2FJMnhlcDlBYkNlUTNrT2kxVEhzeE9XbVpmUkRaLXVvYjliSGRna19hTVV1dXBTbmlhOHdEX00wekR0UDI0YXNhOVc0YmU2R3NIYjFqNnZXQmlPRndjaGxCcTJZcEFDOEhNdzZQVkVCU1o1TnhfU2U4a2xnS0FSUWF0ZEVUc1Z0aFRVNnFqZGh4RVp3bG1SUE9aRmc0V3U3dw?oc=5&hl=en-US&gl=US&ceid=US%3Aen",
     "rss_url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOZkpMY2o5akZSMklNY2tPZDNuMnNRVGlxZkhqMGFycUdtTkZZSU4xZ014bWxlRklqdHdXOE9lM3FmUXRnOEhfRWdNWnNRWTdlLVBGQml0WDRhRUFxMHlFbWg1c1lDZnBIUldjUHU3NEJWNk5XS2M1UDQxOHBDVEtTQVVBX0dhSnlzbk1nS0JNYjVFUjU4cVB3VHVYMUxPeExZbTFpN2Jzek1Fam9EeEc0RnlUV1JfRkhxd0hhUExOck1nSGJTandLaElUZ2FHZk5DZmRDTNIB2gFBVV95cUxOZWhLaU5reEUwRWZRQXFRNmlXanE4YVl4bXFmWWVBeVZicGNVeEhEVWFLa0ZrNmtUSkVvNkZ5R1JLR2FJMnhlcDlBYkNlUTNrT2kxVEhzeE9XbVpmUkRaLXVvYjliSGRna19hTVV1dXBTbmlhOHdEX00wekR0UDI0YXNhOVc0YmU2R3NIYjFqNnZXQmlPRndjaGxCcTJZcEFDOEhNdzZQVkVCU1o1TnhfU2U4a2xnS0FSUWF0ZEVUc1Z0aFRVNnFqZGh4RVp3bG1SUE9aRmc0V3U3dw?oc=5",
-    "publisher": "Times Now",
+    "publisher": "Google News",
     "publisher_url": "https://www.timesnownews.com",
     "author": "Not listed",
     "published": "2026-12-01",
@@ -314,10 +315,11 @@
     "location_basis": "news edition",
     "source": "Google News",
     "content_type": "Web article",
-    "summary": "",
-    "summary_status": "not_requested",
+    "summary": "Main idea: The UK is updating its school curriculum to include 21st-century subjects such as AI, robotics, and financial literacy.\n\nClassroom use: Educators can incorporate modern topics like artificial intelligence and robotics into lesson plans to modernize computer science and technology education for students.\n\nWhy it is useful: It helps prepare students for future technological and financial demands by integrating cutting-edge subjects directly into their education.\n\nProblem Identified: The traditional school curriculum lacks up-to-date subjects like AI, robotics, and financial literacy, necessitating a 21st-century makeover.",
+    "summary_status": "ok",
     "first_seen": "2026-12-01",
-    "collected_at": "2026-12-01"
+    "collected_at": "2026-12-01",
+    "summarised_at": "2026-12-01T12:21:45.027171+00:00"
   },
   {
     "title": "Google AI Overviews Blocked For 5,00,000 Students In US Over Education Concerns - Times Now",
@@ -346,9 +348,9 @@
   },
   {
     "title": "Should children be taught to question AI? Dr. Kiran Khanna on the need for critical thinking in schools - Education Times",
-    "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNbzFycW11R1JpMkEyZFdXX3p2aU4yeTZEQXZycFBVcV9KSDNxMTJYT2pDd2xOenhIMm9xMG5mSXl0TXMyWkFrdEkzNXpyZVBkRmp2eFA2NHdLZzZrUGdZa202SXdob3h0NHhQVExwZXI0bzhEM0drZEZnUFlLbDZ5MHJ5c0VuU0NmbjZrSXJ5N1g3Nmpfam50UXp0MmpiY1E2U08xbGl1TE51SUh4U3VuMGo3VS0xSFE5c0ZLaGRyTnR6aXdKT0pTaVlWd1hCUWtVckVqUHBDNDFFT1NBQUhxWTRVWnJyMVFkMjMxdXd5Y2h2d19raGlzMUxFaw?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNbzFycW11R1JpMkEyZFdXX3p2aU4yeTZEQXZycFBVcV9KSDNxMTJYT2pDd2xOenhIMm9xMG5mSXl0TXMyWkFrdEkzNXpyZVBkRmp2eFA2NHdLZzZrUGdZa202SXdob3h0NHhQVExwZXI0bzhEM0drZEZnUFlLbDZ5MHJ5c0VuU0NmbjZrSXJ5N1g3Nmpfam50UXp0MmpiY1E2U08xbGl1TE51SUh4U3VuMGo3VS0xSFE5c0ZLaGRyTnR6aXdKT0pTaVlWd1hCUWtVckVqUHBDNDFFT1NBQUhxWTRVWnJyMVFkMjMxdXd5Y2h2d19raGlzMUxFaw?oc=5&hl=en-US&gl=US&ceid=US%3Aen",
     "rss_url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNbzFycW11R1JpMkEyZFdXX3p2aU4yeTZEQXZycFBVcV9KSDNxMTJYT2pDd2xOenhIMm9xMG5mSXl0TXMyWkFrdEkzNXpyZVBkRmp2eFA2NHdLZzZrUGdZa202SXdob3h0NHhQVExwZXI0bzhEM0drZEZnUFlLbDZ5MHJ5c0VuU0NmbjZrSXJ5N1g3Nmpfam50UXp0MmpiY1E2U08xbGl1TE51SUh4U3VuMGo3VS0xSFE5c0ZLaGRyTnR6aXdKT0pTaVlWd1hCUWtVckVqUHBDNDFFT1NBQUhxWTRVWnJyMVFkMjMxdXd5Y2h2d19raGlzMUxFaw?oc=5",
-    "publisher": "Education Times",
+    "publisher": "Google News",
     "publisher_url": "https://www.educationtimes.com",
     "author": "Not listed",
     "published": "2026-12-01",
@@ -363,16 +365,17 @@
     "location_basis": "news edition",
     "source": "Google News",
     "content_type": "Web article",
-    "summary": "",
-    "summary_status": "pending",
+    "summary": "Main idea: The source title raises the question of whether children should be taught to question artificial intelligence and highlights Dr. Kiran Khanna's perspective on the need for critical thinking in schools.\n\nClassroom use: Computer science educators can use this topic to prompt discussions and lessons regarding artificial intelligence literacy and critical analysis.\n\nWhy it is useful: It directs attention to the growing necessity of incorporating critical thinking about artificial intelligence into educational settings.\n\nProblem Identified: Children may lack the necessary critical thinking skills to properly question artificial intelligence.",
+    "summary_status": "ok",
     "first_seen": "2026-12-01",
-    "collected_at": "2026-12-01"
+    "collected_at": "2026-12-01",
+    "summarised_at": "2026-12-01T12:21:47.256221+00:00"
   },
   {
     "title": "UK unveils new school curriculum with AI, money skills, vocational GCSE subjects - Careers360",
-    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBOT2RELVhjTENmMTFCYnp2UTRWa215V2pHUUxIWG9xbjBEcHNDd1F3Rm85QnNnSTJQYzlQb3JqTFAxR2pxYmFrajlXUE1qQ2pTamszallBR2RQdWo4WFAycUNjWk55TEVGNnhIaV81QVUxSjJvNC1kSTNBdkxId9IBgwFBVV95cUxObHFKNVJiWTdRWEZmOXAxQ0FMb1NoQ3RYRU1FYVl2ZGYxdmd3Y2l0aXItbXBOMzZXS1A3RDJYZEhwRk5wNzVmWXhPSnVoeS1mNERYRmVhS1pEM0lSOTNWTGJkWEt1SC01dThLTnlaeVR1TEo2X2tDWFl3Umd3c0hlajdWYw?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBOT2RELVhjTENmMTFCYnp2UTRWa215V2pHUUxIWG9xbjBEcHNDd1F3Rm85QnNnSTJQYzlQb3JqTFAxR2pxYmFrajlXUE1qQ2pTamszallBR2RQdWo4WFAycUNjWk55TEVGNnhIaV81QVUxSjJvNC1kSTNBdkxId9IBgwFBVV95cUxObHFKNVJiWTdRWEZmOXAxQ0FMb1NoQ3RYRU1FYVl2ZGYxdmd3Y2l0aXItbXBOMzZXS1A3RDJYZEhwRk5wNzVmWXhPSnVoeS1mNERYRmVhS1pEM0lSOTNWTGJkWEt1SC01dThLTnlaeVR1TEo2X2tDWFl3Umd3c0hlajdWYw?oc=5&hl=en-US&gl=US&ceid=US%3Aen",
     "rss_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBOT2RELVhjTENmMTFCYnp2UTRWa215V2pHUUxIWG9xbjBEcHNDd1F3Rm85QnNnSTJQYzlQb3JqTFAxR2pxYmFrajlXUE1qQ2pTamszallBR2RQdWo4WFAycUNjWk55TEVGNnhIaV81QVUxSjJvNC1kSTNBdkxId9IBgwFBVV95cUxObHFKNVJiWTdRWEZmOXAxQ0FMb1NoQ3RYRU1FYVl2ZGYxdmd3Y2l0aXItbXBOMzZXS1A3RDJYZEhwRk5wNzVmWXhPSnVoeS1mNERYRmVhS1pEM0lSOTNWTGJkWEt1SC01dThLTnlaeVR1TEo2X2tDWFl3Umd3c0hlajdWYw?oc=5",
-    "publisher": "Careers360",
+    "publisher": "Google News",
     "publisher_url": "https://news.careers360.com",
     "author": "Not listed",
     "published": "2026-12-01",
@@ -387,10 +390,11 @@
     "location_basis": "news edition",
     "source": "Google News",
     "content_type": "Web article",
-    "summary": "",
-    "summary_status": "pending",
+    "summary": "Main idea: The United Kingdom has unveiled a new school curriculum that incorporates artificial intelligence, money skills, and vocational GCSE subjects.\n\nClassroom use: Educators can integrate artificial intelligence, money management, and vocational subjects into secondary school lessons based on the updated United Kingdom curriculum guidelines.\n\nWhy it is useful: It informs computer science educators and stakeholders about national curriculum updates regarding artificial intelligence and vocational subjects in the UK.\n\nProblem Identified: The source text lacks specific details regarding how the new subjects, including artificial intelligence, will be implemented in classrooms.",
+    "summary_status": "ok",
     "first_seen": "2026-12-01",
-    "collected_at": "2026-12-01"
+    "collected_at": "2026-12-01",
+    "summarised_at": "2026-12-01T12:21:49.801782+00:00"
   },
   {
     "title": "EEF recruits schools to test what students learn and remember after using AI - EdTech Innovation Hub",
@@ -659,13 +663,13 @@
     "first_seen": "2026-12-01",
     "collected_at": "2026-12-01",
     "summary_error": "ValueError: The article text or RSS description is too short to summarize.",
-    "summarised_at": "2026-12-01T11:54:50.061740+00:00"
+    "summarised_at": "2026-12-01T12:21:51.026840+00:00"
   },
   {
     "title": "What do teachers do that AI tutors cannot? - Education International",
-    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQZEhFZ0hTTnVQcFdlYl9lWTJpSGJNbHFqNUNVVFFHS1BILVN3eVh4RWFMSE5WV3lYdDFMYUpNanlodnNqQmhBNHZFU0Vpb0VGb0dBNGdkN0NDUjdRLTNFTHdFdDRxQnE0V041VGNnQWhjRXc2N3RCa2J4a01nX2ozLU8zMA?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQZEhFZ0hTTnVQcFdlYl9lWTJpSGJNbHFqNUNVVFFHS1BILVN3eVh4RWFMSE5WV3lYdDFMYUpNanlodnNqQmhBNHZFU0Vpb0VGb0dBNGdkN0NDUjdRLTNFTHdFdDRxQnE0V041VGNnQWhjRXc2N3RCa2J4a01nX2ozLU8zMA?oc=5&hl=en-US&gl=US&ceid=US%3Aen",
     "rss_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQZEhFZ0hTTnVQcFdlYl9lWTJpSGJNbHFqNUNVVFFHS1BILVN3eVh4RWFMSE5WV3lYdDFMYUpNanlodnNqQmhBNHZFU0Vpb0VGb0dBNGdkN0NDUjdRLTNFTHdFdDRxQnE0V041VGNnQWhjRXc2N3RCa2J4a01nX2ozLU8zMA?oc=5",
-    "publisher": "Education International",
+    "publisher": "Google News",
     "publisher_url": "https://www.ei-ie.org",
     "author": "Not listed",
     "published": "2026-11-30",
@@ -682,9 +686,11 @@
     "source": "Google News",
     "content_type": "Web article",
     "summary": "",
-    "summary_status": "pending",
+    "summary_status": "error",
     "first_seen": "2026-12-01",
-    "collected_at": "2026-12-01"
+    "collected_at": "2026-12-01",
+    "summary_error": "ValueError: The article text or RSS description is too short to summarize.",
+    "summarised_at": "2026-12-01T12:21:52.386894+00:00"
   },
   {
     "title": "Digital game-based learning in primary mathematics: associations between implementation conditions and mathematical competencies",
@@ -1509,9 +1515,9 @@
   },
   {
     "title": "UAE launches AI education guide for parents: What families need to know - Gulf News",
-    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZ2N6Sm9jMFB5S0dXV3FHUGZ5ZjhZVnJXdDZ3TVhISzYxTXpIbjR2enJLZFUwc3BiZW55RGZpcmFuOXhzQ0twUENTaFFjcHBRMHBzU2FIM2I2NzFFenlNNU1TX0dKOTZIY3p0Mk1rbzFXZnhNTW8zWjdubmxFX0Y5WHVfTGdRRXZGbk0xSHBwd0dWdTBNY1BwYlpTYVJKdmRaZFpCR3RfckZ6c1lsT0RTMkxJeWlOWUxV0gHLAUFVX3lxTE5BcE5TMnNFaDI0dUdLakd4QXQweDVTV3Z0V25TRFdtRzIzR01jSXBnU2ItNmM5QTFkdnBZZW0wYTdBbDdFOGlnUXE4X1lGaElrWGd2T3BGT09CZERXRXNlVGpvejJRNUN5UF96bGZXT2FJM1Bnc1RycWEyUjdBc1JxQVR5R2FYY3BvZHRJR3BqU3UxamdORElxdTM5MjVVdE9jSlByYmFIc2wtNG1pQXdkMEpJYVpOWFBYOVNhRElJUTF0OC1pbEpnbHlZ?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZ2N6Sm9jMFB5S0dXV3FHUGZ5ZjhZVnJXdDZ3TVhISzYxTXpIbjR2enJLZFUwc3BiZW55RGZpcmFuOXhzQ0twUENTaFFjcHBRMHBzU2FIM2I2NzFFenlNNU1TX0dKOTZIY3p0Mk1rbzFXZnhNTW8zWjdubmxFX0Y5WHVfTGdRRXZGbk0xSHBwd0dWdTBNY1BwYlpTYVJKdmRaZFpCR3RfckZ6c1lsT0RTMkxJeWlOWUxV0gHLAUFVX3lxTE5BcE5TMnNFaDI0dUdLakd4QXQweDVTV3Z0V25TRFdtRzIzR01jSXBnU2ItNmM5QTFkdnBZZW0wYTdBbDdFOGlnUXE4X1lGaElrWGd2T3BGT09CZERXRXNlVGpvejJRNUN5UF96bGZXT2FJM1Bnc1RycWEyUjdBc1JxQVR5R2FYY3BvZHRJR3BqU3UxamdORElxdTM5MjVVdE9jSlByYmFIc2wtNG1pQXdkMEpJYVpOWFBYOVNhRElJUTF0OC1pbEpnbHlZ?oc=5&hl=en-US&gl=US&ceid=US%3Aen",
     "rss_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZ2N6Sm9jMFB5S0dXV3FHUGZ5ZjhZVnJXdDZ3TVhISzYxTXpIbjR2enJLZFUwc3BiZW55RGZpcmFuOXhzQ0twUENTaFFjcHBRMHBzU2FIM2I2NzFFenlNNU1TX0dKOTZIY3p0Mk1rbzFXZnhNTW8zWjdubmxFX0Y5WHVfTGdRRXZGbk0xSHBwd0dWdTBNY1BwYlpTYVJKdmRaZFpCR3RfckZ6c1lsT0RTMkxJeWlOWUxV0gHLAUFVX3lxTE5BcE5TMnNFaDI0dUdLakd4QXQweDVTV3Z0V25TRFdtRzIzR01jSXBnU2ItNmM5QTFkdnBZZW0wYTdBbDdFOGlnUXE4X1lGaElrWGd2T3BGT09CZERXRXNlVGpvejJRNUN5UF96bGZXT2FJM1Bnc1RycWEyUjdBc1JxQVR5R2FYY3BvZHRJR3BqU3UxamdORElxdTM5MjVVdE9jSlByYmFIc2wtNG1pQXdkMEpJYVpOWFBYOVNhRElJUTF0OC1pbEpnbHlZ?oc=5",
-    "publisher": "Gulf News",
+    "publisher": "Google News",
     "publisher_url": "https://gulfnews.com",
     "author": "Not listed",
     "published": "2026-11-26",
@@ -1526,10 +1532,11 @@
     "location_basis": "news edition",
     "source": "Google News",
     "content_type": "Web article",
-    "summary": "",
-    "summary_status": "pending",
+    "summary": "Main idea: The United Arab Emirates has launched an artificial intelligence education guide specifically designed for parents.\n\nClassroom use: Computer science educators can share this guide with families to help parents understand and support AI learning at home.\n\nWhy it is useful: It provides families with necessary information regarding artificial intelligence education, bridging the gap between classroom instruction and home support.\n\nProblem Identified: Parents lack the necessary guidance and information regarding artificial intelligence education, which the new UAE guide aims to resolve.",
+    "summary_status": "ok",
     "first_seen": "2026-12-01",
-    "collected_at": "2026-12-01"
+    "collected_at": "2026-12-01",
+    "summarised_at": "2026-12-01T12:21:54.532445+00:00"
   },
   {
     "title": "From Investments to Integration: Building a Resilient Digital Learning System in Rwanda - World Bank Group",
