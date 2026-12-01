@@ -1,4 +1,4 @@
-"""Collect education articles, optionally request short Gemini summaries, and write RSS."""
+"""Collect education articles, optionally request AI summaries, and write RSS."""
 
 from __future__ import annotations
 
@@ -22,11 +22,11 @@ from xml.etree import ElementTree
 # Gemini is used only when GENERATE_SUMMARIES=true and a Gemini key is set.
 GEMINI_MODEL = os.getenv("GEMINI_MODEL", "gemini-3.5-flash-lite")
 GENERATE_SUMMARIES = os.getenv("GENERATE_SUMMARIES", "false").strip().lower() == "true"
-GENERATE_GEMINI_DIGEST = (
-    os.getenv("GENERATE_GEMINI_DIGEST", "false").strip().lower() == "true"
+GENERATE_OPENAI_DIGEST = (
+    os.getenv("GENERATE_OPENAI_DIGEST", "false").strip().lower() == "true"
 )
 SUMMARY_AUDIENCE = os.getenv("SUMMARY_AUDIENCE", "computer science education")
-GEMINI_SEARCH_MODEL = os.getenv("GEMINI_SEARCH_MODEL", "gemini-3.5-flash-lite")
+OPENAI_DIGEST_MODEL = os.getenv("OPENAI_DIGEST_MODEL", "gpt-4.1-mini")
 
 # Article retention and search age.
 MAX_GLOBAL_ARTICLES = 40
@@ -35,7 +35,7 @@ OLDER_ARTICLE_LIMIT_DAYS = 365
 
 # At most two newest articles in EACH region can have summaries.
 MAX_SUMMARIES_PER_REGION = 2
-GEMINI_DIGEST_MAX_WORDS = 500
+OPENAI_DIGEST_MAX_WORDS = 500
 
 # Limit source text passed to Gemini to reduce token usage.
 MAX_ARTICLE_TEXT_CHARS = 3500
@@ -128,6 +128,7 @@ DATA_DIR = ROOT / "data"
 DATA_FILE = DATA_DIR / "articles.json"
 RSS_FILE = ROOT / "feed.xml"
 GEMINI_API_KEY = os.getenv("GEMINI_API_KEY", "").strip()
+OPENAI_API_KEY = os.getenv("OPENAI_API_KEY", "").strip()
 TODAY = datetime.now(timezone.utc).date()
 
 logging.basicConfig(level=logging.INFO, format="%(asctime)s | %(levelname)s | %(message)s")
@@ -655,81 +656,75 @@ def response_field(value: Any, name: str, default: Any = None) -> Any:
     return getattr(value, name, default)
 
 
-def parse_grounded_digest_response(response: Any) -> dict[str, Any]:
-    """Extract a 500-word digest and source links from Gemini grounding metadata."""
-    digest_text = (response_field(response, "text", "") or "").strip()
-    digest_text = re.sub(r"https?://\S+", "", digest_text).strip()
-    digest_text = " ".join(digest_text.split()[:GEMINI_DIGEST_MAX_WORDS])
-    if not digest_text:
-        raise RuntimeError("Gemini returned an empty grounded digest.")
-
+def parse_openai_digest_response(response: Any) -> dict[str, Any]:
+    """Extract a bounded digest and cited links from an OpenAI Responses API result."""
+    digest_parts = []
     sources = []
     seen_urls = set()
-    candidates = response_field(response, "candidates", []) or []
-    for candidate in candidates:
-        metadata = (
-            response_field(candidate, "grounding_metadata")
-            or response_field(candidate, "groundingMetadata")
-        )
-        chunks = (
-            response_field(metadata, "grounding_chunks")
-            or response_field(metadata, "groundingChunks")
-            or []
-        )
-        for chunk in chunks:
-            web = response_field(chunk, "web", {}) or {}
-            url = response_field(web, "uri") or response_field(web, "url") or ""
-            title = response_field(web, "title") or url
-            if (
-                not isinstance(url, str)
-                or urlparse(url).scheme not in {"http", "https"}
-                or url in seen_urls
-            ):
+    for output_item in response_field(response, "output", []) or []:
+        if response_field(output_item, "type") != "message":
+            continue
+        for content in response_field(output_item, "content", []) or []:
+            if response_field(content, "type") != "output_text":
                 continue
-            seen_urls.add(url)
-            sources.append({"title": str(title), "url": clean_url(url)})
+            text = response_field(content, "text", "")
+            if isinstance(text, str) and text.strip():
+                digest_parts.append(text.strip())
+            for annotation in response_field(content, "annotations", []) or []:
+                if response_field(annotation, "type") != "url_citation":
+                    continue
+                url = response_field(annotation, "url", "")
+                title = response_field(annotation, "title", "") or url
+                if (
+                    not isinstance(url, str)
+                    or urlparse(url).scheme not in {"http", "https"}
+                    or url in seen_urls
+                ):
+                    continue
+                seen_urls.add(url)
+                sources.append({"title": str(title), "url": clean_url(url)})
 
+    digest_text = " ".join(" ".join(digest_parts).split()[:OPENAI_DIGEST_MAX_WORDS])
+    if not digest_text:
+        raise RuntimeError("OpenAI returned an empty education digest.")
     if not sources:
-        raise RuntimeError("Gemini returned no verifiable Google Search source links.")
+        raise RuntimeError("OpenAI returned no cited web search source links.")
     return {"text": digest_text, "sources": sources}
 
 
-def generate_gemini_digest() -> dict[str, Any]:
-    """Generate one opt-in research digest grounded in Google Search results."""
-    if not GEMINI_API_KEY:
+def generate_openai_digest() -> dict[str, Any]:
+    """Generate one opt-in education digest using OpenAI web search."""
+    if not OPENAI_API_KEY:
         raise RuntimeError(
-            "Gemini digest generation was requested, but GEMINI_API_KEY is not configured."
+            "OpenAI digest generation was requested, but OPENAI_API_KEY is not configured."
         )
-    from google import genai
 
     prompt = """Search the web for recent computer science education and AI in education
 news, classroom experiments, and research. Summarize the most useful recent
 developments in at most 500 words. Focus on what the work suggests about where
 computer science education research and practice are going. Be factual, avoid
-unsupported claims, and do not include URLs in the summary; source links are
-collected separately from Google Search citations."""
-    client = genai.Client(api_key=GEMINI_API_KEY)
-    try:
-        response = client.models.generate_content(
-            model=GEMINI_SEARCH_MODEL,
-            contents=prompt,
-            config={
-                "max_output_tokens": 1100,
-                "temperature": 0.2,
-                "tools": [{"google_search": {}}],
-            },
-        )
-    finally:
-        client.close()
-    digest = parse_grounded_digest_response(response)
+unsupported claims, and cite the web sources you use."""
+    response = get_session().post(
+        "https://api.openai.com/v1/responses",
+        headers={"Authorization": f"Bearer {OPENAI_API_KEY}"},
+        json={
+            "model": OPENAI_DIGEST_MODEL,
+            "tools": [{"type": "web_search"}],
+            "input": prompt,
+            "max_output_tokens": 1100,
+        },
+        timeout=120,
+    )
+    response.raise_for_status()
+    digest = parse_openai_digest_response(response.json())
     digest["generated_at"] = datetime.now(timezone.utc).isoformat()
-    digest["model"] = GEMINI_SEARCH_MODEL
+    digest["model"] = OPENAI_DIGEST_MODEL
     return digest
 
 
-def save_gemini_digest(digest: dict[str, Any]) -> None:
+def save_openai_digest(digest: dict[str, Any]) -> None:
     DATA_DIR.mkdir(parents=True, exist_ok=True)
-    digest_path = DATA_DIR / "gemini_digest.json"
+    digest_path = DATA_DIR / "ai_education_digest.json"
     digest_path.write_text(
         json.dumps(digest, ensure_ascii=False, indent=2) + "\n",
         encoding="utf-8",
@@ -927,19 +922,23 @@ def write_rss_feed(articles: list[dict[str, Any]]) -> None:
 
 
 def main(digest_only: bool = False, summaries_only: bool = False) -> None:
-    if (GENERATE_SUMMARIES or GENERATE_GEMINI_DIGEST) and not GEMINI_API_KEY:
+    if GENERATE_SUMMARIES and not GEMINI_API_KEY:
         raise RuntimeError(
-            "Gemini generation was requested, but GEMINI_API_KEY is not configured."
+            "Summary generation was requested, but GEMINI_API_KEY is not configured."
+        )
+    if GENERATE_OPENAI_DIGEST and not OPENAI_API_KEY:
+        raise RuntimeError(
+            "OpenAI digest generation was requested, but OPENAI_API_KEY is not configured."
         )
     if digest_only and summaries_only:
         raise ValueError("Digest-only and summaries-only modes cannot be combined.")
     if digest_only:
-        if not GEMINI_API_KEY:
+        if not OPENAI_API_KEY:
             raise RuntimeError(
-                "Gemini digest generation was requested, but GEMINI_API_KEY is not configured."
+                "OpenAI digest generation was requested, but OPENAI_API_KEY is not configured."
             )
-        save_gemini_digest(generate_gemini_digest())
-        logging.info("Gemini education digest saved without running article collection.")
+        save_openai_digest(generate_openai_digest())
+        logging.info("OpenAI education digest saved without running article collection.")
         return
 
     if summaries_only:
@@ -1006,8 +1005,8 @@ def main(digest_only: bool = False, summaries_only: bool = False) -> None:
         article["collected_at"] = TODAY.isoformat()
     save_database(retained)
     write_rss_feed(retained)
-    if GENERATE_GEMINI_DIGEST:
-        save_gemini_digest(generate_gemini_digest())
+    if GENERATE_OPENAI_DIGEST:
+        save_openai_digest(generate_openai_digest())
     summary_count = sum(bool(article.get("summary")) for article in retained)
     logging.info(
         "Finished: %d articles, %d summaries generated this run, %d summaries available.",
@@ -1020,7 +1019,7 @@ if __name__ == "__main__":
     parser.add_argument(
         "--digest-only",
         action="store_true",
-        help="Generate the Gemini digest without collecting articles or rewriting the RSS feed.",
+        help="Generate the OpenAI education digest without collecting articles or rewriting the RSS feed.",
     )
     parser.add_argument(
         "--summaries-only",

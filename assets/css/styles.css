@@ -360,26 +360,26 @@ kbd {
   text-decoration: underline;
   text-underline-offset: 3px;
 }
-.gemini-digest-text {
+.education-digest-text {
   white-space: pre-wrap;
 }
-.gemini-sources-heading {
+.education-sources-heading {
   margin: 22px 0 8px;
   font-size: 14px;
 }
-.gemini-source-list {
+.education-source-list {
   margin: 0;
   padding-left: 22px;
 }
-.gemini-source-list li {
+.education-source-list li {
   margin: 10px 0;
   overflow-wrap: anywhere;
 }
-.gemini-source-list a {
+.education-source-list a {
   color: var(--green-dark);
   font-weight: 650;
 }
-.gemini-source-url {
+.education-source-url {
   display: block;
   color: var(--muted);
   font-size: 11px;

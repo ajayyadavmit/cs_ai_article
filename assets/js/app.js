@@ -4,10 +4,10 @@ const searchInput = document.getElementById("article-search");
 const resultCount = document.getElementById("result-count");
 const toast = document.getElementById("toast");
 let articles = [];
-let geminiDigest = null;
+let educationDigest = null;
 let selectedRegion = "Global";
 let toastTimer;
-const GEMINI_TAB = "Gemini AI Education";
+const EDUCATION_DIGEST_TAB = "AI Education Digest";
 
 async function loadFragment(target) {
   const response = await fetch(target.dataset.include);
@@ -172,8 +172,8 @@ function render() {
     "aria-labelledby",
     document.querySelector(`.tab[data-region="${selectedRegion}"]`).id,
   );
-  if (selectedRegion === GEMINI_TAB) {
-    renderGeminiDigest(queryTerms);
+  if (selectedRegion === EDUCATION_DIGEST_TAB) {
+    renderEducationDigest(queryTerms);
     return;
   }
 
@@ -204,48 +204,48 @@ function render() {
   articleList.replaceChildren(...visible.map(createArticleCard));
 }
 
-function renderGeminiDigest(queryTerms) {
+function renderEducationDigest(queryTerms) {
   articleList.replaceChildren();
-  if (!geminiDigest) {
-    resultCount.textContent = "Gemini digest not generated";
+  if (!educationDigest) {
+    resultCount.textContent = "Education digest not generated";
     showEmptyMessage(
-      "No Gemini research digest yet. Enable “Generate a Google Search-grounded Gemini education digest” in a manual workflow run. Google Search grounding lets Gemini search the web and attach source links; it does not guarantee every claim is accurate.",
+      "No AI education digest yet. Enable “Generate an OpenAI web-search education digest” in a manual workflow run. The digest includes web citations; review the original sources because AI-generated summaries may be inaccurate.",
     );
     return;
   }
 
-  const sources = Array.isArray(geminiDigest.sources)
-    ? geminiDigest.sources.filter((source) => source && typeof source === "object")
+  const sources = Array.isArray(educationDigest.sources)
+    ? educationDigest.sources.filter((source) => source && typeof source === "object")
     : [];
   const haystack = [
-    geminiDigest.text,
+    educationDigest.text,
     ...sources.flatMap((source) => [source.title, source.url]),
   ].join(" ").normalize("NFD").replace(/\p{Diacritic}/gu, "").toLocaleLowerCase();
   if (!queryTerms.every((term) => haystack.includes(term))) {
     resultCount.textContent = `No digest or source matches · ${sources.length} sources`;
-    showEmptyMessage("No part of this Gemini digest or its sources matches your search.");
+    showEmptyMessage("No part of this education digest or its sources matches your search.");
     return;
   }
 
-  resultCount.textContent = `Gemini research scan · ${sources.length} sources`;
+  resultCount.textContent = `AI education digest · ${sources.length} sources`;
   const card = document.createElement("article");
-  card.className = "article-card gemini-digest";
-  addText(card, "p", "eyebrow", "GOOGLE SEARCH-GROUNDED");
-  addText(card, "p", "gemini-digest-text", geminiDigest.text);
-  if (geminiDigest.generated_at) {
-    const generatedDate = new Date(geminiDigest.generated_at);
+  card.className = "article-card education-digest";
+  addText(card, "p", "eyebrow", "OPENAI WEB SEARCH");
+  addText(card, "p", "education-digest-text", educationDigest.text);
+  if (educationDigest.generated_at) {
+    const generatedDate = new Date(educationDigest.generated_at);
     if (!Number.isNaN(generatedDate.getTime())) {
       addText(
         card,
         "p",
         "article-publisher",
-        `Generated ${generatedDate.toLocaleString()}. Gemini-selected sources; review original articles.`,
+        `Generated ${generatedDate.toLocaleString()}. Review the original sources.`,
       );
     }
   }
-  const sourceHeading = addText(card, "h3", "gemini-sources-heading", "Sources");
+  const sourceHeading = addText(card, "h3", "education-sources-heading", "Sources");
   const sourceList = document.createElement("ol");
-  sourceList.className = "gemini-source-list";
+  sourceList.className = "education-source-list";
   for (const source of sources) {
     if (typeof source.url !== "string") continue;
     const url = safeArticleUrl(source.url);
@@ -255,7 +255,7 @@ function renderGeminiDigest(queryTerms) {
     link.href = url;
     link.target = "_blank";
     link.rel = "noopener noreferrer";
-    addText(item, "span", "gemini-source-url", url);
+    addText(item, "span", "education-source-url", url);
     sourceList.append(item);
   }
   card.append(sourceList);
@@ -300,14 +300,14 @@ async function loadArticles() {
     summary: latestArticleUrls.has(article.url) ? article.summary : "",
   })).sort((a, b) => (b.published || "").localeCompare(a.published || ""));
 
-  const digestResponse = await fetch("data/gemini_digest.json");
+  const digestResponse = await fetch("data/ai_education_digest.json");
   if (digestResponse.ok) {
-    geminiDigest = await digestResponse.json();
-    if (typeof geminiDigest.text !== "string" || !Array.isArray(geminiDigest.sources)) {
-      throw new Error("Gemini digest data has an invalid format.");
+    educationDigest = await digestResponse.json();
+    if (typeof educationDigest.text !== "string" || !Array.isArray(educationDigest.sources)) {
+      throw new Error("AI education digest data has an invalid format.");
     }
   } else if (digestResponse.status !== 404) {
-    throw new Error(`Could not load Gemini digest (${digestResponse.status}).`);
+    throw new Error(`Could not load AI education digest (${digestResponse.status}).`);
   }
 
   const collectionDate = articles.map((article) => (

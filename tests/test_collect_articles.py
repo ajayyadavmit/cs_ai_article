@@ -236,39 +236,87 @@ class CrossrefTests(unittest.TestCase):
         self.assertEqual(article["location_basis"], "article text")
 
 
-class GeminiDigestTests(unittest.TestCase):
-    def test_grounded_digest_caps_words_and_extracts_source_urls(self):
-        response = SimpleNamespace(
-            text=" ".join(f"word{index}" for index in range(510)),
-            candidates=[SimpleNamespace(grounding_metadata=SimpleNamespace(
-                grounding_chunks=[
-                    SimpleNamespace(web=SimpleNamespace(
-                        title="Research article",
-                        uri="https://example.org/research?utm_source=google",
-                    )),
-                    SimpleNamespace(web=SimpleNamespace(
-                        title="Research article",
-                        uri="https://example.org/research?utm_source=google",
-                    )),
-                ],
-            ))],
-        )
+class OpenAIDigestTests(unittest.TestCase):
+    def test_digest_caps_words_and_extracts_unique_citation_urls(self):
+        response = {
+            "output": [{
+                "type": "message",
+                "content": [{
+                    "type": "output_text",
+                    "text": " ".join(f"word{index}" for index in range(510)),
+                    "annotations": [
+                        {
+                            "type": "url_citation",
+                            "title": "Research article",
+                            "url": "https://example.org/research?utm_source=openai",
+                        },
+                        {
+                            "type": "url_citation",
+                            "title": "Research article",
+                            "url": "https://example.org/research?utm_source=openai",
+                        },
+                    ],
+                }],
+            }],
+        }
 
-        digest = collect_articles.parse_grounded_digest_response(response)
+        digest = collect_articles.parse_openai_digest_response(response)
 
         self.assertEqual(len(digest["text"].split()), 500)
         self.assertEqual(len(digest["sources"]), 1)
         self.assertEqual(digest["sources"][0]["url"], "https://example.org/research")
 
-    def test_grounded_digest_requires_source_citations(self):
-        response = SimpleNamespace(text="Recent research insights.", candidates=[])
+    def test_digest_requires_cited_sources(self):
+        response = {
+            "output": [{
+                "type": "message",
+                "content": [{"type": "output_text", "text": "Recent research insights."}],
+            }],
+        }
 
-        with self.assertRaisesRegex(RuntimeError, "no verifiable"):
-            collect_articles.parse_grounded_digest_response(response)
+        with self.assertRaisesRegex(RuntimeError, "no cited web search"):
+            collect_articles.parse_openai_digest_response(response)
+
+    def test_digest_uses_openai_responses_web_search(self):
+        api_response = SimpleNamespace(
+            status_code=200,
+            raise_for_status=lambda: None,
+            json=lambda: {
+                "output": [{
+                    "type": "message",
+                    "content": [{
+                        "type": "output_text",
+                        "text": "A research summary.",
+                        "annotations": [{
+                            "type": "url_citation",
+                            "title": "Source",
+                            "url": "https://example.org/research",
+                        }],
+                    }],
+                }],
+            },
+        )
+        def post(url, headers, json, timeout):
+            self.assertEqual(url, "https://api.openai.com/v1/responses")
+            self.assertEqual(headers["Authorization"], "Bearer test-key")
+            self.assertEqual(json["model"], collect_articles.OPENAI_DIGEST_MODEL)
+            self.assertEqual(json["tools"], [{"type": "web_search"}])
+            self.assertEqual(timeout, 120)
+            return api_response
+
+        http_session = SimpleNamespace(post=post)
+        with (
+            patch.object(collect_articles, "OPENAI_API_KEY", "test-key"),
+            patch.object(collect_articles, "get_session", return_value=http_session),
+        ):
+            digest = collect_articles.generate_openai_digest()
+
+        self.assertEqual(digest["text"], "A research summary.")
+        self.assertEqual(digest["sources"][0]["url"], "https://example.org/research")
 
 
-class GeminiClientLifecycleTests(unittest.TestCase):
-    def make_google_module(self, response=None, request_error=None):
+class GeminiGistClientLifecycleTests(unittest.TestCase):
+    def make_google_module(self, request_error=None):
         client = SimpleNamespace(closed=False)
 
         def generate_content(**_kwargs):
@@ -276,21 +324,16 @@ class GeminiClientLifecycleTests(unittest.TestCase):
                 raise AssertionError("Gemini client closed before request completed.")
             if request_error:
                 raise request_error
-            return response
-
-        def close():
-            client.closed = True
+            return SimpleNamespace(text="A short, useful gist.")
 
         client.models = SimpleNamespace(generate_content=generate_content)
-        client.close = close
+        client.close = lambda: setattr(client, "closed", True)
         google_module = ModuleType("google")
         google_module.genai = SimpleNamespace(Client=lambda **_kwargs: client)
         return google_module, client
 
-    def test_gist_keeps_client_open_for_request_and_closes_it(self):
-        google_module, client = self.make_google_module(
-            response=SimpleNamespace(text="A short, useful gist.")
-        )
+    def test_gist_closes_the_client_after_success(self):
+        google_module, client = self.make_google_module()
         with (
             patch.dict("sys.modules", {"google": google_module}),
             patch.object(collect_articles, "GEMINI_API_KEY", "test-key"),
@@ -303,27 +346,7 @@ class GeminiClientLifecycleTests(unittest.TestCase):
         self.assertEqual(gist, "A short, useful gist.")
         self.assertTrue(client.closed)
 
-    def test_grounded_digest_keeps_client_open_for_request_and_closes_it(self):
-        response = SimpleNamespace(
-            text="A research summary.",
-            candidates=[SimpleNamespace(grounding_metadata=SimpleNamespace(
-                grounding_chunks=[SimpleNamespace(web=SimpleNamespace(
-                    title="Source",
-                    uri="https://example.org/research",
-                ))],
-            ))],
-        )
-        google_module, client = self.make_google_module(response=response)
-        with (
-            patch.dict("sys.modules", {"google": google_module}),
-            patch.object(collect_articles, "GEMINI_API_KEY", "test-key"),
-        ):
-            digest = collect_articles.generate_gemini_digest()
-
-        self.assertEqual(digest["text"], "A research summary.")
-        self.assertTrue(client.closed)
-
-    def test_gemini_client_closes_when_request_fails(self):
+    def test_gist_closes_the_client_when_request_fails(self):
         google_module, client = self.make_google_module(
             request_error=RuntimeError("request failed")
         )
@@ -349,10 +372,10 @@ class MainModeTests(unittest.TestCase):
                 patch.object(collect_articles, "DATA_DIR", data_dir),
                 patch.object(collect_articles, "DATA_FILE", data_dir / "articles.json"),
                 patch.object(collect_articles, "RSS_FILE", Path(directory) / "feed.xml"),
-                patch.object(collect_articles, "GEMINI_API_KEY", "test-key"),
+                patch.object(collect_articles, "OPENAI_API_KEY", "test-key"),
                 patch.object(collect_articles, "GENERATE_SUMMARIES", False),
-                patch.object(collect_articles, "GENERATE_GEMINI_DIGEST", False),
-                patch.object(collect_articles, "generate_gemini_digest", return_value=digest),
+                patch.object(collect_articles, "GENERATE_OPENAI_DIGEST", False),
+                patch.object(collect_articles, "generate_openai_digest", return_value=digest),
                 patch.object(collect_articles, "load_database", side_effect=AssertionError),
                 patch.object(collect_articles, "discover_articles", side_effect=AssertionError),
                 patch.object(
@@ -362,7 +385,9 @@ class MainModeTests(unittest.TestCase):
                 collect_articles.main(digest_only=True)
 
             self.assertEqual(
-                json.loads((data_dir / "gemini_digest.json").read_text(encoding="utf-8")),
+                json.loads(
+                    (data_dir / "ai_education_digest.json").read_text(encoding="utf-8")
+                ),
                 digest,
             )
             self.assertFalse((data_dir / "articles.json").exists())
@@ -370,11 +395,11 @@ class MainModeTests(unittest.TestCase):
 
     def test_digest_only_requires_an_api_key(self):
         with (
-            patch.object(collect_articles, "GEMINI_API_KEY", ""),
+            patch.object(collect_articles, "OPENAI_API_KEY", ""),
             patch.object(collect_articles, "GENERATE_SUMMARIES", False),
-            patch.object(collect_articles, "GENERATE_GEMINI_DIGEST", False),
+            patch.object(collect_articles, "GENERATE_OPENAI_DIGEST", False),
         ):
-            with self.assertRaisesRegex(RuntimeError, "GEMINI_API_KEY"):
+            with self.assertRaisesRegex(RuntimeError, "OPENAI_API_KEY"):
                 collect_articles.main(digest_only=True)
 
     def test_summaries_only_skips_article_discovery(self):
@@ -397,7 +422,7 @@ class MainModeTests(unittest.TestCase):
                 patch.object(collect_articles, "RSS_FILE", rss_file),
                 patch.object(collect_articles, "GEMINI_API_KEY", "test-key"),
                 patch.object(collect_articles, "GENERATE_SUMMARIES", True),
-                patch.object(collect_articles, "GENERATE_GEMINI_DIGEST", False),
+                patch.object(collect_articles, "GENERATE_OPENAI_DIGEST", False),
                 patch.object(collect_articles, "generate_missing_summaries", return_value=0),
                 patch.object(collect_articles, "discover_articles", side_effect=AssertionError),
                 patch.object(

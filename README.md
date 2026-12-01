@@ -14,13 +14,13 @@ A GitHub Pages template for collecting recent articles, experiments, and researc
                     - Score and region-tag results
                     - Optional Gemini gists
                     - Write article data and RSS
-                    - Optional Search-grounded Gemini digest
+                    - Optional OpenAI web-search education digest
                          /                  \
                         v                    v
              data/articles.json          feed.xml
                       |
                       v
-           data/gemini_digest.json (optional)
+           data/ai_education_digest.json (optional)
                         \                    /
                          \                  /
                           v                v
@@ -40,7 +40,7 @@ A GitHub Pages template for collecting recent articles, experiments, and researc
 |---|---|---|
 | `scripts/collect_articles.py` | Search Google News and Crossref, relevance scoring, region/type labels, optional Gemini summaries, JSON and RSS output | No |
 | `data/articles.json` | Collected article records consumed by the website | **Yes** |
-| `data/gemini_digest.json` | Optional Google Search-grounded Gemini digest and its citations | Yes, only when requested |
+| `data/ai_education_digest.json` | Optional OpenAI web-search education digest and citations | Yes, only when requested |
 | `feed.xml` | Public RSS 2.0 feed generated from the article records | **Yes** |
 | `index.html` | Hand-maintained page structure and accessible tabs/search controls | **No** |
 | `header.html` | Reusable header fragment loaded by JavaScript | **No** |
@@ -49,7 +49,7 @@ A GitHub Pages template for collecting recent articles, experiments, and researc
 | `assets/js/app.js` | Loads fragments and JSON, builds cards, tabs, search, sharing, and gist UI | **No** |
 | `.github/workflows/cs-education-digest.yml` | Schedule, optional summary/digest inputs, dependency setup, and allow-listed data commits | Workflow definition |
 
-The workflow has a collection job that publishes `data/articles.json` and `feed.xml` before a separate Gemini job starts. Gemini summaries are committed separately from the grounded digest. A Gemini failure therefore cannot block publication of the collected articles. Do not replace the explicit Git allow-lists with `git add .`; presentation files are intentionally outside the automated write path.
+The workflow has a collection job that publishes `data/articles.json` and `feed.xml` before separate optional AI jobs start. Gemini summaries are committed separately from the OpenAI web-search digest. An AI failure therefore cannot block publication of the collected articles. Do not replace the explicit Git allow-lists with `git add .`; presentation files are intentionally outside the automated write path.
 
 ## Article collection settings
 
@@ -64,9 +64,9 @@ Edit the clearly marked settings near the top of [`scripts/collect_articles.py`]
 | `REGIONAL_ARTICLE_TARGET` | Maximum number of newest USA, India, and Nepal articles retained per tab. Default: 15. |
 | `OLDER_ARTICLE_LIMIT_DAYS` | Older items are retained only up to this age. |
 | `MAX_SUMMARIES_PER_REGION` | Maximum number of newest records eligible for gist summaries in each of Global, USA, India, and Nepal. Default: 2. |
-| `GEMINI_SEARCH_MODEL` | Gemini model used for the optional Google Search-grounded education digest. Default: `gemini-3.8-flash`. |
-| `GENERATE_GEMINI_DIGEST` | Defaults to `false`; explicitly enables generation of the separate Gemini research digest. |
-| `GEMINI_DIGEST_MAX_WORDS` | Maximum word count for the digest body. Source URLs are stored separately and do not count toward this limit. Default: 500. |
+| `OPENAI_DIGEST_MODEL` | OpenAI model used for the optional web-search education digest. Default: `gpt-4.1-mini`. |
+| `GENERATE_OPENAI_DIGEST` | Defaults to `false`; explicitly enables generation of the separate OpenAI education digest. |
+| `OPENAI_DIGEST_MAX_WORDS` | Maximum word count for the digest body. Source URLs are stored separately and do not count toward this limit. Default: 500. |
 | `MAX_ARTICLE_TEXT_CHARS` | Upper bound on publisher text sent to Gemini. Default: 3,500 characters. |
 | `SECONDS_BETWEEN_SEARCH_CALLS` | Delay between Crossref API queries. |
 | `SECONDS_BETWEEN_GEMINI_CALLS` | Delay between summary requests. |
@@ -81,49 +81,45 @@ The same `SEARCH_QUERIES` are used for every search. Google News runs them throu
 
 Location is an approximate signal for where computer-science education work is happening, not a verified geographic fact. The collector uses explicit country names, relevant place/institution names, recognized publication domains (including `.in`, `.np`, `.com.np`, `.us` and selected known local publishers), the Google News edition that found a result, and Crossref author affiliations when provided. Article text signals take precedence over domain and edition hints. Generic `.com` domains alone do not assign a country. If an article appears in multiple regional editions with no stronger location evidence, it remains Global rather than arbitrarily choosing one region. USA, India, and Nepal go to their tabs; other countries and records without a useful location signal remain in Global. Global cards show a detected country label.
 
-Google News RSS and Crossref article collection run without a Gemini key. Gemini is used only for the optional article gists and the separately enabled, Google Search-grounded research scan; both require `GEMINI_API_KEY`. Crossref metadata and discovery results are public, but the linked publisher's full text may still require access; the collector does not currently verify open-access status.
+Google News RSS and Crossref article collection run without an AI key. Optional article gists use Gemini and require `GEMINI_API_KEY`; the optional education digest uses OpenAI web search and requires `OPENAI_API_KEY`. Crossref metadata and discovery results are public, but the linked publisher's full text may still require access; the collector does not currently verify open-access status.
 
 ### Common questions
 
-- **Is Gemini used to find articles?** Not for `data/articles.json`: Google News RSS finds news and publication links, and Crossref finds scholarly publication metadata. Separately, the opt-in Gemini AI Education tab uses Google Search grounding to produce one research scan and citation list when enabled with an API key.
+- **Is an AI model used to find articles?** Not for `data/articles.json`: Google News RSS finds news and publication links, and Crossref finds scholarly publication metadata. Separately, the opt-in AI Education Digest tab uses OpenAI web search to produce one research scan and citation list when enabled with an API key.
 - **What is Crossref?** It is a public scholarly-publication metadata service. It supplies details such as paper titles, authors, dates, abstracts, and DOI links; it does not guarantee that the full paper is freely accessible.
 - **What appears in Global?** Articles without a strong location signal, or with conflicting regional-edition hints, remain in Global. If a country can be detected, it appears as a label on the Global card.
 - **Does Global mean popular worldwide?** No. The collector does not measure popularity. Articles are sorted by publication date, with relevance score used as a tie-breaker for the same date.
 
-## Gemini summaries and grounded research digest
+## Optional Gemini summaries and OpenAI education digest
 
-The daily scheduled run only collects articles and updates the RSS feed. Gemini features are separate manual-only jobs. When starting a manual workflow run, you can select either or both:
-
-1. Add `GEMINI_API_KEY` as a GitHub Actions repository secret.
-2. Open **Actions → Collect education articles → Run workflow**.
-3. Check **Use Gemini for short summaries** to run the gist job, and/or **Generate a Google Search-grounded Gemini education digest with source links** to run the Gemini education job. Leave both unchecked to run article collection only.
+The scheduled run only collects articles and updates the RSS feed. The AI jobs run only when selected in a manual workflow dispatch. The OpenAI digest feature does not need a Gemini key; the Gemini key is only needed if you also want the separate article gists.
 
 Only the newest two articles per region are summary-eligible (up to eight articles total). Gists request 35–55 words, send at most 3,500 source characters, and cap generated output at 150 tokens. The script makes one request per eligible article that does not already have a gist; it does not retry failed API calls. Failed or unavailable summaries remain blank and do not display a Gist Summary control. Records outside the newest-two scope have their old gists cleared.
 
-Article collection does not require the Gemini key. The collection job commits the article JSON and RSS before the separate Gemini jobs start. Gists and the grounded digest each run in their own job, so one Gemini feature failing does not prevent the collection or the other feature from being committed.
+Article collection does not require an AI key. The collection job commits the article JSON and RSS before the optional AI jobs start. Gists and the OpenAI digest each run in their own job, so one feature failing does not prevent the collection or the other feature from being committed.
 
-The final **Gemini AI Education** tab is a separate, optional research scan grounded in Google Search. “Grounded” means Gemini can search the web while preparing its answer and the app displays the source links returned with that answer. It is not a guarantee that every statement is correct, so readers should review the cited sources. This is separate from article collection: the collector makes one Gemini request and saves the response and citations to `data/gemini_digest.json`. The text body is capped at 500 words; source URLs are presented separately and do not count toward that limit. The digest can include public news, classroom experiments, and research. Generation may incur Gemini API and Google Search grounding usage.
+The **AI Education Digest** tab displays an optional education research scan generated by OpenAI's Responses API with its web-search tool. The app displays citation links returned by the API; citations help readers check the original sources but do not guarantee that every statement is correct. The digest is separate from article collection, capped at 500 words, and saved with its source list to `data/ai_education_digest.json`. OpenAI API and web-search usage may incur charges.
 
 To generate or refresh the digest manually:
 
-1. Add `GEMINI_API_KEY` as a GitHub Actions repository secret.
+1. In GitHub, open **Settings → Secrets and variables → Actions → New repository secret**. Set the name to `OPENAI_API_KEY` and the value to your OpenAI API key. Never put the key in frontend code, a committed file, or a GitHub Actions variable.
 2. Open **Actions → Collect education articles → Run workflow**.
-3. Optionally select **Use Gemini for short summaries** and independently select **Generate a Google Search-grounded Gemini education digest with source links**.
-4. Start the workflow. Article collection runs first; the digest job then runs separately and commits a successful result to `data/gemini_digest.json`.
+3. Check **Generate an OpenAI web-search education digest with source links**. Leave **Use Gemini for short summaries** unchecked unless you separately want Gemini gists.
+4. Start the workflow. Article collection runs first; the OpenAI job runs only because you selected it, then commits a successful digest to `data/ai_education_digest.json`.
 
-The digest runs only when its manual checkbox is selected. Scheduled runs do not use Gemini. If no digest file has been generated yet, the tab explains how to enable it. Article collection does not remove or refresh an existing digest.
+The digest runs only when its manual checkbox is selected; scheduled runs do not make OpenAI requests. If no digest file has been generated yet, the tab explains how to enable it. Article collection does not remove or refresh an existing digest.
 
-For a local digest-only test, install the packages from `requirements.txt`, set `GEMINI_API_KEY` in your local terminal environment, and run:
+For a local digest-only test, set `OPENAI_API_KEY` in your local terminal environment and run:
 
 ```sh
 python scripts/collect_articles.py --digest-only
 ```
 
-This makes the Gemini request and writes only `data/gemini_digest.json`; it does not collect articles or rewrite `data/articles.json` or `feed.xml`. Do not paste your API key into chat or commit it to the repository. To make the digest part of the website, serve the site locally over HTTP and refresh the page.
+This makes one OpenAI request and writes only `data/ai_education_digest.json`; it does not collect articles or rewrite `data/articles.json` or `feed.xml`. Do not paste your API key into chat or commit it to the repository. To make the digest part of the website, serve the site locally over HTTP and refresh the page.
 
 ## Website and RSS feed
 
-The client-side app loads `data/articles.json` and renders four region tabs plus **Gemini AI Education**. Region tabs include counts, search is scoped to the selected tab, and cards show a gist disclosure only when summary text exists. The Gemini tab displays the separately generated digest and its citation URLs. Cards distinguish **Web article** results from **Research paper** records. Header and footer markup are loaded from their own HTML fragments at runtime.
+The client-side app loads `data/articles.json` and renders four region tabs plus **AI Education Digest**. Region tabs include counts, search is scoped to the selected tab, and cards show a gist disclosure only when summary text exists. The digest tab displays the separately generated OpenAI digest and its citation URLs. Cards distinguish **Web article** results from **Research paper** records. Header and footer markup are loaded from their own HTML fragments at runtime.
 
 The RSS 2.0 feed is published at [`feed.xml`](feed.xml). The collector generates it from the same final article records that it writes to [`data/articles.json`](data/articles.json).
 
@@ -260,11 +256,4 @@ python3 -m unittest discover -s tests -v
 
 Article collection is already automatic when you manually run the workflow—you don’t need to select a separate option.
 
-In GitHub, go to Actions → Collect education articles → Run workflow. Leave both Gemini options unchecked and click Run workflow to collect articles and update the RSS feed without using Gemini.
-
-
-- the scheduled run only collects articles and updates the RSS feed. Gemini now has two separate jobs, and both are manual-only:
-
-- Select Use Gemini for short summaries to run the gist job.
-- Select Generate a Google Search-grounded Gemini education digest to run the education digest job.
-- Leave both unchecked to run article collection without Gemini.
+In GitHub, go to **Actions → Collect education articles → Run workflow**. Leave both optional inputs unchecked to collect articles and update the RSS feed only. Select **Generate an OpenAI web-search education digest with source links** to refresh the AI Education Digest tab. Add the `OPENAI_API_KEY` repository secret first; the key is used only by the manual digest job. Select **Use Gemini for short summaries** only if you also want the separate article gists.

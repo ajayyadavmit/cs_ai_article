@@ -2,7 +2,7 @@ name: Collect education articles
 
 on:
   schedule:
-    # Article collection runs daily. Gemini features are manual-only.
+    # Article collection runs daily. AI features are manual-only.
     - cron: "15 0 * * *"
 
   workflow_dispatch:
@@ -12,8 +12,8 @@ on:
         required: false
         type: boolean
         default: false
-      generate_gemini_digest:
-        description: "Generate a Google Search-grounded Gemini education digest with source links; incurs API/search usage"
+      generate_openai_digest:
+        description: "Generate an OpenAI web-search education digest with source links; incurs API usage"
         required: false
         type: boolean
         default: false
@@ -111,12 +111,12 @@ jobs:
             echo "No gist summary changes to publish."
           fi
 
-  generate-gemini-education:
+  generate-openai-education:
     needs: [collect-articles, generate-gist-summaries]
     if: >-
       always() &&
       github.event_name == 'workflow_dispatch' &&
-      inputs.generate_gemini_digest &&
+      inputs.generate_openai_digest &&
       needs.collect-articles.result == 'success'
     runs-on: ubuntu-latest
 
@@ -136,23 +136,23 @@ jobs:
           python -m pip install --upgrade pip
           pip install -r requirements.txt
 
-      - name: Generate Google Search-grounded Gemini digest
+      - name: Generate OpenAI web-search education digest
         env:
-          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-          GEMINI_SEARCH_MODEL: gemini-3.8-flash
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          OPENAI_DIGEST_MODEL: gpt-4.1-mini
         run: python scripts/collect_articles.py --digest-only
 
-      - name: Commit and push Gemini digest
+      - name: Commit and push OpenAI education digest
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
-          git add data/gemini_digest.json
+          git add data/ai_education_digest.json
           if ! git diff --cached --quiet; then
-            git commit -m "Update Gemini education digest"
+            git commit -m "Update AI education digest"
             git fetch origin main
             git rebase origin/main
             git push origin HEAD:refs/heads/main
           else
-            echo "No Gemini digest changes to publish."
+            echo "No AI education digest changes to publish."
           fi
