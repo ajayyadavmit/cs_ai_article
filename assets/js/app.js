@@ -75,6 +75,63 @@ function addText(parent, tag, className, value) {
   return element;
 }
 
+function appendDigestInline(parent, text) {
+  const pattern = /\*\*([^*]+)\*\*|\[([^\]]+)\]\((https?:\/\/[^)\s]+)(?:\s+"[^"]*")?\)/g;
+  let lastIndex = 0;
+  for (const match of text.matchAll(pattern)) {
+    parent.append(document.createTextNode(text.slice(lastIndex, match.index)));
+    if (match[1]) {
+      addText(parent, "strong", "", match[1]);
+    } else {
+      const url = safeArticleUrl(match[3]);
+      if (url) {
+        const link = addText(parent, "a", "", match[2]);
+        link.href = url;
+        link.target = "_blank";
+        link.rel = "noopener noreferrer";
+      } else {
+        parent.append(document.createTextNode(match[0]));
+      }
+    }
+    lastIndex = match.index + match[0].length;
+  }
+  parent.append(document.createTextNode(text.slice(lastIndex)));
+}
+
+function renderDigestText(parent, text) {
+  const normalized = text
+    .replace(/\r\n?/g, "\n")
+    .replace(/\s+(?=#{1,3}\s)/g, "\n\n")
+    .replace(/\s+-\s+(?=\[)/g, "\n- ")
+    .replace(/\s+\*\*([^*]{4,80})\*\*(?=\s|$)/g, "\n\n### $1\n\n")
+    .trim();
+  const blocks = normalized.split(/\n\s*\n/);
+  for (const block of blocks) {
+    const heading = block.match(/^#{1,3}\s+(.+)$/);
+    if (heading) {
+      const element = addText(parent, "h3", "education-digest-heading", "");
+      appendDigestInline(element, heading[1]);
+      continue;
+    }
+    const lines = block.split("\n");
+    const listItems = lines.map((line) => line.match(/^\s*[-*]\s+(.+)$/));
+    if (listItems.every(Boolean)) {
+      const list = document.createElement("ul");
+      for (const item of listItems) {
+        const listItem = document.createElement("li");
+        appendDigestInline(listItem, item[1]);
+        list.append(listItem);
+      }
+      parent.append(list);
+      continue;
+    }
+    const paragraph = document.createElement("p");
+    paragraph.className = "education-digest-paragraph";
+    appendDigestInline(paragraph, lines.join(" "));
+    parent.append(paragraph);
+  }
+}
+
 function createArticleCard(article) {
   const card = document.createElement("article");
   card.className = "article-card";
@@ -231,7 +288,10 @@ function renderEducationDigest(queryTerms) {
   const card = document.createElement("article");
   card.className = "article-card education-digest";
   addText(card, "p", "eyebrow", "OPENAI WEB SEARCH");
-  addText(card, "p", "education-digest-text", educationDigest.text);
+  const digestContent = document.createElement("div");
+  digestContent.className = "education-digest-text";
+  renderDigestText(digestContent, educationDigest.text);
+  card.append(digestContent);
   if (educationDigest.generated_at) {
     const generatedDate = new Date(educationDigest.generated_at);
     if (!Number.isNaN(generatedDate.getTime())) {

@@ -361,7 +361,25 @@ kbd {
   text-underline-offset: 3px;
 }
 .education-digest-text {
-  white-space: pre-wrap;
+  line-height: 1.7;
+}
+.education-digest-heading {
+  margin: 20px 0 7px;
+  font-size: 15px;
+}
+.education-digest-paragraph {
+  margin: 0 0 13px;
+  color: #526158;
+  font-size: 13px;
+  line-height: 1.7;
+}
+.education-digest-text ul {
+  margin: 0 0 15px;
+  padding-left: 22px;
+}
+.education-digest-text li {
+  margin: 6px 0;
+  color: #526158;
 }
 .education-sources-heading {
   margin: 22px 0 8px;

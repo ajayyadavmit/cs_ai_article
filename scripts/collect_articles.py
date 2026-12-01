@@ -684,7 +684,10 @@ def parse_openai_digest_response(response: Any) -> dict[str, Any]:
                 seen_urls.add(url)
                 sources.append({"title": str(title), "url": clean_url(url)})
 
-    digest_text = " ".join(" ".join(digest_parts).split()[:OPENAI_DIGEST_MAX_WORDS])
+    digest_text = "\n\n".join(digest_parts).strip()
+    words = list(re.finditer(r"\S+", digest_text))
+    if len(words) > OPENAI_DIGEST_MAX_WORDS:
+        digest_text = digest_text[:words[OPENAI_DIGEST_MAX_WORDS - 1].end()].rstrip()
     if not digest_text:
         raise RuntimeError("OpenAI returned an empty education digest.")
     if not sources:
@@ -703,7 +706,12 @@ def generate_openai_digest() -> dict[str, Any]:
 news, classroom experiments, and research. Summarize the most useful recent
 developments in at most 500 words. Focus on what the work suggests about where
 computer science education research and practice are going. Be factual, avoid
-unsupported claims, and cite the web sources you use."""
+unsupported claims, and cite the web sources you use.
+
+Format the response as readable Markdown: begin with a short overview, then use
+short sections with level-three headings on their own lines and blank lines
+between sections. Use concise paragraphs or bullets. Do not put source URLs in
+the prose; the application displays citations separately."""
     response = get_session().post(
         "https://api.openai.com/v1/responses",
         headers={"Authorization": f"Bearer {OPENAI_API_KEY}"},

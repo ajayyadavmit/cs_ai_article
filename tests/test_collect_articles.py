@@ -277,6 +277,29 @@ class OpenAIDigestTests(unittest.TestCase):
         with self.assertRaisesRegex(RuntimeError, "no cited web search"):
             collect_articles.parse_openai_digest_response(response)
 
+    def test_digest_preserves_markdown_sections(self):
+        response = {
+            "output": [{
+                "type": "message",
+                "content": [{
+                    "type": "output_text",
+                    "text": "Overview.\n\n### Recent trends\n\nA useful finding.",
+                    "annotations": [{
+                        "type": "url_citation",
+                        "title": "Source",
+                        "url": "https://example.org/research",
+                    }],
+                }],
+            }],
+        }
+
+        digest = collect_articles.parse_openai_digest_response(response)
+
+        self.assertEqual(
+            digest["text"],
+            "Overview.\n\n### Recent trends\n\nA useful finding.",
+        )
+
     def test_digest_uses_openai_responses_web_search(self):
         api_response = SimpleNamespace(
             status_code=200,
