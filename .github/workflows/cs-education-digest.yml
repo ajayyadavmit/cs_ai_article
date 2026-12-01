@@ -8,7 +8,7 @@ on:
   workflow_dispatch:
     inputs:
       generate_summaries:
-        description: "Use Gemini for summaries on up to 2 newest articles per region; incurs API usage"
+        description: "Use Gemini for summaries on the newest articles per region; incurs API usage"
         required: false
         type: boolean
         default: false

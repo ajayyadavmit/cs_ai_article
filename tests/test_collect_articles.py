@@ -2,6 +2,7 @@ import json
 import tempfile
 import unittest
 import xml.etree.ElementTree as ET
+from datetime import date, timedelta
 from pathlib import Path
 from types import ModuleType, SimpleNamespace
 from unittest.mock import patch
@@ -80,17 +81,18 @@ class RegionClassificationTests(unittest.TestCase):
 
 
 class SummaryScopeTests(unittest.TestCase):
-    def test_only_newest_two_per_region_remain_summary_eligible(self):
+    def test_newest_configured_count_per_region_remains_summary_eligible(self):
+        article_count = collect_articles.MAX_SUMMARIES_PER_REGION + 3
         articles = [
             {
                 "url": f"https://example.org/{region}/{day}",
                 "region": region,
-                "published": f"2026-03-{day:02d}",
+                "published": (date(2026, 1, 1) + timedelta(days=day)).isoformat(),
                 "summary": "Existing gist",
                 "summary_status": "ok",
             }
             for region in collect_articles.REGIONS
-            for day in range(1, 8)
+            for day in range(article_count)
         ]
 
         eligible = collect_articles.prepare_summary_scope(articles)
@@ -100,12 +102,24 @@ class SummaryScopeTests(unittest.TestCase):
             len(collect_articles.REGIONS) * collect_articles.MAX_SUMMARIES_PER_REGION,
         )
         for region in collect_articles.REGIONS:
-            dates = [a["published"] for a in eligible if a["region"] == region]
+            dates = sorted(
+                a["published"] for a in eligible if a["region"] == region
+            )
             self.assertEqual(
                 dates,
-                [f"2026-03-{day:02d}" for day in range(7, 5, -1)],
+                [
+                    (
+                        date(2026, 1, 1)
+                        + timedelta(days=day)
+                    ).isoformat()
+                    for day in range(
+                        article_count - collect_articles.MAX_SUMMARIES_PER_REGION,
+                        article_count,
+                    )
+                ],
             )
-        excluded = [a for a in articles if a["published"].endswith(("01", "02", "03", "04", "05"))]
+        eligible_urls = {article["url"] for article in eligible}
+        excluded = [article for article in articles if article["url"] not in eligible_urls]
         self.assertTrue(all(not a["summary"] for a in excluded))
         self.assertTrue(all(a["summary_status"] == "not_requested" for a in excluded))
 

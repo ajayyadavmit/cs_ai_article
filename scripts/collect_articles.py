@@ -33,7 +33,7 @@ MAX_GLOBAL_ARTICLES = 40
 REGIONAL_ARTICLE_TARGET = 15
 OLDER_ARTICLE_LIMIT_DAYS = 365
 
-# At most two newest articles in EACH region can have summaries.
+# At most MAX_SUMMARIES_PER_REGION newest articles in each region can have summaries.
 MAX_SUMMARIES_PER_REGION = 4
 OPENAI_DIGEST_MAX_WORDS = 500
 

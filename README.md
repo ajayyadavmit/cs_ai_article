@@ -119,8 +119,6 @@ This makes one OpenAI request and writes only `data/ai_education_digest.json`; i
 
 ## Website and RSS feed
 
-The client-side app loads `data/articles.json` and renders four region tabs plus **AI Education Digest**. Region tabs include counts, search is scoped to the selected tab, and cards show a gist disclosure only when summary text exists. The digest tab displays the separately generated OpenAI digest and its citation URLs. Cards distinguish **Web article** results from **Research paper** records. Header and footer markup are loaded from their own HTML fragments at runtime.
-
 The RSS 2.0 feed is published at [`feed.xml`](feed.xml). The collector generates it from the same final article records that it writes to [`data/articles.json`](data/articles.json).
 
 ### How the RSS feed is generated
@@ -257,3 +255,32 @@ python3 -m unittest discover -s tests -v
 Article collection is already automatic when you manually run the workflow—you don’t need to select a separate option.
 
 In GitHub, go to **Actions → Collect education articles → Run workflow**. Leave both optional inputs unchecked to collect articles and update the RSS feed only. Select **Generate an OpenAI web-search education digest with source links** to refresh the AI Education Digest tab. Add the `OPENAI_API_KEY` repository secret first; the key is used only by the manual digest job. Select **Use Gemini for short summaries** only if you also want the separate article gists.
+
+
+## How it works
+
+- `scripts/collect_articles.py` finds and scores articles using Google News RSS and Crossref.
+- `data/articles.json` and `feed.xml` contain the collected results.
+- Optional Gemini gists are limited by `MAX_SUMMARIES_PER_REGION`.
+- The optional AI Education Digest uses OpenAI web search and is saved in `data/ai_education_digest.json`.
+- `index.html` and `assets/` render the website from these data files.
+
+## Settings
+
+Edit the named settings near the top of `scripts/collect_articles.py`, including `SEARCH_QUERIES`, `TOPIC_KEYWORDS`, `REGIONS`, `MAX_SUMMARIES_PER_REGION`, `GENERATE_SUMMARIES`, and `OPENAI_DIGEST_MODEL`. Keep the test expectations and website behavior based on these settings rather than duplicating their values.
+
+
+## Tests
+
+`tests/test_collect_articles.py` contains automated checks for collector behavior, such as region classification, summary eligibility, RSS output, digest parsing, and error handling. Tests use sample data and mocked external calls, so they do not need API keys or make real AI requests.
+
+Run them with:
+
+```sh
+python3 -m unittest discover -s tests -v
+```
+
+GitHub Actions runs this command before collection. A failure stops the workflow so unexpected behavior is not published. Tests help catch regressions but cannot guarantee that every live website or external API will always work.
+
+
+

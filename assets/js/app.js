@@ -344,20 +344,11 @@ async function loadArticles() {
   const data = await response.json();
   if (!Array.isArray(data)) throw new Error("Article data must be a JSON array.");
 
-  const latestSummariesByRegion = Object.fromEntries(regions.map((region) => [
-    region,
-    data.filter((article) => (article.region || inferRegion(article)) === region)
-      .sort((a, b) => (b.published || "").localeCompare(a.published || ""))
-      .slice(0, 2),
-  ]));
-  const latestArticleUrls = new Set(
-    Object.values(latestSummariesByRegion).flat().map((article) => article.url),
-  );
   articles = data.map((article) => ({
     ...article,
     region: regions.includes(article.region) ? article.region : inferRegion(article),
     country: article.country || inferCountry(article),
-    summary: latestArticleUrls.has(article.url) ? article.summary : "",
+    summary: article.summary,
   })).sort((a, b) => (b.published || "").localeCompare(a.published || ""));
 
   const digestResponse = await fetch("data/ai_education_digest.json");
