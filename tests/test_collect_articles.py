@@ -324,7 +324,7 @@ class OpenAIDigestTests(unittest.TestCase):
             self.assertEqual(headers["Authorization"], "Bearer test-key")
             self.assertEqual(json["model"], collect_articles.OPENAI_DIGEST_MODEL)
             self.assertEqual(json["tools"], [{"type": "web_search"}])
-            self.assertEqual(timeout, 120)
+            self.assertEqual(timeout, 320)
             return api_response
 
         http_session = SimpleNamespace(post=post)
