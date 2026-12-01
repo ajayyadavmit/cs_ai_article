@@ -34,7 +34,7 @@ REGIONAL_ARTICLE_TARGET = 15
 OLDER_ARTICLE_LIMIT_DAYS = 365
 
 # At most two newest articles in EACH region can have summaries.
-MAX_SUMMARIES_PER_REGION = 2
+MAX_SUMMARIES_PER_REGION = 4
 OPENAI_DIGEST_MAX_WORDS = 500
 
 # Limit source text passed to Gemini to reduce token usage.
@@ -44,7 +44,7 @@ SECONDS_BETWEEN_GEMINI_CALLS = 1
 
 # RSS feed links. Override SITE_URL for a custom GitHub Pages domain.
 SITE_URL = os.getenv(
-    "SITE_URL", "https://ajayyadavmit.github.io/cs_ai_education"
+    "SITE_URL", "https://ajayyadavmit.github.io/cs_ai_article"
 ).rstrip("/")
 
 # Tune these phrases to change the relevance score and article tags.
@@ -626,11 +626,12 @@ def generate_gist(article: dict[str, Any], article_text: str) -> str:
     if len(source_text) < 80:
         raise ValueError("The article text or RSS description is too short to summarize.")
 
-    prompt = f"""Write a factual 35-55 word gist for a reader interested in {SUMMARY_AUDIENCE}.
+    prompt = f"""Write a factual 100-255 word gist for a reader interested in {SUMMARY_AUDIENCE}.
 Use only information supported by this source. Return plain text with these labels:
 Main idea: ...
 Classroom use: ...
 Why it is useful: ...
+Problem Identified: ....
 
 Title: {article.get('title', '')}
 Source text:
@@ -640,7 +641,7 @@ Source text:
         response = client.models.generate_content(
             model=GEMINI_MODEL,
             contents=prompt,
-            config={"max_output_tokens": 150, "temperature": 0.2},
+            config={"max_output_tokens": 220, "temperature": 0.8},
         )
     finally:
         client.close()
@@ -702,11 +703,13 @@ def generate_openai_digest() -> dict[str, Any]:
             "OpenAI digest generation was requested, but OPENAI_API_KEY is not configured."
         )
 
-    prompt = """Search the web for recent computer science education and AI in education
-news, classroom experiments, and research. Summarize the most useful recent
-developments in at most 500 words. Focus on what the work suggests about where
-computer science education research and practice are going. Be factual, avoid
+    prompt = """Search for recent computer science education and AI in education
+news, blogs, videos, classroom experiments, and research. Summarize the most useful recent
+developments in at most 1000 words. Focus on what the work suggests about where
+computer science education research or AI Education research are going. Be factual, avoid
 unsupported claims, and cite the web sources you use.
+
+Write in separate paragraph about the "PROBLEMS in the Computer SCIENCE EDUCATION"
 
 Format the response as readable Markdown: begin with a short overview, then use
 short sections with level-three headings on their own lines and blank lines
@@ -719,9 +722,9 @@ the prose; the application displays citations separately."""
             "model": OPENAI_DIGEST_MODEL,
             "tools": [{"type": "web_search"}],
             "input": prompt,
-            "max_output_tokens": 1100,
+            "max_output_tokens": 1500,
         },
-        timeout=120,
+        timeout=320,
     )
     response.raise_for_status()
     digest = parse_openai_digest_response(response.json())
