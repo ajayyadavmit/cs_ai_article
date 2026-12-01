@@ -151,7 +151,7 @@ python scripts/collect_articles.py
 
 This requires the collector's Python dependencies and internet access to Google News RSS and Crossref, but not a Gemini API key. After a successful run, review both `data/articles.json` and `feed.xml`. To preview the site and feed locally, start the HTTP server and open `http://localhost:8000` and `http://localhost:8000/feed.xml`.
 
-GitHub Actions runs the collector on its daily schedule or when manually started. If the generated JSON or RSS changed, the workflow commits and pushes only `data/articles.json` and `feed.xml`; GitHub Pages then serves the updated `feed.xml`. The public feed URL is [`https://ajayyadavmit.github.io/cs_ai_education/feed.xml`](https://ajayyadavmit.github.io/cs_ai_education/feed.xml).
+GitHub Actions runs the collector on its daily schedule or when manually started. If the generated JSON or RSS changed, the workflow commits and pushes only `data/articles.json` and `feed.xml`; GitHub Pages then serves the updated `feed.xml`. The public feed URL is [`https://ajayyadavmit.github.io/cs_ai_article/feed.xml`](https://ajayyadavmit.github.io/cs_ai_article/feed.xml).
 
 ### Run the website locally
 
@@ -281,6 +281,5 @@ python3 -m unittest discover -s tests -v
 ```
 
 GitHub Actions runs this command before collection. A failure stops the workflow so unexpected behavior is not published. Tests help catch regressions but cannot guarantee that every live website or external API will always work.
-
 
 

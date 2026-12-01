@@ -49,7 +49,7 @@ jobs:
       # This job only discovers and publishes articles and RSS.
       - name: Collect articles and update feed
         env:
-          SITE_URL: https://ajayyadavmit.github.io/cs_ai_education
+          SITE_URL: https://ajayyadavmit.github.io/cs_ai_article
         run: python scripts/collect_articles.py
 
       - name: Commit and push article data and RSS
@@ -93,7 +93,7 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_MODEL: gemini-3.5-flash-lite
           GENERATE_SUMMARIES: "true"
-          SITE_URL: https://ajayyadavmit.github.io/cs_ai_education
+          SITE_URL: https://ajayyadavmit.github.io/cs_ai_article
         run: python scripts/collect_articles.py --summaries-only
 
       - name: Commit and push gist summaries
