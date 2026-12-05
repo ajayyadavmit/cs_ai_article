@@ -1,5 +1,271 @@
 [
   {
+    "title": "Artificial Intelligence in Medical Education and Assessment: The next step in the IT Revolution",
+    "url": "https://doi.org/10.12688/f1000research.173611.2",
+    "rss_url": "https://doi.org/10.12688/f1000research.173611.2",
+    "publisher": "F1000Research",
+    "author": "Sami Shaban, Mohi Eldin Magzoub",
+    "published": "2026-12-05",
+    "year": "2026",
+    "description": "The digital revolution is transforming medical education as Information Technology (IT) and Artificial Intelligence (AI) have become major factors in driving innovation. Digital platforms and AI-trained immersive simulation systems are making learning more accessible, efficient and personalized. This narrative review, based on searches of PubMed, Google Scholar and Scopus (January 2010 to December 2025), thematically synthesizes the current literature on the integration of IT/AI and medical education from reviews, empirical investigations, and expert opinion. Key areas of focus are e-learning and blended learning, virtual and augmented reality simulations, intelligent tutoring systems, and AI-based curriculum development, assessment generation and grading. Controlled evidence, which is stronger for blended learning, virtual reality and virtual patients than for newer AI tools, suggests that these tools can increase knowledge retention, encourage clinical reasoning, and provide safe environments for skills acquisition. Adaptive learning and automated testing help to individualize learning, while deep learning models that synthesize realistic virtual patients can foster communication",
+    "affiliations": "Medical Education Al Ain Abu Dhabi United Arab Emirates University College of Medicine and Health Sciences Medical Education Al Ain Abu Dhabi United Arab Emirates University College of Medicine and Health Sciences",
+    "score": 26,
+    "categories": [
+      "AI Learning Materials",
+      "AI in Education",
+      "Teaching and Learning Analytics"
+    ],
+    "region": "Global",
+    "country": "",
+    "location_basis": "unknown",
+    "source": "Crossref",
+    "content_type": "Research paper",
+    "summary": "",
+    "summary_status": "pending",
+    "first_seen": "2026-12-05",
+    "collected_at": "2026-12-05"
+  },
+  {
+    "title": "&lt;b&gt;Strengthening Learning Administration in Resource-Constrained &lt;i&gt;Pesantren&lt;/i&gt;: an Urban Muslim Community Case Study in Selangor, Malaysia&lt;/b&gt;",
+    "url": "https://doi.org/10.58518/madinah.v13i2.5671",
+    "rss_url": "https://doi.org/10.58518/madinah.v13i2.5671",
+    "publisher": "Madinah: Jurnal Studi Islam",
+    "author": "Syafiqa Nur Hidayah, Muhammad Nur Hasan",
+    "published": "2026-12-05",
+    "year": "2026",
+    "description": "Pondok Pesantren An-Nahdloh, which serves an urban Muslim community in Selangor, Malaysia, faces significant challenges in educational management due to the limited number of permanent teaching staff. The pondok is located in Tanjung Sepat, about 2.7 km from the coast. This study aims to analyze the strategies for strengthening learning administration at the institution using a qualitative case study approach. Data were collected through participatory observation, semi-structured interviews with three informants, and document analysis during the research period, and priorities were determined through Matrix Ranking. The results indicate that the absence of systematic Teaching Modules/Lesson Plans (RPP) and the un-digitized management of student data were the two highest-priority problems (Matrix Ranking scores of 38 and 37) hindering the orderliness of learning administration. In response, the intervention program was designed through two main strategies: (1) the procurement and preparation of Teaching Modules for the Junior High School level (nine subjects, grades VII–IX), accompanied by knowledge transfer to the ustadz regarding their development techniques, and (2) the creation ",
+    "affiliations": "Universitas Tarbiyatut Tholabah Lamongan Universitas Tarbiyatut Tholabah Lamongan Universitas Tarbiyatut Tholabah Lamongan International Islamic University Malaysia Universiti Sains Islam Malaysia",
+    "score": 13,
+    "categories": [
+      "Teaching and Learning Analytics"
+    ],
+    "region": "Global",
+    "country": "",
+    "location_basis": "unknown",
+    "source": "Crossref",
+    "content_type": "Research paper",
+    "summary": "",
+    "summary_status": "pending",
+    "first_seen": "2026-12-05",
+    "collected_at": "2026-12-05"
+  },
+  {
+    "title": "Atmospheric Regulation in the Age of Generative AI: The Sovereign Hive and the Tutor-in-the-Loop (TITL) Framework for Equity in Further Education",
+    "url": "https://doi.org/10.35542/osf.io/jqaxz",
+    "rss_url": "https://doi.org/10.35542/osf.io/jqaxz",
+    "publisher": "Center for Open Science",
+    "author": "Mary Beth Herron",
+    "published": "2026-12-05",
+    "year": "2026",
+    "description": "As generative AI permeates education, a divide has emerged between those reaping a “productivity dividend” and those facing cognitive collapse through invisible offloading. This paper introduces a conceptual framework developed through practitioner-led inquiry in an Irish Youthreach setting, centring marginalised Further Education and Training learners.Mars Gravity (MG) to describe the intensified pressure of overlapping neurodivergent, social, and psychological burdens. When these exceed available resources, learners enter Barren Mars Gravity (BMG), a state of cognitive and relational collapse. To address this, the paper introduces the Sovereign Hive, a relational learning environment functioning as an atmospheric regulator, and the Tutor-in-the-Loop (TITL) framework, which operationalises a Mars Zone of Proximal Development, prioritising harmony and co-regulation over traditional instruction.Central to this space is the Abditory: a shame-proof digital environment for AI experimentation. Through a structured Standard Operating Procedure for TITL, the paper demonstrates how “relational witnessing” transitions learners from BMG toward Emancipated Mars Gravity (EMG). Situated within ",
+    "affiliations": "",
+    "score": 11,
+    "categories": [
+      "AI in Education"
+    ],
+    "region": "Global",
+    "country": "",
+    "location_basis": "unknown",
+    "source": "Crossref",
+    "content_type": "Research paper",
+    "summary": "",
+    "summary_status": "pending",
+    "first_seen": "2026-12-05",
+    "collected_at": "2026-12-05"
+  },
+  {
+    "title": "AUTHOR DECLARATIONS AND GENERATIVE AI A scoping paper on AI Declarations in education",
+    "url": "https://doi.org/10.35542/osf.io/stpr9",
+    "rss_url": "https://doi.org/10.35542/osf.io/stpr9",
+    "publisher": "Center for Open Science",
+    "author": "Craig Bellamy",
+    "published": "2026-12-05",
+    "year": "2026",
+    "description": "Generative AI makes it harder to tell what a submission shows about student learning. This scoping paper looks at how AI declarations can help assessors understand AI-assisted work: what the AI contributed, what the student did, and how outputs were checked. It compares disclosure practices in publishing and broadcasting and draws on a La Trobe University survey to examine students’ experiences of declaring AI use. The paper argues that declarations are self-reported evidence that can guide AI use and prompt reflection but cannot establish authorship or learning on their own.",
+    "affiliations": "",
+    "score": 11,
+    "categories": [
+      "AI in Education"
+    ],
+    "region": "Global",
+    "country": "",
+    "location_basis": "unknown",
+    "source": "Crossref",
+    "content_type": "Research paper",
+    "summary": "",
+    "summary_status": "pending",
+    "first_seen": "2026-12-05",
+    "collected_at": "2026-12-05"
+  },
+  {
+    "title": "AUTHOR DECLARATIONS AND GENERATIVE AI A scoping paper on AI Declarations in education",
+    "url": "https://doi.org/10.35542/osf.io/stpr9_v1",
+    "rss_url": "https://doi.org/10.35542/osf.io/stpr9_v1",
+    "publisher": "Center for Open Science",
+    "author": "Craig Bellamy",
+    "published": "2026-12-05",
+    "year": "2026",
+    "description": "Generative AI makes it harder to tell what a submission shows about student learning. This scoping paper looks at how AI declarations can help assessors understand AI-assisted work: what the AI contributed, what the student did, and how outputs were checked. It compares disclosure practices in publishing and broadcasting and draws on a La Trobe University survey to examine students’ experiences of declaring AI use. The paper argues that declarations are self-reported evidence that can guide AI use and prompt reflection but cannot establish authorship or learning on their own.",
+    "affiliations": "",
+    "score": 11,
+    "categories": [
+      "AI in Education"
+    ],
+    "region": "Global",
+    "country": "",
+    "location_basis": "unknown",
+    "source": "Crossref",
+    "content_type": "Research paper",
+    "summary": "",
+    "summary_status": "not_requested",
+    "first_seen": "2026-12-05",
+    "collected_at": "2026-12-05"
+  },
+  {
+    "title": "Development of an Augmented Reality-Based IPAS Learning Model Integrated with Psychosocial Values to Improve Emotional Balance and Learning Motivation Among Elementary School Students",
+    "url": "https://doi.org/10.52060/mp.v11i2.4846",
+    "rss_url": "https://doi.org/10.52060/mp.v11i2.4846",
+    "publisher": "Jurnal Muara Pendidikan",
+    "author": "Andam Yulianti Andam, Febriady Huta Uruk",
+    "published": "2026-12-05",
+    "year": "2026",
+    "description": "This study aims to develop an Integrated Science (IPAS) learning model based on Augmented Reality (AR) integrated with psychosocial values and to test its validity, practicality, and effectiveness in improving emotional balance and learning motivation of elementary school students. The study used Research and Development (R&D) method with Plomp's model which includes needs analysis, design, development, validation, revision, practicality test, and effectiveness test stages. The results showed that the developed learning model obtained an average validation of 90.47% in the very valid category. Practicality test obtained an average of 91.50% in the very practical category. Effectiveness test showed an increase in emotional balance from 62.40 to 78.60 (N-gain=0.43) and learning motivation from 64.20 to 82.10 (N-gain=0.50), both in the medium category. This study concludes that the AR-based IPAS learning model integrated with psychosocial values is declared very valid, very practical, and shows initial effectiveness in improving emotional balance and learning motivation of elementary school students.",
+    "affiliations": "STKIP Muhammadiyah Sungai Penuh, Indonesia STKIP Muhammadiyah Sungai Penuh, Indonesia STKIP Muhammadiyah Sungai Penuh, Indonesia STKIP Muhammadiyah Sungai Penuh, Indonesia",
+    "score": 11,
+    "categories": [
+      "Student Activities and Assessment"
+    ],
+    "region": "Global",
+    "country": "",
+    "location_basis": "unknown",
+    "source": "Crossref",
+    "content_type": "Research paper",
+    "summary": "",
+    "summary_status": "not_requested",
+    "first_seen": "2026-12-05",
+    "collected_at": "2026-12-05"
+  },
+  {
+    "title": "The Effect of the STAD Cooperative Learning Model Supported by Wordwallon Science Learning Outcomes",
+    "url": "https://doi.org/10.52060/mp.v11i2.4444",
+    "rss_url": "https://doi.org/10.52060/mp.v11i2.4444",
+    "publisher": "Jurnal Muara Pendidikan",
+    "author": "Aquilla Diani Br Barus, Frikson Purba",
+    "published": "2026-12-05",
+    "year": "2026",
+    "description": "This study aims to determine the effect of implementing the cooperative learning model of the Student Teams Achievement Division (STAD) type assisted by Wordwall media on the learning outcomes of elementary school students in Integrated Science and Social Studies (IPAS). This study employed an experimental method with a One Group Pretest-Posttest Design. The population consisted of all 26 fourth-grade students, who were also selected as the research sample using a total sampling technique. Data were collected using a multiple-choice test instrument that had undergone validity and reliability testing, as well as a questionnaire to determine students’ responses to the implementation of the learning model. The results showed that the mean pretest score increased from 53.6 to 77.30 on the posttest, indicating improved learning outcomes after implementing the learning model. The hypothesis test using a t-test showed that the calculated t-value (tcount) of 8.32 was greater than the critical t-value (ttable) of 2.064 at a 5% significance level; therefore, H₁ was accepted, and H₀ was rejected. These findings indicate that implementing the cooperative learning model of the Student Teams Ach",
+    "affiliations": "Universitas Katolik Santo Thomas Medan, Indonesia Universitas Katolik Santo Thomas Medan, Indonesia Universitas Katolik Santo Thomas Medan, Indonesia",
+    "score": 11,
+    "categories": [
+      "Student Activities and Assessment"
+    ],
+    "region": "Global",
+    "country": "",
+    "location_basis": "unknown",
+    "source": "Crossref",
+    "content_type": "Research paper",
+    "summary": "",
+    "summary_status": "not_requested",
+    "first_seen": "2026-12-05",
+    "collected_at": "2026-12-05"
+  },
+  {
+    "title": "Reconstructing the Epistemology of Islamic Education in the Era of Artificial Intelligence: A Philosophical Inquiry into the Authority and Validity of Religious Knowledge",
+    "url": "https://doi.org/10.58578/mikailalsys.v4i3.12913",
+    "rss_url": "https://doi.org/10.58578/mikailalsys.v4i3.12913",
+    "publisher": "Journal of Multidisciplinary Science: MIKAILALSYS",
+    "author": "Muhammad Salman Alfarisi, Wahyu Agung Saputra",
+    "published": "2026-12-05",
+    "year": "2026",
+    "description": "Generative artificial intelligence (GenAI) has changed how students access, interpret, and verify religious information, raising questions about the sources and authority of the answers they receive. This study examines the epistemic role of GenAI in Islamic education, focusing on religious authority and the validity of religious knowledge. It used an exploratory qualitative and philosophical design, drawing on semi-structured interviews, non-participant observation, and documentation. The data were analyzed thematically and conceptually. The analysis found that GenAI can produce rapid, fluent answers whose depth, contextual accuracy, and adherence to scholarly standards require scrutiny. Key concerns included fabricated information, inaccurate references, oversimplified religious disagreements, and a tendency to treat generated answers as authoritative. The study identifies Islamic boarding school practices, including talaqqi, sorogan, bandongan, turats studies, and bahtsul masa’il, as resources for evaluating generated claims through tabayyun and tathabbut. It proposes using GenAI as a secondary tool for working with religious texts, subject to human judgment, teacher guidance, s",
+    "affiliations": "",
+    "score": 9,
+    "categories": [
+      "AI in Education"
+    ],
+    "region": "Global",
+    "country": "",
+    "location_basis": "unknown",
+    "source": "Crossref",
+    "content_type": "Research paper",
+    "summary": "",
+    "summary_status": "not_requested",
+    "first_seen": "2026-12-05",
+    "collected_at": "2026-12-05"
+  },
+  {
+    "title": "Role Of AI In Education: Opportunities, Challenges and Future Trends",
+    "url": "https://doi.org/10.64643/ijirt211717",
+    "rss_url": "https://doi.org/10.64643/ijirt211717",
+    "publisher": "International Journal of Innovative Research in Technology",
+    "author": "Not listed",
+    "published": "2026-12-05",
+    "year": "2026",
+    "description": "",
+    "affiliations": "",
+    "score": 9,
+    "categories": [
+      "AI in Education"
+    ],
+    "region": "Global",
+    "country": "",
+    "location_basis": "unknown",
+    "source": "Crossref",
+    "content_type": "Research paper",
+    "summary": "",
+    "summary_status": "not_requested",
+    "first_seen": "2026-12-05",
+    "collected_at": "2026-12-05"
+  },
+  {
+    "title": "التصميم التعليمي المدعوم بالذكاء الاصطناعي التوليدي لتقديم منهج اللغة الإنجليزية عبر الأنماط المتعددة في التعليم العام السعودي: إطار تخطيطي تكاملي مستند إلى الأدلة",
+    "url": "https://doi.org/10.68704/ijeit.c6.34",
+    "rss_url": "https://doi.org/10.68704/ijeit.c6.34",
+    "publisher": "وقائع المؤتمر الدولي السادس لتطبيقات الذكاء الاصطناعي في تطوير التعليم الرقمي بالعالم العربي",
+    "author": "سميره ع تيق عائض العتيبي",
+    "published": "2026-12-05",
+    "year": "2026",
+    "description": "Saudi general-education English curricula are available in print and digital formats, yet lesson planning across face-to-face, online and the blended modalities requires instructional-design adaptations. This study aimed to: 1- identify instructional-design principles and EFL pedagogical requirements for cross-model curriculum delivery, 2- examine GenAI support for planning decisions and 3- critically assess whether existing frameworks integrate these elements. An integrative literature review of (72) research sources and documentary analysis of (5) Saudi educational documents used a structured evidence matrix for critical appraisal and synthesis. Findings identified five curriculum delivery-planning requirements, clarified how GenAI may support teacher planning subject to teacher validation and revealed an integration gap in the reviewed frameworks, informing the proposed (GenAI-DP) framework. The study recommends expert and field evaluation of the framework and investigation of authorized, secure GenAI integration into Madrasati platform to support cross-model delivery.",
+    "affiliations": "وزارة التعليم- إدارة التعليم بالطائف-",
+    "score": 8,
+    "categories": [
+      "Education Technology"
+    ],
+    "region": "Global",
+    "country": "",
+    "location_basis": "unknown",
+    "source": "Crossref",
+    "content_type": "Research paper",
+    "summary": "",
+    "summary_status": "not_requested",
+    "first_seen": "2026-12-05",
+    "collected_at": "2026-12-05"
+  },
+  {
+    "title": "From Approving Outputs to Authoring Judges: Second-Order Labelling in Institutionally-Embedded Educational AI",
+    "url": "https://doi.org/10.35542/osf.io/8vdme",
+    "rss_url": "https://doi.org/10.35542/osf.io/8vdme",
+    "publisher": "Center for Open Science",
+    "author": "Zeki Göksal",
+    "published": "2026-12-05",
+    "year": "2026",
+    "description": "An earlier paper in this series argued that, in an educational AI system owned by a single institution and connected to its live operation, human approval is not only a safety control but the mechanism by which the system's supervision signal is produced. That argument presupposed that the institution's experts could see, and approve, the system's consequential outputs one at a time. This paper examines what happens when they cannot. The deployment studied here is a pedagogical AI system in continuous operation inside a private examination-preparation institution whose ordinary week comprises 342 scheduled lesson periods, and whose autumn term alone included 26 mock examinations. Its generated output (live dialogues, more than 18,000 curriculum-bound concept cards, more than 1,100 interactive simulations, over one hundred interface surfaces, and its own code, which accumulated more than 10,000 version-controlled changes in seven months) long ago exceeded any capacity for item-by-item review. I argue that supervision did not weaken as a result; it changed order. The institution's judgement migrated from labelling outputs to labelling the criteria by which outputs are judged: princip",
+    "affiliations": "",
+    "score": 7,
+    "categories": [
+      "AI in Education"
+    ],
+    "region": "Global",
+    "country": "",
+    "location_basis": "unknown",
+    "source": "Crossref",
+    "content_type": "Research paper",
+    "summary": "",
+    "summary_status": "not_requested",
+    "first_seen": "2026-12-05",
+    "collected_at": "2026-12-05"
+  },
+  {
     "title": "Internationalising Inclusive Numeracy Through AI in Indonesian Elementary Schools",
     "url": "https://doi.org/10.4018/979-8-2600-2616-8.ch009",
     "rss_url": "https://doi.org/10.4018/979-8-2600-2616-8.ch009",
@@ -19,9 +285,9 @@
     "source": "Crossref",
     "content_type": "Research paper",
     "summary": "",
-    "summary_status": "pending",
+    "summary_status": "not_requested",
     "first_seen": "2026-12-04",
-    "collected_at": "2026-12-04"
+    "collected_at": "2026-12-05"
   },
   {
     "title": "Integrating Artificial Intelligence Into Primary Education",
@@ -45,7 +311,55 @@
     "summary": "",
     "summary_status": "pending",
     "first_seen": "2026-12-04",
-    "collected_at": "2026-12-04"
+    "collected_at": "2026-12-05"
+  },
+  {
+    "title": "An audit finds serious flaws in research on AI in education - Santa Fe New Mexican",
+    "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNVWlGZGVMZnVIRjNIVjBkVU9xUWEtVUhENnMwWUIyVlZseElHbEhlemF1bzdnV1VUMmgtdTJFYVd1X1p3SXdxOHcxME1LRFVPVHVQbXhzVDNDTHBkWWR5dFRENmlJYWNiRGppYlBGcVBDUXV6ckI3ZVc0eWs4VnhFN3BMNkZicVVlaUxoRldRcmN2QUF4ekNMNEFUYjFWN0c3NzlfdllvODgyZzRqV0NsbkdZU2FKZjNYdVBWcE00MWZDcHFsaGxydWp5eVVoTGg4d3BXWDQ4RkpmWjN5T3k2X2tYaWdUc29DQWcyLUF3?oc=5",
+    "rss_url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNVWlGZGVMZnVIRjNIVjBkVU9xUWEtVUhENnMwWUIyVlZseElHbEhlemF1bzdnV1VUMmgtdTJFYVd1X1p3SXdxOHcxME1LRFVPVHVQbXhzVDNDTHBkWWR5dFRENmlJYWNiRGppYlBGcVBDUXV6ckI3ZVc0eWs4VnhFN3BMNkZicVVlaUxoRldRcmN2QUF4ekNMNEFUYjFWN0c3NzlfdllvODgyZzRqV0NsbkdZU2FKZjNYdVBWcE00MWZDcHFsaGxydWp5eVVoTGg4d3BXWDQ4RkpmWjN5T3k2X2tYaWdUc29DQWcyLUF3?oc=5",
+    "publisher": "Santa Fe New Mexican",
+    "publisher_url": "https://www.santafenewmexican.com",
+    "author": "Not listed",
+    "published": "2026-12-04",
+    "year": "2026",
+    "description": "An audit finds serious flaws in research on AI in education Santa Fe New Mexican",
+    "score": 9,
+    "categories": [
+      "AI in Education"
+    ],
+    "region": "Nepal",
+    "country": "Nepal",
+    "location_basis": "news edition",
+    "source": "Google News",
+    "content_type": "Web article",
+    "summary": "",
+    "summary_status": "pending",
+    "first_seen": "2026-12-05",
+    "collected_at": "2026-12-05"
+  },
+  {
+    "title": "An audit finds serious flaws in research on AI in education - Caledonian Record",
+    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOcXdNNDhuRFJ0YW05NVo2QU1fZE1rdDc3ZElFUTRxNC1qU2Fqc285dWpTbzhjVzVoMXJRR2FaQ1JFd1NMc2tXYmRmcEVrVXpUc3dFcEEybjUwaVV5MV9DaXpJZHZHUTBuamR3dDY4X3E4RktUcHhLbktqZ1l1bld0ZFJqU2VCakRFdUczTkZJa0JkR0tQenJWZTN5RU52dko0WEdhV25Dc0JvbDU5WnpmQnpEcXJORlhTbHJBRlJ0QnJvcXFjYTkwRHpUQTRlbGoxTjVqTUhVNGVlZw?oc=5",
+    "rss_url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOcXdNNDhuRFJ0YW05NVo2QU1fZE1rdDc3ZElFUTRxNC1qU2Fqc285dWpTbzhjVzVoMXJRR2FaQ1JFd1NMc2tXYmRmcEVrVXpUc3dFcEEybjUwaVV5MV9DaXpJZHZHUTBuamR3dDY4X3E4RktUcHhLbktqZ1l1bld0ZFJqU2VCakRFdUczTkZJa0JkR0tQenJWZTN5RU52dko0WEdhV25Dc0JvbDU5WnpmQnpEcXJORlhTbHJBRlJ0QnJvcXFjYTkwRHpUQTRlbGoxTjVqTUhVNGVlZw?oc=5",
+    "publisher": "Caledonian Record",
+    "publisher_url": "https://www.caledonianrecord.com",
+    "author": "Not listed",
+    "published": "2026-12-04",
+    "year": "2026",
+    "description": "An audit finds serious flaws in research on AI in education Caledonian Record",
+    "score": 9,
+    "categories": [
+      "AI in Education"
+    ],
+    "region": "Nepal",
+    "country": "Nepal",
+    "location_basis": "news edition",
+    "source": "Google News",
+    "content_type": "Web article",
+    "summary": "",
+    "summary_status": "pending",
+    "first_seen": "2026-12-05",
+    "collected_at": "2026-12-05"
   },
   {
     "title": "Regulating Loss Through Music",
@@ -67,9 +381,9 @@
     "source": "Crossref",
     "content_type": "Research paper",
     "summary": "",
-    "summary_status": "pending",
+    "summary_status": "not_requested",
     "first_seen": "2026-12-04",
-    "collected_at": "2026-12-04"
+    "collected_at": "2026-12-05"
   },
   {
     "title": "China introduces AI literacy framework for primary and secondary school students - VnExpress International",
@@ -92,9 +406,9 @@
     "source": "Google News",
     "content_type": "Web article",
     "summary": "",
-    "summary_status": "pending",
+    "summary_status": "not_requested",
     "first_seen": "2026-12-04",
-    "collected_at": "2026-12-04"
+    "collected_at": "2026-12-05"
   },
   {
     "title": "Google and four leading business schools launch the AI in education observatory to rethink learning in the age of AI - UC Berkeley Haas News",
@@ -118,7 +432,7 @@
     "summary": "",
     "summary_status": "pending",
     "first_seen": "2026-12-04",
-    "collected_at": "2026-12-04"
+    "collected_at": "2026-12-05"
   },
   {
     "title": "Google and four leading business schools launch the AI in education observatory to rethink learning in the age of AI - Haas News | UC Berkeley Haas - cedarnews.net",
@@ -142,7 +456,7 @@
     "summary": "",
     "summary_status": "pending",
     "first_seen": "2026-12-04",
-    "collected_at": "2026-12-04"
+    "collected_at": "2026-12-05"
   },
   {
     "title": "FF EAI Robotics (FFR) Completes First K-12 Public School District Delivery, Launches 1,000-School Physical AI Robotics Education Expansion Initiative and a Series of School Deliveries - The Malaysian Reserve",
@@ -156,8 +470,8 @@
     "description": "FF EAI Robotics (FFR) Completes First K-12 Public School District Delivery, Launches 1,000-School Physical AI Robotics Education Expansion Initiative and a Series of School Deliveries The Malaysian Reserve",
     "score": 10,
     "categories": [
-      "CS Education",
-      "AI in Education"
+      "AI in Education",
+      "CS Education"
     ],
     "region": "USA",
     "country": "USA",
@@ -167,7 +481,7 @@
     "summary": "",
     "summary_status": "pending",
     "first_seen": "2026-12-04",
-    "collected_at": "2026-12-04"
+    "collected_at": "2026-12-05"
   },
   {
     "title": "Texas lawmaker proposes AI literacy curriculum in schools - KEYE",
@@ -191,7 +505,7 @@
     "summary": "",
     "summary_status": "pending",
     "first_seen": "2026-12-04",
-    "collected_at": "2026-12-04"
+    "collected_at": "2026-12-05"
   },
   {
     "title": "FF EAI Robotics (FFR) Completes First K-12 Public School District Delivery, Launches 1,000-School Physical AI Robotics Education Expansion Initiative and a Series of School Deliveries - PR Newswire",
@@ -216,7 +530,7 @@
     "summary": "",
     "summary_status": "not_requested",
     "first_seen": "2026-12-04",
-    "collected_at": "2026-12-04"
+    "collected_at": "2026-12-05"
   },
   {
     "title": "FF EAI Robotics (FFR) Completes First K-12 Public School District Delivery, Launches 1,000-School Physical AI Robotics Education Expansion Initiative and a Series of School Deliveries - The Malaysian Reserve",
@@ -230,8 +544,8 @@
     "description": "FF EAI Robotics (FFR) Completes First K-12 Public School District Delivery, Launches 1,000-School Physical AI Robotics Education Expansion Initiative and a Series of School Deliveries The Malaysian Reserve",
     "score": 10,
     "categories": [
-      "CS Education",
-      "AI in Education"
+      "AI in Education",
+      "CS Education"
     ],
     "region": "India",
     "country": "India",
@@ -241,7 +555,31 @@
     "summary": "",
     "summary_status": "pending",
     "first_seen": "2026-12-04",
-    "collected_at": "2026-12-04"
+    "collected_at": "2026-12-05"
+  },
+  {
+    "title": "Google And 4 Business Schools Launch Ambitious ‘AI In Education Observatory’ - Poets&Quants",
+    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQNXdqcWdnbHdWM1pqdXVIUXk2TWNmd0xwZ09GTUZKZ3dXZldwbXd0TzlCNGhoU0xZdU5rekFqb0hUMU9yTWJxV0RpdFNEOGdIRjlYVmNMN2NybUNXSlV2YndXMUROWHNPMjVCVm96UVd0ckV6MVBZTE9NRVBVdzR3QjNuUEt0QlY4RkxPbWktd2ZXU21aaTZOU0ZTX29vbk4tNExPR3cyYld6UnFRM0JudGttRmFISHkwTWVQRVhBLUJoY3VMUjlF?oc=5",
+    "rss_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQNXdqcWdnbHdWM1pqdXVIUXk2TWNmd0xwZ09GTUZKZ3dXZldwbXd0TzlCNGhoU0xZdU5rekFqb0hUMU9yTWJxV0RpdFNEOGdIRjlYVmNMN2NybUNXSlV2YndXMUROWHNPMjVCVm96UVd0ckV6MVBZTE9NRVBVdzR3QjNuUEt0QlY4RkxPbWktd2ZXU21aaTZOU0ZTX29vbk4tNExPR3cyYld6UnFRM0JudGttRmFISHkwTWVQRVhBLUJoY3VMUjlF?oc=5",
+    "publisher": "Poets&Quants",
+    "publisher_url": "https://poetsandquants.com",
+    "author": "Not listed",
+    "published": "2026-12-03",
+    "year": "2026",
+    "description": "Google And 4 Business Schools Launch Ambitious ‘AI In Education Observatory’ Poets&Quants",
+    "score": 10,
+    "categories": [
+      "AI in Education"
+    ],
+    "region": "India",
+    "country": "India",
+    "location_basis": "news edition",
+    "source": "Google News",
+    "content_type": "Web article",
+    "summary": "",
+    "summary_status": "pending",
+    "first_seen": "2026-12-05",
+    "collected_at": "2026-12-05"
   },
   {
     "title": "Iowa teens have mixed views on AI in education - Business Record",
@@ -265,7 +603,7 @@
     "summary": "",
     "summary_status": "not_requested",
     "first_seen": "2026-12-04",
-    "collected_at": "2026-12-04"
+    "collected_at": "2026-12-05"
   },
   {
     "title": "Elon's business school partners with others to study AI's impact on education - 88.5 WFDD",
@@ -289,7 +627,7 @@
     "summary": "",
     "summary_status": "not_requested",
     "first_seen": "2026-12-04",
-    "collected_at": "2026-12-04"
+    "collected_at": "2026-12-05"
   },
   {
     "title": "NYC schools chancellor considers alternatives to Google over classroom AI - ABC7 New York",
@@ -313,7 +651,7 @@
     "summary": "",
     "summary_status": "not_requested",
     "first_seen": "2026-12-04",
-    "collected_at": "2026-12-04"
+    "collected_at": "2026-12-05"
   },
   {
     "title": "Four Business Schools Launch AI Education Observatory - Wisevoter",
@@ -337,7 +675,7 @@
     "summary": "",
     "summary_status": "not_requested",
     "first_seen": "2026-12-04",
-    "collected_at": "2026-12-04"
+    "collected_at": "2026-12-05"
   },
   {
     "title": "Uzbekistan to train nearly 18,500 computer science teachers in artificial intelligence - Daryo",
@@ -355,13 +693,13 @@
     ],
     "region": "Global",
     "country": "",
-    "location_basis": "multiple editions",
+    "location_basis": "unknown",
     "source": "Google News",
     "content_type": "Web article",
     "summary": "",
-    "summary_status": "pending",
+    "summary_status": "not_requested",
     "first_seen": "2026-12-04",
-    "collected_at": "2026-12-04"
+    "collected_at": "2026-12-05"
   },
   {
     "title": "Parents across 8 states sue Google over AI in schools - Stateline",
@@ -385,7 +723,7 @@
     "summary": "",
     "summary_status": "not_requested",
     "first_seen": "2026-12-04",
-    "collected_at": "2026-12-04"
+    "collected_at": "2026-12-05"
   },
   {
     "title": "Can your child still access Google AI on school devices? Here is what NYC families need to know. - Chalkbeat",
@@ -409,7 +747,7 @@
     "summary": "",
     "summary_status": "not_requested",
     "first_seen": "2026-12-04",
-    "collected_at": "2026-12-04"
+    "collected_at": "2026-12-05"
   },
   {
     "title": "Backlash against Google grows as employees protest pushing AI into classrooms - NBC News",
@@ -433,7 +771,7 @@
     "summary": "",
     "summary_status": "not_requested",
     "first_seen": "2026-12-04",
-    "collected_at": "2026-12-04"
+    "collected_at": "2026-12-05"
   },
   {
     "title": "NYC Public Schools considers dropping Google in battle over AI search tool - New York Daily News",
@@ -457,7 +795,7 @@
     "summary": "",
     "summary_status": "not_requested",
     "first_seen": "2026-12-04",
-    "collected_at": "2026-12-04"
+    "collected_at": "2026-12-05"
   },
   {
     "title": "AI Disruption Prompts Chinese Universities to Rethink Foreign Language Education - Yicai Global",
@@ -481,7 +819,7 @@
     "summary": "",
     "summary_status": "not_requested",
     "first_seen": "2026-12-04",
-    "collected_at": "2026-12-04"
+    "collected_at": "2026-12-05"
   },
   {
     "title": "AI reading tutor sparks pushback in Providence schools | Exclusive - The Providence Journal",
@@ -505,7 +843,7 @@
     "summary": "",
     "summary_status": "not_requested",
     "first_seen": "2026-12-04",
-    "collected_at": "2026-12-04"
+    "collected_at": "2026-12-05"
   },
   {
     "title": "Automatic monitoring and evaluation technology of music education quality based on Music-YOLO model",
@@ -529,7 +867,7 @@
     "summary": "",
     "summary_status": "not_requested",
     "first_seen": "2026-12-02",
-    "collected_at": "2026-12-04"
+    "collected_at": "2026-12-05"
   },
   {
     "title": "AI-mediated vocabulary learning in tertiary education: a scoping review of technologies, pedagogical approaches, and research gaps",
@@ -553,7 +891,7 @@
     "summary": "",
     "summary_status": "not_requested",
     "first_seen": "2026-12-02",
-    "collected_at": "2026-12-04"
+    "collected_at": "2026-12-05"
   },
   {
     "title": "AI and adaptive learning in higher education: conceptual design of the Pi–IMI assessment model and descriptive analysis of scores",
@@ -578,7 +916,7 @@
     "summary": "",
     "summary_status": "not_requested",
     "first_seen": "2026-12-02",
-    "collected_at": "2026-12-04"
+    "collected_at": "2026-12-05"
   },
   {
     "title": "The impact of ethical conflicts in AIGC on college students' values and educational countermeasures",
@@ -603,7 +941,7 @@
     "summary": "",
     "summary_status": "not_requested",
     "first_seen": "2026-12-02",
-    "collected_at": "2026-12-04"
+    "collected_at": "2026-12-05"
   },
   {
     "title": "From relational substitution to relational amplification: how generative AI can shape agency, social connection, and mental well-being in higher education",
@@ -627,7 +965,31 @@
     "summary": "",
     "summary_status": "not_requested",
     "first_seen": "2026-12-02",
-    "collected_at": "2026-12-04"
+    "collected_at": "2026-12-05"
+  },
+  {
+    "title": "AI in Education Is More Than Just Technology: The Key to Success Lies Halaman all - Kompasiana.com",
+    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQandsNmpNbUlLWnUxUXZEZF82MlV5YjFMSFV3QzVERnVWTjF4aTMzOHVwWEdzT1hXSWY3RE9hUk94ZDZiLWgxYW9uMlA0OXRSc2NJUU9HZDB3R1RBbWlVRGd2WFdDeGFGTGtadVZxV3ZVWjdZbm5ERU9rWDVWNlBjTVBaRWU4dUpqYncwclRGWDZKQnFTbDY2RXlQc0oyeHM2Rkw5cVp0TmdzbURkRHVndU84M2dNVnBEbWdlZWxoemlybzdVbzNBV1NhQWxsdFd3UEpsMlBUdw?oc=5",
+    "rss_url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQandsNmpNbUlLWnUxUXZEZF82MlV5YjFMSFV3QzVERnVWTjF4aTMzOHVwWEdzT1hXSWY3RE9hUk94ZDZiLWgxYW9uMlA0OXRSc2NJUU9HZDB3R1RBbWlVRGd2WFdDeGFGTGtadVZxV3ZVWjdZbm5ERU9rWDVWNlBjTVBaRWU4dUpqYncwclRGWDZKQnFTbDY2RXlQc0oyeHM2Rkw5cVp0TmdzbURkRHVndU84M2dNVnBEbWdlZWxoemlybzdVbzNBV1NhQWxsdFd3UEpsMlBUdw?oc=5",
+    "publisher": "Kompasiana.com",
+    "publisher_url": "https://www.kompasiana.com",
+    "author": "Not listed",
+    "published": "2026-12-02",
+    "year": "2026",
+    "description": "AI in Education Is More Than Just Technology: The Key to Success Lies Halaman all Kompasiana.com",
+    "score": 9,
+    "categories": [
+      "AI in Education"
+    ],
+    "region": "India",
+    "country": "India",
+    "location_basis": "news edition",
+    "source": "Google News",
+    "content_type": "Web article",
+    "summary": "",
+    "summary_status": "pending",
+    "first_seen": "2026-12-05",
+    "collected_at": "2026-12-05"
   },
   {
     "title": "UK's new school curriculum puts AI, robotics and job-ready skills in focus - ET Education",
@@ -649,9 +1011,9 @@
     "source": "Google News",
     "content_type": "Web article",
     "summary": "",
-    "summary_status": "pending",
+    "summary_status": "not_requested",
     "first_seen": "2026-12-02",
-    "collected_at": "2026-12-04"
+    "collected_at": "2026-12-05"
   },
   {
     "title": "‘Tech for good’: China launches nationwide AI education campaign in schools - CNA",
@@ -675,7 +1037,7 @@
     "summary": "",
     "summary_status": "not_requested",
     "first_seen": "2026-12-02",
-    "collected_at": "2026-12-04"
+    "collected_at": "2026-12-05"
   },
   {
     "title": "China unveils AI education framework for schools — Channel NewsAsia - UA.NEWS",
@@ -699,7 +1061,7 @@
     "summary": "",
     "summary_status": "not_requested",
     "first_seen": "2026-12-02",
-    "collected_at": "2026-12-04"
+    "collected_at": "2026-12-05"
   },
   {
     "title": "Alabama Ranks Second in AI Education Report - Wisevoter",
@@ -723,7 +1085,7 @@
     "summary": "",
     "summary_status": "not_requested",
     "first_seen": "2026-12-02",
-    "collected_at": "2026-12-04"
+    "collected_at": "2026-12-05"
   },
   {
     "title": "Microsoft's Commitment to Safe, Transparent AI in Schools - The Official Microsoft Blog",
@@ -747,31 +1109,7 @@
     "summary": "",
     "summary_status": "not_requested",
     "first_seen": "2026-12-02",
-    "collected_at": "2026-12-04"
-  },
-  {
-    "title": "US parents sue Google demanding removal of Gemini AI from schools - Al Jazeera",
-    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWXU0bnNDbE9xdXpGZU5IaTJpUXd6azg3TFRVM1VWMkZzV09OY1NicGZwRFlYd1A4dGlrN29tbDhldWxDcnJJcEptX1NYWkp2WmU0VERUOFk5emhJOV9Rbk5LYVc3Unp5V3YyM2ctellZT0dCbWJXQ3VwZHl4Tzh2MEFTMHpLOWNYU2lmSjc5Y09sMk1FM28wTUJrZFM0a0RGZEdqOEowVnZUd9IBrwFBVV95cUxOOTN1MHpkWUM3VVVTcEMzZ1RSLXJYTVliUFY3eHFac29WLTR0RlUyTWVGNnhabkJSSFJVYXJYRHZPdVdQV05KdmM4TS1XZ19uRE1Gck95M1ZSejBYUEd1SWJuMjdwcEZtbkIzeXpCNnpoeS1fYjhHTjVXczQ2bGhIYXhxVndaalNkeDk1d0JIVU1Cam1mcy0tYjdtYlFpN2w4QzJiM01kNHhJbFlqd0tR?oc=5",
-    "rss_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWXU0bnNDbE9xdXpGZU5IaTJpUXd6azg3TFRVM1VWMkZzV09OY1NicGZwRFlYd1A4dGlrN29tbDhldWxDcnJJcEptX1NYWkp2WmU0VERUOFk5emhJOV9Rbk5LYVc3Unp5V3YyM2ctellZT0dCbWJXQ3VwZHl4Tzh2MEFTMHpLOWNYU2lmSjc5Y09sMk1FM28wTUJrZFM0a0RGZEdqOEowVnZUd9IBrwFBVV95cUxOOTN1MHpkWUM3VVVTcEMzZ1RSLXJYTVliUFY3eHFac29WLTR0RlUyTWVGNnhabkJSSFJVYXJYRHZPdVdQV05KdmM4TS1XZ19uRE1Gck95M1ZSejBYUEd1SWJuMjdwcEZtbkIzeXpCNnpoeS1fYjhHTjVXczQ2bGhIYXhxVndaalNkeDk1d0JIVU1Cam1mcy0tYjdtYlFpN2w4QzJiM01kNHhJbFlqd0tR?oc=5",
-    "publisher": "Al Jazeera",
-    "publisher_url": "https://www.aljazeera.com",
-    "author": "Not listed",
-    "published": "2026-12-02",
-    "year": "2026",
-    "description": "US parents sue Google demanding removal of Gemini AI from schools Al Jazeera",
-    "score": 6,
-    "categories": [
-      "AI in Education"
-    ],
-    "region": "Global",
-    "country": "",
-    "location_basis": "multiple editions",
-    "source": "Google News",
-    "content_type": "Web article",
-    "summary": "",
-    "summary_status": "not_requested",
-    "first_seen": "2026-12-02",
-    "collected_at": "2026-12-04"
+    "collected_at": "2026-12-05"
   },
   {
     "title": "Portfolio Assessment Methodology of International Partnerships in Higher Education by Performance and Strategic Potential",
@@ -795,7 +1133,7 @@
     "summary": "",
     "summary_status": "not_requested",
     "first_seen": "2026-12-02",
-    "collected_at": "2026-12-04"
+    "collected_at": "2026-12-05"
   },
   {
     "title": "An AI-Powered Experiment Is Challenging Traditional Education - Governing",
@@ -819,7 +1157,31 @@
     "summary": "",
     "summary_status": "not_requested",
     "first_seen": "2026-12-04",
-    "collected_at": "2026-12-04"
+    "collected_at": "2026-12-05"
+  },
+  {
+    "title": "US parents sue Google demanding removal of Gemini AI from schools - Al Jazeera",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWXU0bnNDbE9xdXpGZU5IaTJpUXd6azg3TFRVM1VWMkZzV09OY1NicGZwRFlYd1A4dGlrN29tbDhldWxDcnJJcEptX1NYWkp2WmU0VERUOFk5emhJOV9Rbk5LYVc3Unp5V3YyM2ctellZT0dCbWJXQ3VwZHl4Tzh2MEFTMHpLOWNYU2lmSjc5Y09sMk1FM28wTUJrZFM0a0RGZEdqOEowVnZUd9IBrwFBVV95cUxOOTN1MHpkWUM3VVVTcEMzZ1RSLXJYTVliUFY3eHFac29WLTR0RlUyTWVGNnhabkJSSFJVYXJYRHZPdVdQV05KdmM4TS1XZ19uRE1Gck95M1ZSejBYUEd1SWJuMjdwcEZtbkIzeXpCNnpoeS1fYjhHTjVXczQ2bGhIYXhxVndaalNkeDk1d0JIVU1Cam1mcy0tYjdtYlFpN2w4QzJiM01kNHhJbFlqd0tR?oc=5",
+    "rss_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWXU0bnNDbE9xdXpGZU5IaTJpUXd6azg3TFRVM1VWMkZzV09OY1NicGZwRFlYd1A4dGlrN29tbDhldWxDcnJJcEptX1NYWkp2WmU0VERUOFk5emhJOV9Rbk5LYVc3Unp5V3YyM2ctellZT0dCbWJXQ3VwZHl4Tzh2MEFTMHpLOWNYU2lmSjc5Y09sMk1FM28wTUJrZFM0a0RGZEdqOEowVnZUd9IBrwFBVV95cUxOOTN1MHpkWUM3VVVTcEMzZ1RSLXJYTVliUFY3eHFac29WLTR0RlUyTWVGNnhabkJSSFJVYXJYRHZPdVdQV05KdmM4TS1XZ19uRE1Gck95M1ZSejBYUEd1SWJuMjdwcEZtbkIzeXpCNnpoeS1fYjhHTjVXczQ2bGhIYXhxVndaalNkeDk1d0JIVU1Cam1mcy0tYjdtYlFpN2w4QzJiM01kNHhJbFlqd0tR?oc=5",
+    "publisher": "Al Jazeera",
+    "publisher_url": "https://www.aljazeera.com",
+    "author": "Not listed",
+    "published": "2026-12-02",
+    "year": "2026",
+    "description": "US parents sue Google demanding removal of Gemini AI from schools Al Jazeera",
+    "score": 6,
+    "categories": [
+      "AI in Education"
+    ],
+    "region": "India",
+    "country": "India",
+    "location_basis": "news edition",
+    "source": "Google News",
+    "content_type": "Web article",
+    "summary": "",
+    "summary_status": "not_requested",
+    "first_seen": "2026-12-02",
+    "collected_at": "2026-12-05"
   },
   {
     "title": "AI in Classrooms: Are We Outsourcing Children's Thinking? - Brighter Kashmir",
@@ -841,9 +1203,9 @@
     "source": "Google News",
     "content_type": "Web article",
     "summary": "",
-    "summary_status": "pending",
+    "summary_status": "not_requested",
     "first_seen": "2026-12-04",
-    "collected_at": "2026-12-04"
+    "collected_at": "2026-12-05"
   },
   {
     "title": "AI in Education: Schools tackling dependence with outlines, oral explanations, classroom assignments - Careers360",
@@ -867,7 +1229,7 @@
     "summary": "",
     "summary_status": "not_requested",
     "first_seen": "2026-12-02",
-    "collected_at": "2026-12-04"
+    "collected_at": "2026-12-05"
   },
   {
     "title": "Locus of control and critical thinking as independent predictors of moral disengagement among Indonesian secondary school students",
@@ -891,7 +1253,7 @@
     "summary": "",
     "summary_status": "not_requested",
     "first_seen": "2026-12-01",
-    "collected_at": "2026-12-04"
+    "collected_at": "2026-12-05"
   },
   {
     "title": "The academic cost of bullying: a multivariate examination of the mediating roles of physical activity and habits of mind",
@@ -915,7 +1277,7 @@
     "summary": "",
     "summary_status": "not_requested",
     "first_seen": "2026-12-01",
-    "collected_at": "2026-12-04"
+    "collected_at": "2026-12-05"
   },
   {
     "title": "The academic cost of bullying: a multivariate examination of the mediating roles of physical activity and habits of mind",
@@ -939,7 +1301,7 @@
     "summary": "",
     "summary_status": "not_requested",
     "first_seen": "2026-12-01",
-    "collected_at": "2026-12-04"
+    "collected_at": "2026-12-05"
   },
   {
     "title": "Implementing Individual Point Rewards to Improve Students' Verbal Courage in Islamic Religious Education",
@@ -963,7 +1325,7 @@
     "summary": "",
     "summary_status": "not_requested",
     "first_seen": "2026-12-01",
-    "collected_at": "2026-12-04"
+    "collected_at": "2026-12-05"
   },
   {
     "title": "Implementing Individual Point Rewards to Improve Students' Verbal Courage in Islamic Religious Education",
@@ -987,7 +1349,7 @@
     "summary": "",
     "summary_status": "not_requested",
     "first_seen": "2026-12-01",
-    "collected_at": "2026-12-04"
+    "collected_at": "2026-12-05"
   },
   {
     "title": "No teachers, just AI: Inside the controversial $75,000-a-year private grade schools changing education - The Derrick",
@@ -1011,7 +1373,7 @@
     "summary": "",
     "summary_status": "not_requested",
     "first_seen": "2026-12-01",
-    "collected_at": "2026-12-04"
+    "collected_at": "2026-12-05"
   },
   {
     "title": "AI education in schools streamlined - China Daily Global Edition",
@@ -1035,7 +1397,7 @@
     "summary": "",
     "summary_status": "not_requested",
     "first_seen": "2026-12-01",
-    "collected_at": "2026-12-04"
+    "collected_at": "2026-12-05"
   },
   {
     "title": "AI education in schools streamlined - China Daily",
@@ -1059,7 +1421,7 @@
     "summary": "",
     "summary_status": "not_requested",
     "first_seen": "2026-12-01",
-    "collected_at": "2026-12-04"
+    "collected_at": "2026-12-05"
   },
   {
     "title": "‘Tech for good’: China launches nationwide AI education campaign in schools - South China Morning Post",
@@ -1083,7 +1445,7 @@
     "summary": "",
     "summary_status": "not_requested",
     "first_seen": "2026-12-01",
-    "collected_at": "2026-12-04"
+    "collected_at": "2026-12-05"
   },
   {
     "title": "China standardizes Artificial Intelligence education in schools. - Vietnam.vn",
@@ -1107,7 +1469,7 @@
     "summary": "",
     "summary_status": "not_requested",
     "first_seen": "2026-12-01",
-    "collected_at": "2026-12-04"
+    "collected_at": "2026-12-05"
   },
   {
     "title": "Should children be taught to question AI? Dr. Kiran Khanna on the need for critical thinking in schools - Education Times",
@@ -1131,7 +1493,7 @@
     "summary": "",
     "summary_status": "not_requested",
     "first_seen": "2026-12-01",
-    "collected_at": "2026-12-04"
+    "collected_at": "2026-12-05"
   },
   {
     "title": "AI, Robotics, Financial Literacy: UK Gives School Curriculum A 21st-Century Makeover - Times Now",
@@ -1155,7 +1517,7 @@
     "summary": "",
     "summary_status": "not_requested",
     "first_seen": "2026-12-01",
-    "collected_at": "2026-12-04"
+    "collected_at": "2026-12-05"
   },
   {
     "title": "Google AI Overviews Blocked For 5,00,000 Students In US Over Education Concerns - Times Now",
@@ -1179,7 +1541,7 @@
     "summary": "",
     "summary_status": "not_requested",
     "first_seen": "2026-12-01",
-    "collected_at": "2026-12-04"
+    "collected_at": "2026-12-05"
   },
   {
     "title": "UK unveils new school curriculum with AI, money skills, vocational GCSE subjects - Careers360",
@@ -1203,7 +1565,7 @@
     "summary": "",
     "summary_status": "not_requested",
     "first_seen": "2026-12-01",
-    "collected_at": "2026-12-04"
+    "collected_at": "2026-12-05"
   },
   {
     "title": "EEF recruits schools to test what students learn and remember after using AI - EdTech Innovation Hub",
@@ -1227,7 +1589,7 @@
     "summary": "",
     "summary_status": "not_requested",
     "first_seen": "2026-12-01",
-    "collected_at": "2026-12-04"
+    "collected_at": "2026-12-05"
   },
   {
     "title": "Google AI Overviews Blocked For 5,00,000 Students In US Over Education Concerns - Times Now",
@@ -1251,79 +1613,7 @@
     "summary": "",
     "summary_status": "not_requested",
     "first_seen": "2026-12-01",
-    "collected_at": "2026-12-04"
-  },
-  {
-    "title": "AI Enters Classrooms: How Institutions Are Preparing Students for the Future - Bilkul Online",
-    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPeW5LSUNrSC1WWmstcHhLdVNRTUVvbjgxVDRYNTg5cXBtUlFTd3Rsd09jQ2VpWjl3TVE2S3JkVUN2QmlxeFdBaXdNQTJ1OV9adGEteG5KRUp2MFptSDlFaFByZFBfSmJSeGIyeVZhTjVtbzFTWkk2WkZzS0k1UnUtNkd3MmIxbjlFWTFRRGZPNlZiMmY2T3JkODJ1UDhHYkZwa2FzZ2pIaUZqQnM5WlZVOXBmQkdYc0luckE?oc=5",
-    "rss_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPeW5LSUNrSC1WWmstcHhLdVNRTUVvbjgxVDRYNTg5cXBtUlFTd3Rsd09jQ2VpWjl3TVE2S3JkVUN2QmlxeFdBaXdNQTJ1OV9adGEteG5KRUp2MFptSDlFaFByZFBfSmJSeGIyeVZhTjVtbzFTWkk2WkZzS0k1UnUtNkd3MmIxbjlFWTFRRGZPNlZiMmY2T3JkODJ1UDhHYkZwa2FzZ2pIaUZqQnM5WlZVOXBmQkdYc0luckE?oc=5",
-    "publisher": "Bilkul Online",
-    "publisher_url": "https://bilkulonline.com",
-    "author": "Not listed",
-    "published": "2026-12-01",
-    "year": "2026",
-    "description": "AI Enters Classrooms: How Institutions Are Preparing Students for the Future Bilkul Online",
-    "score": 7,
-    "categories": [
-      "AI in Education"
-    ],
-    "region": "India",
-    "country": "India",
-    "location_basis": "news edition",
-    "source": "Google News",
-    "content_type": "Web article",
-    "summary": "",
-    "summary_status": "not_requested",
-    "first_seen": "2026-12-01",
-    "collected_at": "2026-12-04"
-  },
-  {
-    "title": "Should children be taught to question AI? Dr. Kiran Khanna on the need for critical thinking in schools - Education Times",
-    "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNbzFycW11R1JpMkEyZFdXX3p2aU4yeTZEQXZycFBVcV9KSDNxMTJYT2pDd2xOenhIMm9xMG5mSXl0TXMyWkFrdEkzNXpyZVBkRmp2eFA2NHdLZzZrUGdZa202SXdob3h0NHhQVExwZXI0bzhEM0drZEZnUFlLbDZ5MHJ5c0VuU0NmbjZrSXJ5N1g3Nmpfam50UXp0MmpiY1E2U08xbGl1TE51SUh4U3VuMGo3VS0xSFE5c0ZLaGRyTnR6aXdKT0pTaVlWd1hCUWtVckVqUHBDNDFFT1NBQUhxWTRVWnJyMVFkMjMxdXd5Y2h2d19raGlzMUxFaw?oc=5",
-    "rss_url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNbzFycW11R1JpMkEyZFdXX3p2aU4yeTZEQXZycFBVcV9KSDNxMTJYT2pDd2xOenhIMm9xMG5mSXl0TXMyWkFrdEkzNXpyZVBkRmp2eFA2NHdLZzZrUGdZa202SXdob3h0NHhQVExwZXI0bzhEM0drZEZnUFlLbDZ5MHJ5c0VuU0NmbjZrSXJ5N1g3Nmpfam50UXp0MmpiY1E2U08xbGl1TE51SUh4U3VuMGo3VS0xSFE5c0ZLaGRyTnR6aXdKT0pTaVlWd1hCUWtVckVqUHBDNDFFT1NBQUhxWTRVWnJyMVFkMjMxdXd5Y2h2d19raGlzMUxFaw?oc=5",
-    "publisher": "Education Times",
-    "publisher_url": "https://www.educationtimes.com",
-    "author": "Not listed",
-    "published": "2026-12-01",
-    "year": "2026",
-    "description": "Should children be taught to question AI? Dr. Kiran Khanna on the need for critical thinking in schools Education Times",
-    "score": 7,
-    "categories": [
-      "AI in Education"
-    ],
-    "region": "India",
-    "country": "India",
-    "location_basis": "news edition",
-    "source": "Google News",
-    "content_type": "Web article",
-    "summary": "",
-    "summary_status": "not_requested",
-    "first_seen": "2026-12-01",
-    "collected_at": "2026-12-04"
-  },
-  {
-    "title": "UK unveils new school curriculum with AI, money skills, vocational GCSE subjects - Careers360",
-    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBOT2RELVhjTENmMTFCYnp2UTRWa215V2pHUUxIWG9xbjBEcHNDd1F3Rm85QnNnSTJQYzlQb3JqTFAxR2pxYmFrajlXUE1qQ2pTamszallBR2RQdWo4WFAycUNjWk55TEVGNnhIaV81QVUxSjJvNC1kSTNBdkxId9IBgwFBVV95cUxObHFKNVJiWTdRWEZmOXAxQ0FMb1NoQ3RYRU1FYVl2ZGYxdmd3Y2l0aXItbXBOMzZXS1A3RDJYZEhwRk5wNzVmWXhPSnVoeS1mNERYRmVhS1pEM0lSOTNWTGJkWEt1SC01dThLTnlaeVR1TEo2X2tDWFl3Umd3c0hlajdWYw?oc=5",
-    "rss_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBOT2RELVhjTENmMTFCYnp2UTRWa215V2pHUUxIWG9xbjBEcHNDd1F3Rm85QnNnSTJQYzlQb3JqTFAxR2pxYmFrajlXUE1qQ2pTamszallBR2RQdWo4WFAycUNjWk55TEVGNnhIaV81QVUxSjJvNC1kSTNBdkxId9IBgwFBVV95cUxObHFKNVJiWTdRWEZmOXAxQ0FMb1NoQ3RYRU1FYVl2ZGYxdmd3Y2l0aXItbXBOMzZXS1A3RDJYZEhwRk5wNzVmWXhPSnVoeS1mNERYRmVhS1pEM0lSOTNWTGJkWEt1SC01dThLTnlaeVR1TEo2X2tDWFl3Umd3c0hlajdWYw?oc=5",
-    "publisher": "Careers360",
-    "publisher_url": "https://news.careers360.com",
-    "author": "Not listed",
-    "published": "2026-12-01",
-    "year": "2026",
-    "description": "UK unveils new school curriculum with AI, money skills, vocational GCSE subjects Careers360",
-    "score": 7,
-    "categories": [
-      "AI in Education"
-    ],
-    "region": "India",
-    "country": "India",
-    "location_basis": "news edition",
-    "source": "Google News",
-    "content_type": "Web article",
-    "summary": "",
-    "summary_status": "not_requested",
-    "first_seen": "2026-12-01",
-    "collected_at": "2026-12-04"
+    "collected_at": "2026-12-05"
   },
   {
     "title": "Institutional structures, digital inequality, and AI integration in higher education",
@@ -1347,7 +1637,7 @@
     "summary": "",
     "summary_status": "not_requested",
     "first_seen": "2026-12-01",
-    "collected_at": "2026-12-04"
+    "collected_at": "2026-12-05"
   },
   {
     "title": "The College AI Problem Starts in High School - EdTech Magazine",
@@ -1371,31 +1661,7 @@
     "summary": "",
     "summary_status": "not_requested",
     "first_seen": "2026-12-02",
-    "collected_at": "2026-12-04"
-  },
-  {
-    "title": "Google’s AI School Push Runs Into Growing Backlash - WSJ",
-    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQUF9YR2RuR2tvRGUxUmJZVG5CQUx1VmxWMDdEYTFTdTBMYUVudVhKdlBCSU93QUVaRTNxa0lodzQtUW1nbVA5QzI2WlFZeDNzc2syOGRuanEta0ktR29sSHRrUW9tXzJCay1YY3FOVEFhZ1h1NVFEX3hxdXRTVlluZjg1U1BiYUVBdUVMWlFUaw?oc=5",
-    "rss_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQUF9YR2RuR2tvRGUxUmJZVG5CQUx1VmxWMDdEYTFTdTBMYUVudVhKdlBCSU93QUVaRTNxa0lodzQtUW1nbVA5QzI2WlFZeDNzc2syOGRuanEta0ktR29sSHRrUW9tXzJCay1YY3FOVEFhZ1h1NVFEX3hxdXRTVlluZjg1U1BiYUVBdUVMWlFUaw?oc=5",
-    "publisher": "WSJ",
-    "publisher_url": "https://www.wsj.com",
-    "author": "Not listed",
-    "published": "2026-12-01",
-    "year": "2026",
-    "description": "Google’s AI School Push Runs Into Growing Backlash WSJ",
-    "score": 6,
-    "categories": [
-      "AI in Education"
-    ],
-    "region": "Global",
-    "country": "",
-    "location_basis": "multiple editions",
-    "source": "Google News",
-    "content_type": "Web article",
-    "summary": "",
-    "summary_status": "not_requested",
-    "first_seen": "2026-12-04",
-    "collected_at": "2026-12-04"
+    "collected_at": "2026-12-05"
   },
   {
     "title": "AI in Education: Swaminathan Ganesan on the Future of Learning Assessment - Analytics Insight",
@@ -1419,7 +1685,7 @@
     "summary": "",
     "summary_status": "not_requested",
     "first_seen": "2026-12-04",
-    "collected_at": "2026-12-04"
+    "collected_at": "2026-12-05"
   },
   {
     "title": "What do teachers do that AI tutors cannot? - Education International",
@@ -1444,7 +1710,7 @@
     "summary": "",
     "summary_status": "error",
     "first_seen": "2026-12-01",
-    "collected_at": "2026-12-04",
+    "collected_at": "2026-12-05",
     "summary_error": "ValueError: The article text or RSS description is too short to summarize.",
     "summarised_at": "2026-12-01T12:21:52.386894+00:00"
   },
@@ -1471,7 +1737,7 @@
     "summary": "",
     "summary_status": "pending",
     "first_seen": "2026-12-01",
-    "collected_at": "2026-12-04"
+    "collected_at": "2026-12-05"
   },
   {
     "title": "Digital game-based learning in primary mathematics: associations between implementation conditions and mathematical competencies",
@@ -1495,7 +1761,7 @@
     "summary": "",
     "summary_status": "not_requested",
     "first_seen": "2026-11-30",
-    "collected_at": "2026-12-04"
+    "collected_at": "2026-12-05"
   },
   {
     "title": "Integrating Online Learning, Artificial Intelligence, and Culture in Higher Education",
@@ -1519,225 +1785,31 @@
     "summary": "",
     "summary_status": "not_requested",
     "first_seen": "2026-11-30",
-    "collected_at": "2026-12-04"
+    "collected_at": "2026-12-05"
   },
   {
-    "title": "A Framework for the Validation of Religious Knowledge in the Digital Era and Its Implications for Islamic Religious Education",
-    "url": "https://doi.org/10.69930/ajer.v3i3.1016",
-    "rss_url": "https://doi.org/10.69930/ajer.v3i3.1016",
-    "publisher": "Asian Journal of Environmental Research",
-    "author": "Reno Aji Prayitno, Khoiriyah",
-    "published": "2026-11-30",
-    "year": "2026",
-    "description": "The development of digital technology and artificial intelligence has expanded access to religious knowledge while simultaneously blurring the boundaries between social legitimacy and epistemic validity. A speaker’s popularity and the visibility of content do not necessarily reflect scholarly competence or the accuracy of claims. This study aims to construct a Framework for Validating Religious Knowledge in the Digital Era and analyse its implications for Islamic Religious Education. The study employs a qualitative approach through a literature review using a critical-conceptual analysis design. The analysis involves an examination of Islamic epistemological literature, a critical-comparative analysis of studies on digital religious authority and information verification, and a conceptual synthesis examined through hypothetical cases. The findings produce a two-track framework comprising the validation of speakers’ epistemic qualifications and the validation of religious claims, each encompassing four dimensions of assessment. The two tracks are integrated through the principle of al-tathabbut to determine epistemic status and guide proportionate decisions regarding the use of info",
-    "affiliations": "",
-    "score": 6,
-    "categories": [
-      "AI in Education"
-    ],
-    "region": "Global",
-    "country": "",
-    "location_basis": "unknown",
-    "source": "Crossref",
-    "content_type": "Research paper",
-    "summary": "",
-    "summary_status": "not_requested",
-    "first_seen": "2026-11-30",
-    "collected_at": "2026-12-04"
-  },
-  {
-    "title": "Effects of social media on the academic performance of Grade 7 learners in Filipino of Doña Francisca Lacsamana De Ortega Memorial National High School",
-    "url": "https://doi.org/10.5861/ijrse.2026.26417",
-    "rss_url": "https://doi.org/10.5861/ijrse.2026.26417",
-    "publisher": "International Journal of Research Studies in Education",
-    "author": "Mary Rose T. Oliveras",
-    "published": "2026-11-29",
-    "year": "2026",
-    "description": "This study examined the relationship between social media usage and academic performance in Filipino among Grade 7 learners at Doña Francisca Lacsamana De Ortega Memorial National High School, with particular emphasis on difficulties in academic writing. Employing a quantitative descriptive-correlational research design, the study involved 90 Grade 7 learners who completed a researcher-developed questionnaire assessing their demographic characteristics, academic performance, social media usage, and perceived difficulties in grammar, organization, spelling, and capitalization. Data were analyzed using frequencies, percentages, means, standard deviations, and Pearson correlation coefficients. Findings revealed that learners reported moderate social media usage (M = 3.19, SD = 1.20), with YouTube, Facebook, and TikTok emerging as the most frequently accessed platforms. Social media was used less frequently for educational purposes (M = 2.81, SD = 1.18). Regarding academic writing, learners experienced the greatest difficulties in organizing ideas (M = 3.77, SD = 1.21), followed by spelling (M = 3.41, SD = 1.15), capitalization (M = 2.99, SD = 1.40), and grammar (M = 2.85, SD = 1.17). ",
-    "affiliations": "Osias Educational Foundation Inc., Philippines",
-    "score": 14,
-    "categories": [
-      "Digital Pedagogy",
-      "Student Activities and Assessment"
-    ],
-    "region": "Global",
-    "country": "",
-    "location_basis": "unknown",
-    "source": "Crossref",
-    "content_type": "Research paper",
-    "summary": "",
-    "summary_status": "not_requested",
-    "first_seen": "2026-11-29",
-    "collected_at": "2026-12-04"
-  },
-  {
-    "title": "Pelatihan Media Pembelajaran Berbasis Ai Bagi Guru Smpn 13 Bontoa Maros",
-    "url": "https://doi.org/10.47637/jejamo.v3i1.2770",
-    "rss_url": "https://doi.org/10.47637/jejamo.v3i1.2770",
-    "publisher": "Jejamo",
-    "author": "Andien Syahrani Naswar, Lely Novia",
-    "published": "2026-11-29",
-    "year": "2026",
-    "description": "Teachers at SMPN 13 Bontoa, Maros Regency, had different levels of familiarity with digital tools for teaching. While Canva was already familiar to most participants, 87% had never used Microsoft Copilot, and none had prior experience with Heyzine. This community service activity aimed to give teachers hands-on experience in using AI-based technology to support the preparation of learning media and to identify their responses to the training. The activity was held on April 22, 2026, with 15 teachers from different subject areas. The training combined a brief introduction, demonstration, hands-on practice, mentoring, and evaluation through closed and open-ended questionnaires. Participants practiced using Microsoft Copilot, Canva, and Heyzine to prepare learning content and digital materials. The evaluation results were positive, with an average score of 4.80 out of 5.00 for the relevance of the training to school needs. Material comprehensibility and understanding of AI-based learning both received an average score of 4.67. More importantly, the training gave teachers practical experience with digital and AI tools that most of them had rarely or never used before.",
-    "affiliations": "University of Makassar State University of Makassar Gunadarma University Indraprasta Pgri University SMA PSKD",
-    "score": 14,
-    "categories": [
-      "AI in Education"
-    ],
-    "region": "Global",
-    "country": "",
-    "location_basis": "unknown",
-    "source": "Crossref",
-    "content_type": "Research paper",
-    "summary": "",
-    "summary_status": "not_requested",
-    "first_seen": "2026-11-29",
-    "collected_at": "2026-12-04"
-  },
-  {
-    "title": "Factors influencing college students’ behavioral intention to use generative AI tools: extending the UTAUT2 model",
-    "url": "https://doi.org/10.1038/s41598-026-82118-0",
-    "rss_url": "https://doi.org/10.1038/s41598-026-82118-0",
-    "publisher": "Scientific Reports",
-    "author": "Aizhi Gao, Yaoqi Li",
-    "published": "2026-11-29",
-    "year": "2026",
-    "description": "",
-    "affiliations": "",
-    "score": 14,
-    "categories": [
-      "AI in Education"
-    ],
-    "region": "Global",
-    "country": "",
-    "location_basis": "unknown",
-    "source": "Crossref",
-    "content_type": "Research paper",
-    "summary": "",
-    "summary_status": "not_requested",
-    "first_seen": "2026-11-29",
-    "collected_at": "2026-12-04"
-  },
-  {
-    "title": "Cultural Values and Bullying Behavior Among Junior High School Students: a Comparative Study of Two Schools in Indonesia and Thailand",
-    "url": "https://doi.org/10.17977/um065.v7.i6.2027.16",
-    "rss_url": "https://doi.org/10.17977/um065.v7.i6.2027.16",
-    "publisher": "Jurnal Pembelajaran, Bimbingan, dan Pengelolaan Pendidikan",
-    "author": "Shitarani Dewi, Dini Rakhmawati",
-    "published": "2026-11-29",
-    "year": "2026",
-    "description": "Background of study: Bullying among early adolescents is a cross-national educational problem, while cultural values and norms are thought to shape how students interpret and respond to harmful behavior. Cross-cultural quantitative evidence on junior high school students remains limited.\r\n\r\n\r\nAims and scope of paper: This study aimed to examine the relationship between Javanese cultural values and bullying among students of SMP Islam Nudia Semarang, to examine the relationship between Thai cultural values and bullying among students of Songsermsasana School Thailand, and to compare bullying between two groups.\r\n\r\n\r\nMethods: A quantitative ex post facto approach with correlational and comparative designs was applied to 56 students (28 per school), selected through convenience sampling in Semarang and total sampling in Thailand. Data were collected using a four-point Likert-scale questionnaire and analyzed with Pearson Product Momentcorrelation and the Independent Samples T-Test in SPSS.\r\n\r\n\r\nResult: Both Javanese cultural values (r = -0.531; p = 0.004) and Thai cultural values (r = -0.680; p = 0.000) were significantly and negatively related to bullying behavior. Bullying scores amo",
-    "affiliations": "",
-    "score": 11,
-    "categories": [
-      "Student Activities and Assessment"
-    ],
-    "region": "Global",
-    "country": "",
-    "location_basis": "unknown",
-    "source": "Crossref",
-    "content_type": "Research paper",
-    "summary": "",
-    "summary_status": "not_requested",
-    "first_seen": "2026-11-29",
-    "collected_at": "2026-12-04"
-  },
-  {
-    "title": "EMOTIONAL INTELLIGENCE AS A CRITERION OF A CHILD’S PSYCHOLOGICAL READINESS FOR SCHOOL EDUCATION",
-    "url": "https://doi.org/10.25807/22224378_2026_10_217",
-    "rss_url": "https://doi.org/10.25807/22224378_2026_10_217",
-    "publisher": "Научное мнение",
-    "author": "Yuri A. Prokofiev",
-    "published": "2026-11-29",
-    "year": "2026",
-    "description": "The article examines the results of a formative experiment involving children’s mastery of the programme “Theatrical Play as a Means of Preparing for School”. Based on the data from factor analysis, predictive criteria for children’s psychological preparation for school, related to the development of emotional intelligence, were identified. Correlation analysis and analysis of variance (ANOVA) confirmed the role of emotional intelligence as an important mediating parameter in the dynamics of psychological readiness for schooling in older pre-school children.",
-    "affiliations": "Russian Christian Academy for the Humanities named after Fyodor Dostoevsky",
-    "score": 10,
-    "categories": [
-      "Student Activities and Assessment"
-    ],
-    "region": "Global",
-    "country": "",
-    "location_basis": "unknown",
-    "source": "Crossref",
-    "content_type": "Research paper",
-    "summary": "",
-    "summary_status": "not_requested",
-    "first_seen": "2026-11-29",
-    "collected_at": "2026-12-04"
-  },
-  {
-    "title": "AI-Based Online Examination Proctoring Using Computer Vision and Behavioural Monitoring",
-    "url": "https://doi.org/10.55041/isjem08778",
-    "rss_url": "https://doi.org/10.55041/isjem08778",
-    "publisher": "International Scientific Journal of Engineering and Management",
-    "author": "Dr. Tabasum Guledgudd, Ms. Impana M",
-    "published": "2026-11-29",
-    "year": "2026",
-    "description": "Online examinations have become increasingly common in educational institutions because they allow students to attend tests from different locations. However, maintaining fairness and preventing examination malpractice in a remote environment remains a challenge [4], [13], [16]. This paper presents an AI-Powered Online Proctoring System developed to improve the monitoring and security of online examinations. The system combines web technologies, artificial intelligence and computer vision to monitor student activities during examinations [2], [5], [27]. It uses a webcam to capture the student's presence and processes video frames using OpenCV and MediaPipe. The system monitors activities such as multiple faces appearing in the camera, the absence of a face, and unusual head movements [6], [14], [30], [36]. It also maintains monitoring information such as distractions, device detection, mouse-out events and tab switches [19], [20], [29], [33]. The developed application provides separate interfaces for students and administrators. Students can log in, attend examinations, answer questions and submit their responses through the online platform. Administrators can create examinations, ",
-    "affiliations": "Department of Computer Science and Engineering  Navkis  College of Engineering,  Hassan. Department of Computer Science and Engineering  Navkis  College of Engineering,  Hassan. Department of Computer Science and Engineering  Navkis  College of Engineering,  Hassan. Department of Computer Science and Engineering  Navkis  College of Engineering,  Hassan. Department of Computer Science and Engineering  Navkis  College of Engineering,  Hassan.",
-    "score": 10,
-    "categories": [
-      "Student Activities and Assessment",
-      "AI in Education"
-    ],
-    "region": "Global",
-    "country": "",
-    "location_basis": "unknown",
-    "source": "Crossref",
-    "content_type": "Research paper",
-    "summary": "",
-    "summary_status": "not_requested",
-    "first_seen": "2026-11-29",
-    "collected_at": "2026-12-04"
-  },
-  {
-    "title": "AI and School Improvement: Emerging Evidence, Challenges, and Future Directions",
-    "url": "https://doi.org/10.1007/978-94-024-2385-3_68-1",
-    "rss_url": "https://doi.org/10.1007/978-94-024-2385-3_68-1",
-    "publisher": "Springer International Handbooks of Education",
-    "author": "Maria Ranieri, Gabriele Biagini",
-    "published": "2026-11-29",
-    "year": "2026",
-    "description": "",
-    "affiliations": "",
-    "score": 6,
-    "categories": [
-      "AI in Education"
-    ],
-    "region": "Global",
-    "country": "",
-    "location_basis": "unknown",
-    "source": "Crossref",
-    "content_type": "Research paper",
-    "summary": "",
-    "summary_status": "not_requested",
-    "first_seen": "2026-11-29",
-    "collected_at": "2026-12-04"
-  },
-  {
-    "title": "Developing the Predictive Model of AI Usage in Nursing Education (PMAI-NE): Readiness and perspectives of nursing faculty",
-    "url": "https://doi.org/10.63498/inclinphs21",
-    "rss_url": "https://doi.org/10.63498/inclinphs21",
-    "publisher": "International Journal of Clinical, Nursing, and Population Health Sciences (INCLINPHS)",
+    "title": "Student-Founded Coding School Continues Its Education Mission - independentnews.com",
+    "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOeHlCc1Rfa1NSRzZ0VTAzdEFBX081WEhQMXVVUVF5NVk2OHZ1MlNuT283N3dYVGVkaHN1SnlmSDMtQmIwRWtialU2TnNLTFJiUmdHM3pzeW9mWVgwZjYxT2VOdlVQbTFKMVVCZnlSckZQeFM1VTdFTWdHbE1QdWc0cWxrTDhSTzV2MTRoN0JwVkpOajNGS3hIaG5pZWNJSTBvZGRpb25NNThsTkR0UnN6b1RLZW03ZU40dC1qZldFcU5UcXp3Vlg0VTVsVjZrdWhXWFk1b2VDelN5NkZibHZPcTl6bTl4b1VKNTF6LVR5ZGRvdw?oc=5",
+    "rss_url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOeHlCc1Rfa1NSRzZ0VTAzdEFBX081WEhQMXVVUVF5NVk2OHZ1MlNuT283N3dYVGVkaHN1SnlmSDMtQmIwRWtialU2TnNLTFJiUmdHM3pzeW9mWVgwZjYxT2VOdlVQbTFKMVVCZnlSckZQeFM1VTdFTWdHbE1QdWc0cWxrTDhSTzV2MTRoN0JwVkpOajNGS3hIaG5pZWNJSTBvZGRpb25NNThsTkR0UnN6b1RLZW03ZU40dC1qZldFcU5UcXp3Vlg0VTVsVjZrdWhXWFk1b2VDelN5NkZibHZPcTl6bTl4b1VKNTF6LVR5ZGRvdw?oc=5",
+    "publisher": "independentnews.com",
+    "publisher_url": "https://www.independentnews.com",
     "author": "Not listed",
-    "published": "2026-11-29",
+    "published": "2026-11-28",
     "year": "2026",
-    "description": "",
-    "affiliations": "",
-    "score": 6,
+    "description": "Student-Founded Coding School Continues Its Education Mission independentnews.com",
+    "score": 3,
     "categories": [
-      "AI in Education"
+      "Education Technology"
     ],
-    "region": "Global",
-    "country": "",
-    "location_basis": "unknown",
-    "source": "Crossref",
-    "content_type": "Research paper",
+    "region": "Nepal",
+    "country": "Nepal",
+    "location_basis": "news edition",
+    "source": "Google News",
+    "content_type": "Web article",
     "summary": "",
     "summary_status": "not_requested",
-    "first_seen": "2026-11-29",
-    "collected_at": "2026-12-04"
+    "first_seen": "2026-12-05",
+    "collected_at": "2026-12-05"
   },
   {
     "title": "UAE launches AI education guide for parents: What families need to know - Gulf News",
@@ -1758,11 +1830,10 @@
     "location_basis": "news edition",
     "source": "Google News",
     "content_type": "Web article",
-    "summary": "Main idea: The United Arab Emirates has launched an artificial intelligence education guide specifically designed for parents.\n\nClassroom use: Computer science educators can share this guide with families to help parents understand and support AI learning at home.\n\nWhy it is useful: It provides families with necessary information regarding artificial intelligence education, bridging the gap between classroom instruction and home support.\n\nProblem Identified: Parents lack the necessary guidance and information regarding artificial intelligence education, which the new UAE guide aims to resolve.",
-    "summary_status": "ok",
+    "summary": "",
+    "summary_status": "not_requested",
     "first_seen": "2026-12-01",
-    "collected_at": "2026-12-04",
-    "summarised_at": "2026-12-01T12:21:54.532445+00:00"
+    "collected_at": "2026-12-05"
   },
   {
     "title": "UAE launches AI education guide for parents: What families need to know - Gulf News",
@@ -1784,9 +1855,9 @@
     "source": "Google News",
     "content_type": "Web article",
     "summary": "",
-    "summary_status": "pending",
+    "summary_status": "not_requested",
     "first_seen": "2026-12-01",
-    "collected_at": "2026-12-04"
+    "collected_at": "2026-12-05"
   },
   {
     "title": "From Investments to Integration: Building a Resilient Digital Learning System in Rwanda - World Bank Group",
@@ -1810,7 +1881,7 @@
     "summary": "",
     "summary_status": "not_requested",
     "first_seen": "2026-12-01",
-    "collected_at": "2026-12-04"
+    "collected_at": "2026-12-05"
   },
   {
     "title": "WhalesBot Advances Creativity-Driven AI and Coding Education Through Pubbo AI - Big News Network.com",
@@ -1835,7 +1906,7 @@
     "summary": "",
     "summary_status": "not_requested",
     "first_seen": "2026-11-25",
-    "collected_at": "2026-12-04"
+    "collected_at": "2026-12-05"
   },
   {
     "title": "Andhra Pradesh launches Vidya Vahini portal to promote AI literacy in universities - ET Education",
@@ -1859,7 +1930,7 @@
     "summary": "",
     "summary_status": "not_requested",
     "first_seen": "2026-11-29",
-    "collected_at": "2026-12-04"
+    "collected_at": "2026-12-05"
   },
   {
     "title": "Nursing education in the AI era: What student data reveals - Wolters Kluwer",
@@ -1884,7 +1955,7 @@
     "summary": "",
     "summary_status": "not_requested",
     "first_seen": "2026-11-25",
-    "collected_at": "2026-12-04"
+    "collected_at": "2026-12-05"
   },
   {
     "title": "Nursing education in the AI era: What student data reveals - Wolters Kluwer",
@@ -1909,7 +1980,7 @@
     "summary": "",
     "summary_status": "not_requested",
     "first_seen": "2026-11-27",
-    "collected_at": "2026-12-04"
+    "collected_at": "2026-12-05"
   },
   {
     "title": "Beyond textbooks: Transforming Nepal’s education system with AI - Khabarhub",
@@ -1933,7 +2004,7 @@
     "summary": "",
     "summary_status": "not_requested",
     "first_seen": "2026-11-25",
-    "collected_at": "2026-12-04"
+    "collected_at": "2026-12-05"
   },
   {
     "title": "Meghalaya Signs MoU with Airtel Foundation to Strengthen Teacher Training, Digital Learning - Jagran Josh",
@@ -1957,7 +2028,7 @@
     "summary": "",
     "summary_status": "not_requested",
     "first_seen": "2026-11-25",
-    "collected_at": "2026-12-04"
+    "collected_at": "2026-12-05"
   },
   {
     "title": "Artificial Intelligence in Nepal’s Education System: Policy Directions and Implementation Challenges - Springer Nature Link",
@@ -1981,78 +2052,6 @@
     "summary": "",
     "summary_status": "not_requested",
     "first_seen": "2026-12-02",
-    "collected_at": "2026-12-04"
-  },
-  {
-    "title": "Trump has promoted AI in education. His FCC may end school internet subsidies. - Caledonian Record",
-    "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQRXBjdmk1WFFSZGVwTjZLVFVWcGZ0S2c4alVoelUyVnhhTXhYa3EzeTg5aFJ0eUFCTHVyeXlFeE4zWWtqNWxqZU15SkZiSkFlRlUtczNqVDhSb0YtVVJjcW5zTTJfR2hLT3dEakJRaTNFVU10ZUx0eEZvSEdGYlJvMjRfTGt5T0tFS1JwSUpiVUsxMk1MLWhremxyV3NYZ2p6aEhtdHpVX3duMHlkbmlNQ01DWmxHYWdTZU1UOUx2R29DUFR3UGJtSkd1ZnRUY3U1M1lzOG5Rc2VfRWdKUjVMM0VmY2s0eXgtUi1wekUxNTQxYTROS2JjUkwtMmk5SEdUSjdr?oc=5",
-    "rss_url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQRXBjdmk1WFFSZGVwTjZLVFVWcGZ0S2c4alVoelUyVnhhTXhYa3EzeTg5aFJ0eUFCTHVyeXlFeE4zWWtqNWxqZU15SkZiSkFlRlUtczNqVDhSb0YtVVJjcW5zTTJfR2hLT3dEakJRaTNFVU10ZUx0eEZvSEdGYlJvMjRfTGt5T0tFS1JwSUpiVUsxMk1MLWhremxyV3NYZ2p6aEhtdHpVX3duMHlkbmlNQ01DWmxHYWdTZU1UOUx2R29DUFR3UGJtSkd1ZnRUY3U1M1lzOG5Rc2VfRWdKUjVMM0VmY2s0eXgtUi1wekUxNTQxYTROS2JjUkwtMmk5SEdUSjdr?oc=5",
-    "publisher": "Caledonian Record",
-    "publisher_url": "https://www.caledonianrecord.com",
-    "author": "Not listed",
-    "published": "2026-10-02",
-    "year": "2026",
-    "description": "Trump has promoted AI in education. His FCC may end school internet subsidies. Caledonian Record",
-    "score": 10,
-    "categories": [
-      "AI in Education"
-    ],
-    "region": "Nepal",
-    "country": "Nepal",
-    "location_basis": "news edition",
-    "source": "Google News",
-    "content_type": "Web article",
-    "summary": "",
-    "summary_status": "not_requested",
-    "first_seen": "2026-11-25",
-    "collected_at": "2026-12-04"
-  },
-  {
-    "title": "Trump has promoted AI in education. His FCC may end school internet subsidies. - Roanoke Times",
-    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOSUNaaG1XQmI3NHRlZ19heGh2eHV6VFJDOVp3UTM4d21YNC1nOUtfZF9vM0hfNVMtcXB1dE5lUGI5S1RpUlNraGVsZDFKUndaNy1tTC1MT3FRbF9ybDRhYjVHdnJYVnhUSklteXR3RHJFMEM2NTNpNU55OTRlUExLVnl0XzhCaXVTWFJqa1pfQWI?oc=5",
-    "rss_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOSUNaaG1XQmI3NHRlZ19heGh2eHV6VFJDOVp3UTM4d21YNC1nOUtfZF9vM0hfNVMtcXB1dE5lUGI5S1RpUlNraGVsZDFKUndaNy1tTC1MT3FRbF9ybDRhYjVHdnJYVnhUSklteXR3RHJFMEM2NTNpNU55OTRlUExLVnl0XzhCaXVTWFJqa1pfQWI?oc=5",
-    "publisher": "Roanoke Times",
-    "publisher_url": "https://roanoke.com",
-    "author": "Not listed",
-    "published": "2026-10-02",
-    "year": "2026",
-    "description": "Trump has promoted AI in education. His FCC may end school internet subsidies. Roanoke Times",
-    "score": 10,
-    "categories": [
-      "AI in Education"
-    ],
-    "region": "Nepal",
-    "country": "Nepal",
-    "location_basis": "news edition",
-    "source": "Google News",
-    "content_type": "Web article",
-    "summary": "",
-    "summary_status": "not_requested",
-    "first_seen": "2026-11-27",
-    "collected_at": "2026-12-04"
-  },
-  {
-    "title": "Trump has promoted AI in education. His FCC may end school internet subsidies. - Richmond Times-Dispatch",
-    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTjc5RGJUa2QtbU5pdlJYeWNuRDQ1ZVZ1bGN1RHkyUU5DR3kwZXJodWhreFdjeDNfQURiczNjcnRrRWV4RGNtN0FXZmNNYzZoRHUzUlREQkxwNld5MGpwY3dBMkkwaS1Tc1J5a3UwS1BJZGRfZjBpMVdWcjRxZDVhcGluU21LejRpT2tzZERVRHJXdw?oc=5",
-    "rss_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTjc5RGJUa2QtbU5pdlJYeWNuRDQ1ZVZ1bGN1RHkyUU5DR3kwZXJodWhreFdjeDNfQURiczNjcnRrRWV4RGNtN0FXZmNNYzZoRHUzUlREQkxwNld5MGpwY3dBMkkwaS1Tc1J5a3UwS1BJZGRfZjBpMVdWcjRxZDVhcGluU21LejRpT2tzZERVRHJXdw?oc=5",
-    "publisher": "Richmond Times-Dispatch",
-    "publisher_url": "https://richmond.com",
-    "author": "Not listed",
-    "published": "2026-10-02",
-    "year": "2026",
-    "description": "Trump has promoted AI in education. His FCC may end school internet subsidies. Richmond Times-Dispatch",
-    "score": 10,
-    "categories": [
-      "AI in Education"
-    ],
-    "region": "Nepal",
-    "country": "Nepal",
-    "location_basis": "news edition",
-    "source": "Google News",
-    "content_type": "Web article",
-    "summary": "",
-    "summary_status": "not_requested",
-    "first_seen": "2026-12-01",
-    "collected_at": "2026-12-04"
+    "collected_at": "2026-12-05"
   }
 ]
