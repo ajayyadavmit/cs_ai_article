@@ -94,7 +94,7 @@
     "first_seen": "2026-12-10",
     "collected_at": "2026-12-10",
     "summary_error": "ValueError: The article text or RSS description is too short to summarize.",
-    "summarised_at": "2026-12-10T16:00:01.202577+00:00"
+    "summarised_at": "2026-12-10T17:35:19.358018+00:00"
   },
   {
     "title": "Social media have become new channels for financial scams - L'Economiste",
@@ -111,7 +111,7 @@
     ],
     "region": "Global",
     "country": "",
-    "location_basis": "multiple editions",
+    "location_basis": "unknown",
     "source": "Google News",
     "content_type": "Web article",
     "summary": "",
@@ -134,7 +134,7 @@
     ],
     "region": "Global",
     "country": "",
-    "location_basis": "multiple editions",
+    "location_basis": "unknown",
     "source": "Google News",
     "content_type": "Web article",
     "summary": "",
@@ -157,7 +157,7 @@
     ],
     "region": "Global",
     "country": "",
-    "location_basis": "multiple editions",
+    "location_basis": "unknown",
     "source": "Google News",
     "content_type": "Web article",
     "summary": "",
@@ -180,7 +180,7 @@
     ],
     "region": "Global",
     "country": "",
-    "location_basis": "multiple editions",
+    "location_basis": "unknown",
     "source": "Google News",
     "content_type": "Web article",
     "summary": "",
@@ -203,7 +203,7 @@
     ],
     "region": "Global",
     "country": "",
-    "location_basis": "multiple editions",
+    "location_basis": "unknown",
     "source": "Google News",
     "content_type": "Web article",
     "summary": "",
@@ -861,9 +861,9 @@
   },
   {
     "title": "Sal Khan Appointed Advisor to GR8 - GEMS Education’s Pioneering New Model for Personalised Learning - Morningstar",
-    "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNMGdvWHFRTTJLYzAtSU1nVTBDTVFfRFEwdXlxajJ5Q1dlSDNCTVB3cUgwUGxob1hZa2FoVklnd19iNzdIelR0ZnVJN1VXTU5aZGpHWDU5Q3dqZE5aaHBNekJvMXNqNXVrUWgxczJFT2ctc0hHdzVHdmh1cUc3dnhPQXRMc21jaW51eXlUWHdYaUMyMWxDSjRSVExKY0Z1QlE4eWExWnhhUXRkbC1KS3RCVm9MWnQyeXgtc21fVzFraHlWNlk1S3c0TDZ2LWZRbEw4X3pnLUU5ZFJRUWdrZXZxX0x4TlY1UzRlUnc0Y2k2RQ?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNMGdvWHFRTTJLYzAtSU1nVTBDTVFfRFEwdXlxajJ5Q1dlSDNCTVB3cUgwUGxob1hZa2FoVklnd19iNzdIelR0ZnVJN1VXTU5aZGpHWDU5Q3dqZE5aaHBNekJvMXNqNXVrUWgxczJFT2ctc0hHdzVHdmh1cUc3dnhPQXRMc21jaW51eXlUWHdYaUMyMWxDSjRSVExKY0Z1QlE4eWExWnhhUXRkbC1KS3RCVm9MWnQyeXgtc21fVzFraHlWNlk1S3c0TDZ2LWZRbEw4X3pnLUU5ZFJRUWdrZXZxX0x4TlY1UzRlUnc0Y2k2RQ?oc=5&hl=en-US&gl=US&ceid=US%3Aen",
     "rss_url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNMGdvWHFRTTJLYzAtSU1nVTBDTVFfRFEwdXlxajJ5Q1dlSDNCTVB3cUgwUGxob1hZa2FoVklnd19iNzdIelR0ZnVJN1VXTU5aZGpHWDU5Q3dqZE5aaHBNekJvMXNqNXVrUWgxczJFT2ctc0hHdzVHdmh1cUc3dnhPQXRMc21jaW51eXlUWHdYaUMyMWxDSjRSVExKY0Z1QlE4eWExWnhhUXRkbC1KS3RCVm9MWnQyeXgtc21fVzFraHlWNlk1S3c0TDZ2LWZRbEw4X3pnLUU5ZFJRUWdrZXZxX0x4TlY1UzRlUnc0Y2k2RQ?oc=5",
-    "publisher": "Morningstar",
+    "publisher": "Google News",
     "publisher_url": "https://www.morningstar.com",
     "author": "Not listed",
     "published": "2026-12-10",
@@ -877,17 +877,18 @@
     "location_basis": "news edition",
     "source": "Google News",
     "content_type": "Web article",
-    "summary": "",
-    "summary_status": "pending",
+    "summary": "Main idea: Sal Khan has been appointed as an advisor to GR8, which is described as GEMS Education's new model for personalised learning.\n\nClassroom use: Not stated in the source.\n\nWhy it is useful: This information is relevant to schools, universities, faculty, and researchers interested in educational leadership appointments, institutional partnerships, and developments in personalised learning models associated with GEMS Education and Sal Khan.\n\nProblem identified: Not stated in the source.",
+    "summary_status": "ok",
     "first_seen": "2026-12-10",
-    "collected_at": "2026-12-10"
+    "collected_at": "2026-12-10",
+    "summarised_at": "2026-12-10T17:35:23.337169+00:00"
   },
   {
     "title": "On the Issue of Taxation of Digital Currency Transactions: Domestic and Foreign Experience",
-    "url": "https://doi.org/10.18572/1813-1220-2026-12-15-18",
+    "url": "https://lawinfo.ru/articles/15943/k-voprosu-o-nalogooblozenii-operacii-s-cifrovymi-valyutami-otecestvennyi-i-zarubeznyi-opyt",
     "rss_url": "https://doi.org/10.18572/1813-1220-2026-12-15-18",
-    "publisher": "FINANCIAL LAW",
-    "author": "Konstantin V. Andrievsky",
+    "publisher": "Издательская группа ЮРИСТ",
+    "author": "Андриевский Константин Витальевич Подробнее об авторах",
     "published": "2026-12-10",
     "year": "2026",
     "description": "The rapid integration of decentralized financial technologies into the global economy has triggered a fundamental shift in\nunderstanding the boundaries of state fiscal sovereignty. Situated at the intersection of technological progress and classical law,\ndigital currencies have ceased to be a marginal phenomenon and have become a significant taxable asset.\nThe purpose of this study is to conduct a comprehensive comparative legal analysis of digital asset taxation models in leading\njurisdictions (USA, EU, Asian countries) and compare the obtained results with the updated Russian vector of legal regulation in\norder to find optimal paths for the development of the domestic fiscal system.\nThe paper examines key contradictions in contemporary tax policy: the attempt to integrate assets, which are decentralized by\ntheir nature, into national tax systems creates a conflict between the desire for total control and the need to preserve the innovative\nattractiveness of the economy. It was noted that, despite the progressive step toward legalizing mining in Russia, a significant risk\nof excessive tax burden on the corporate sector and legal uncertainty regarding the valuation of volatile toke",
@@ -900,16 +901,17 @@
     "location_basis": "article text",
     "source": "Crossref",
     "content_type": "Research paper",
-    "summary": "",
-    "summary_status": "pending",
+    "summary": "Main idea: The research aims to conduct a complex comparative-legal analysis of digital asset taxation models across leading jurisdictions—such as the US, EU, and Asian countries—and compare them with updated Russian legal regulation vectors to find optimal ways to develop the domestic fiscal system. The source notes that integrating decentralized financial technologies into the global economy shifts fiscal sovereignty and turns digital currencies into significant taxation objects.\n\nClassroom use: Not stated in the source.\n\nWhy it is useful: For researchers, faculty, and university audiences, the text provides insight into international and domestic comparative legal frameworks, key tax policy contradictions, and current classification debates regarding digital currencies (e.g., whether to treat them as currency, property, commodities, or financial instruments) alongside administrative challenges like cross-border transactions and wallet identification.\n\nProblem identified: The source explicitly identifies a conflict between state desires for total control and the need to maintain economic innovation attractiveness when fitting decentralized assets into national tax systems. It notes risks of excessive corporate tax pressure, legal uncertainty in valuing volatile tokens, tax base erosion due to cross-",
+    "summary_status": "ok",
     "first_seen": "2026-12-10",
-    "collected_at": "2026-12-10"
+    "collected_at": "2026-12-10",
+    "summarised_at": "2026-12-10T17:35:31.186350+00:00"
   },
   {
     "title": "Generative AI Decodes Structural Fingerprints in Quantum Materials - Asia Research News |",
-    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPSTBFZWpleng0V0x4U3pIcWZmVWlkX1YzRUhMbldjQzBWUlZBalk3R1pwRkRjdnppdlRKbEJqVjZieUg0RnNIaHdFZEp1UDRvemdqWm0tR0RtYW9Fcm1BU01SWVNRZzhDMlZQeWE0T29LUUt3d3ktWlNsN3NxX3FIUTg4c2J4RkZtXzRBdER6MGhUMS1EdGlaa2hlQWZnbHFNZEdGUms5OA?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPSTBFZWpleng0V0x4U3pIcWZmVWlkX1YzRUhMbldjQzBWUlZBalk3R1pwRkRjdnppdlRKbEJqVjZieUg0RnNIaHdFZEp1UDRvemdqWm0tR0RtYW9Fcm1BU01SWVNRZzhDMlZQeWE0T29LUUt3d3ktWlNsN3NxX3FIUTg4c2J4RkZtXzRBdER6MGhUMS1EdGlaa2hlQWZnbHFNZEdGUms5OA?oc=5&hl=en-US&gl=US&ceid=US%3Aen",
     "rss_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPSTBFZWpleng0V0x4U3pIcWZmVWlkX1YzRUhMbldjQzBWUlZBalk3R1pwRkRjdnppdlRKbEJqVjZieUg0RnNIaHdFZEp1UDRvemdqWm0tR0RtYW9Fcm1BU01SWVNRZzhDMlZQeWE0T29LUUt3d3ktWlNsN3NxX3FIUTg4c2J4RkZtXzRBdER6MGhUMS1EdGlaa2hlQWZnbHFNZEdGUms5OA?oc=5",
-    "publisher": "Asia Research News |",
+    "publisher": "Google News",
     "publisher_url": "https://www.asiaresearchnews.com",
     "author": "Not listed",
     "published": "2026-12-10",
@@ -923,10 +925,11 @@
     "location_basis": "news edition",
     "source": "Google News",
     "content_type": "Web article",
-    "summary": "",
-    "summary_status": "pending",
+    "summary": "Main idea: Not stated in the source.\n\nClassroom use: Not stated in the source.\n\nWhy it is useful: Not stated in the source.\n\nProblem identified: Not stated in the source.",
+    "summary_status": "ok",
     "first_seen": "2026-12-10",
-    "collected_at": "2026-12-10"
+    "collected_at": "2026-12-10",
+    "summarised_at": "2026-12-10T17:35:33.982508+00:00"
   },
   {
     "title": "Human and AI Mentorship in Higher Education: A Critical Review of Mechanisms, Hybrid Modalities, and Equity Implications for Student Achievement",
@@ -946,10 +949,11 @@
     "location_basis": "article text",
     "source": "Crossref",
     "content_type": "Research paper",
-    "summary": "",
-    "summary_status": "pending",
+    "summary": "Main idea: This critical review examines the evidence surrounding human mentorship, intelligent tutoring, generative tools, and hybrid modalities in higher education to understand their impacts on student achievement, equity, and responsiveness. The review concludes by proposing a testable design that models an adaptive mentorship agent using a Markov decision process, accompanied by baseline controllers, three directional hypotheses, specific metrics, and decision rules aimed at making claims in this field falsifiable.\n\nClassroom use: Not stated in the source.\n\nWhy it is useful: It provides researchers and faculty with a critical overview of the evidence regarding human and artificial intelligence mentorship in higher education, broadening the definition of student achievement to include grades, retention, belonging, and persistence, while offering a falsifiable framework for future study.\n\nProblem identified: Human mentorship improves achievement but lacks scalability due to mentor scarcity, and existing gap-filling systems yield uneven results, particularly for the students who need assistance the most.",
+    "summary_status": "ok",
     "first_seen": "2026-12-10",
-    "collected_at": "2026-12-10"
+    "collected_at": "2026-12-10",
+    "summarised_at": "2026-12-10T17:36:27.079183+00:00"
   },
   {
     "title": "AutoScreen AI: Automating Candidate Evaluation for Modern Recruitment",
@@ -969,10 +973,11 @@
     "location_basis": "article text",
     "source": "Crossref",
     "content_type": "Research paper",
-    "summary": "",
-    "summary_status": "pending",
+    "summary": "Main idea: The research presents a new method using large language models (LLMs) to automate resume screening in order to improve hiring efficiency and time management. The approach summarizes, evaluates, and aids in decision-making for large volumes of applications. Through careful training, the LLMs achieved an F1 score of 87.73% in sentence classification and outperformed the GPT-3.5 model in resume summarization and rating.\n\nClassroom use: Not stated in the source.\n\nWhy it is useful: For researchers and faculty, the study provides evidence on the performance and decision-making capabilities of fine-tuned large language models (such as LLaMA2 and Transformer models) in natural language processing tasks like text classification, information extraction, and automated summarization.\n\nProblem identified: Not stated in the source.",
+    "summary_status": "ok",
     "first_seen": "2026-12-10",
-    "collected_at": "2026-12-10"
+    "collected_at": "2026-12-10",
+    "summarised_at": "2026-12-10T17:37:19.179737+00:00"
   },
   {
     "title": "Financial education and online banking services: new initiatives by the European Supervisory Authorities - Banca d'Italia",
@@ -990,7 +995,7 @@
     ],
     "region": "Global",
     "country": "",
-    "location_basis": "multiple editions",
+    "location_basis": "unknown",
     "source": "Google News",
     "content_type": "Web article",
     "summary": "",
@@ -1013,7 +1018,7 @@
     ],
     "region": "Global",
     "country": "",
-    "location_basis": "multiple editions",
+    "location_basis": "unknown",
     "source": "Google News",
     "content_type": "Web article",
     "summary": "",
@@ -1036,7 +1041,7 @@
     ],
     "region": "Global",
     "country": "",
-    "location_basis": "multiple editions",
+    "location_basis": "unknown",
     "source": "Google News",
     "content_type": "Web article",
     "summary": "",
@@ -1059,7 +1064,7 @@
     ],
     "region": "Global",
     "country": "",
-    "location_basis": "multiple editions",
+    "location_basis": "unknown",
     "source": "Google News",
     "content_type": "Web article",
     "summary": "",
@@ -1187,9 +1192,9 @@
   },
   {
     "title": "Financial education needs to be a core workplace benefit: Eckler - Benefits and Pensions Monitor",
-    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNYjFraU50SWxuNVFsR2ZjdEJOdFVWUHVRREotU1pCU3BTMjVTTzhuUmhsSjdmUmRKNlFPQkJDcUFLYVpHc3FIRWlnN1VHcnFOOEpxVmV0bGprajZWZV92cHk5OEQzdENEbmFxVm9oUEZDcWNPNjlZM28tMkVkeHJkQnRSM1RiVFFEcEhhOHVoOFVMNl9HZkhaODVTa3c1dlBSZFBmaTRBNWgyb096a3JTMjJoWGQ5OXpsQktMZ2xVVUh3RWUtWXlQSlI1LVg?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNYjFraU50SWxuNVFsR2ZjdEJOdFVWUHVRREotU1pCU3BTMjVTTzhuUmhsSjdmUmRKNlFPQkJDcUFLYVpHc3FIRWlnN1VHcnFOOEpxVmV0bGprajZWZV92cHk5OEQzdENEbmFxVm9oUEZDcWNPNjlZM28tMkVkeHJkQnRSM1RiVFFEcEhhOHVoOFVMNl9HZkhaODVTa3c1dlBSZFBmaTRBNWgyb096a3JTMjJoWGQ5OXpsQktMZ2xVVUh3RWUtWXlQSlI1LVg?oc=5&hl=en-US&gl=US&ceid=US%3Aen",
     "rss_url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNYjFraU50SWxuNVFsR2ZjdEJOdFVWUHVRREotU1pCU3BTMjVTTzhuUmhsSjdmUmRKNlFPQkJDcUFLYVpHc3FIRWlnN1VHcnFOOEpxVmV0bGprajZWZV92cHk5OEQzdENEbmFxVm9oUEZDcWNPNjlZM28tMkVkeHJkQnRSM1RiVFFEcEhhOHVoOFVMNl9HZkhaODVTa3c1dlBSZFBmaTRBNWgyb096a3JTMjJoWGQ5OXpsQktMZ2xVVUh3RWUtWXlQSlI1LVg?oc=5",
-    "publisher": "Benefits and Pensions Monitor",
+    "publisher": "Google News",
     "publisher_url": "https://www.benefitsandpensionsmonitor.com",
     "author": "Not listed",
     "published": "2026-12-08",
@@ -1203,10 +1208,11 @@
     "location_basis": "news edition",
     "source": "Google News",
     "content_type": "Web article",
-    "summary": "",
-    "summary_status": "not_requested",
+    "summary": "Main idea: Not stated in the source.\n\nClassroom use: Not stated in the source.\n\nWhy it is useful: Not stated in the source.\n\nProblem identified: Not stated in the source.",
+    "summary_status": "ok",
     "first_seen": "2026-12-10",
-    "collected_at": "2026-12-10"
+    "collected_at": "2026-12-10",
+    "summarised_at": "2026-12-10T17:37:25.067462+00:00"
   },
   {
     "title": "Mayor Swarnjit Singh appointed to State Commission for Educational Technology - The Day",
@@ -1599,13 +1605,13 @@
     "first_seen": "2026-12-10",
     "collected_at": "2026-12-10",
     "summary_error": "ValueError: The article text or RSS description is too short to summarize.",
-    "summarised_at": "2026-12-10T16:01:07.057973+00:00"
+    "summarised_at": "2026-12-10T17:37:26.218928+00:00"
   },
   {
     "title": "Nepalis could make digital payments in India within weeks - The Kathmandu Post",
-    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPdWt6R2xUZ3UtdUJzelJBYW9kekk2VzB5X1VBczNad3BVR0NmQWwwcHVHdGJBa1Z6anJvWmI0LWlGVFFNUnAzRTRKN2x1QjZ0MUtaYVNVRFphc01ZbzROZG9BNVhMV2F6YzZtdUFpcUhYRDNiaU5RSzg1bDE0U0NBVlQ2OWJ4c0JZMGlvb3lGZ3pOVmlSR2otZXl4WXE2ZUdyUHc?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPdWt6R2xUZ3UtdUJzelJBYW9kekk2VzB5X1VBczNad3BVR0NmQWwwcHVHdGJBa1Z6anJvWmI0LWlGVFFNUnAzRTRKN2x1QjZ0MUtaYVNVRFphc01ZbzROZG9BNVhMV2F6YzZtdUFpcUhYRDNiaU5RSzg1bDE0U0NBVlQ2OWJ4c0JZMGlvb3lGZ3pOVmlSR2otZXl4WXE2ZUdyUHc?oc=5&hl=en-US&gl=US&ceid=US%3Aen",
     "rss_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPdWt6R2xUZ3UtdUJzelJBYW9kekk2VzB5X1VBczNad3BVR0NmQWwwcHVHdGJBa1Z6anJvWmI0LWlGVFFNUnAzRTRKN2x1QjZ0MUtaYVNVRFphc01ZbzROZG9BNVhMV2F6YzZtdUFpcUhYRDNiaU5RSzg1bDE0U0NBVlQ2OWJ4c0JZMGlvb3lGZ3pOVmlSR2otZXl4WXE2ZUdyUHc?oc=5",
-    "publisher": "The Kathmandu Post",
+    "publisher": "Google News",
     "publisher_url": "https://kathmandupost.com",
     "author": "Not listed",
     "published": "2026-12-03",
@@ -1620,9 +1626,11 @@
     "source": "Google News",
     "content_type": "Web article",
     "summary": "",
-    "summary_status": "pending",
+    "summary_status": "error",
     "first_seen": "2026-12-10",
-    "collected_at": "2026-12-10"
+    "collected_at": "2026-12-10",
+    "summary_error": "ValueError: The article text or RSS description is too short to summarize.",
+    "summarised_at": "2026-12-10T17:37:27.410032+00:00"
   },
   {
     "title": "Epic Books for Kids Earns ISTE Seal in Recognition of Digital Learning Excellence - Yahoo Finance",
@@ -1672,9 +1680,9 @@
   },
   {
     "title": "Top 10 Best Mobile Wallets In Nepal 2026 - Nubia Magazine!",
-    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1lNkU4ZjZJQ0ljaWc1Y2I5ajZjWHRiX3hMbWpaSkhQZmRjV3ZUY1BDOGxqLUF4S2tqRTdVME1IMXNVTEs0SXRvWWh2OEx5Wi1tTG9NajdtZmpXXzVoSkZFUUY2OGJlWDlRakE?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1lNkU4ZjZJQ0ljaWc1Y2I5ajZjWHRiX3hMbWpaSkhQZmRjV3ZUY1BDOGxqLUF4S2tqRTdVME1IMXNVTEs0SXRvWWh2OEx5Wi1tTG9NajdtZmpXXzVoSkZFUUY2OGJlWDlRakE?oc=5&hl=en-US&gl=US&ceid=US%3Aen",
     "rss_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1lNkU4ZjZJQ0ljaWc1Y2I5ajZjWHRiX3hMbWpaSkhQZmRjV3ZUY1BDOGxqLUF4S2tqRTdVME1IMXNVTEs0SXRvWWh2OEx5Wi1tTG9NajdtZmpXXzVoSkZFUUY2OGJlWDlRakE?oc=5",
-    "publisher": "Nubia Magazine!",
+    "publisher": "Google News",
     "publisher_url": "https://nubiapage.com",
     "author": "Not listed",
     "published": "2026-11-06",
@@ -1693,7 +1701,7 @@
     "first_seen": "2026-12-10",
     "collected_at": "2026-12-10",
     "summary_error": "ValueError: The article text or RSS description is too short to summarize.",
-    "summarised_at": "2026-12-10T16:01:22.760036+00:00"
+    "summarised_at": "2026-12-10T17:37:28.561939+00:00"
   },
   {
     "title": "Nepal sets up round-the-clock centre to combat online financial scams - The Kathmandu Post",
