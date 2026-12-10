@@ -1,11 +1,11 @@
 # Github Page Template: Article Collection
-## This template can be used for other domains such as finance, arts etc.. to track article, news, blogs on their domain. 
+## This template can be used for other domains such as finance, arts etc.. to collect article. 
 
 # Publish with GitHub Pages
 To publish the website, enable GitHub Pages for the repository using the `main` branch and root folder.
 
-# Adapting the template to another subject
-change the Search_queries, Topic_keywords, and region in `scripts/collect_articles.py` to adapt the template to a different subject. 
+# project as a `data-driven` template : Adapting the template to another subject
+change the `Search_queries`, `Topic_keywords`, and region in `scripts/collect_articles.py` to adapt the template to a different subject. 
 
 1. Replace `SEARCH_QUERIES` with common topic searches.
 2. Change `TOPIC_KEYWORDS` to represent the new subject's categories.
@@ -13,15 +13,7 @@ change the Search_queries, Topic_keywords, and region in `scripts/collect_articl
 4. Update the site copy in `header.html`, `footer.html`, and `index.html`.
 5. Adjust `SITE_URL` for the deployment URL.
 
-The front end is data-driven: article cards and gist text are never written into `index.html`.
-
-
-# project as a data-driven template.
-
-* Separated presentation from collection: index.html, styles.css, and app.js render data; header.html and footer.html load as separate fragments. The Python collector no longer generates or edits the page.
-* Added four region tabs, scoped search, article-type labels, collection dates, and gist controls that appear only when a summary exists.
-- Updated collect_articles.py to gather web articles through Google News RSS and research records through Crossref, assign regions, write JSON and RSS, and make Gemini summaries opt-in. Summaries are limited to the newest two articles per region.
-- Added feed.xml and updated the workflow to stage only the article data and feed—not the manually maintained templates—in cs-education-digest.yml.
+The front end is `data-driven`.
 
 
 ## Workflow Github
@@ -33,6 +25,10 @@ In GitHub, go to **Actions → Collect education articles → Run workflow**. Le
 
 
 ## Architecture
+* Separated presentation from collection: index.html, styles.css, and app.js render data; header.html and footer.html load as separate fragments. The Python collector no longer generates or edits the page.
+* Added four region tabs, scoped search, article-type labels, collection dates, and gist controls that appear only when a summary exists.
+- Updated collect_articles.py to gather web articles through Google News RSS and research records through Crossref, assign regions, write JSON and RSS, and make Gemini summaries opt-in. Summaries are limited to the newest two articles per region.
+- Added feed.xml and updated the workflow to stage only the article data and feed—not the manually maintained templates—in cs-education-digest.yml.
 
 ```text
                   Scheduled Job or Manual Workflow
