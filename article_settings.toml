@@ -1,0 +1,157 @@
+[models]
+gemini = "gemini-3.5-flash-lite"
+openai_digest = "gpt-4.1-mini"
+
+[site]
+url = "https://ajayyadavmit.github.io/cs_ai_article"
+
+[collection]
+max_global_articles = 40
+regional_article_target = 15
+nepal_article_target = 15
+older_article_limit_days = 365
+max_summaries_per_region = 4
+max_article_text_chars = 3500
+seconds_between_search_calls = 1
+seconds_between_gemini_calls = 1
+
+[topic_search]
+nepal_keywords_per_search = 3
+
+[content]
+summary_audience = "computer science education"
+digest_subject = "computer science education and AI in education"
+
+[summary]
+max_output_tokens = 220
+temperature = 0.8
+minimum_source_chars = 80
+prompt = """Write a factual 200-355 word gist for a reader interested in {audience}.
+Use only information supported by this source. Return plain text with these labels:
+Main idea: ...
+Classroom use: ...
+Why it is useful: ...
+Problem Identified: ....
+
+Title: {title}
+Source text:
+{source_text}"""
+
+[digest]
+max_words = 500
+max_output_tokens = 1500
+prompt = """Search for recent {digest_subject} news, blogs, videos, classroom experiments, and research. Summarize the most useful recent developments in at most 1000 words. Focus on what the work suggests about where {digest_subject} research is going. Be factual, avoid unsupported claims, and cite the web sources you use.
+
+Write a separate paragraph about the problems in {digest_subject}.
+
+Format the response as readable Markdown: begin with a short overview, then use short sections with level-three headings on their own lines and blank lines between sections. Use concise paragraphs or bullets. Do not put source URLs in the prose; the application displays citations separately."""
+
+
+
+[topic_keywords]
+
+"Financial Literacy Education" = [
+    "financial literacy education", "financial education",
+    "financial literacy for students", "financial literacy for children",
+    "k-12 financial education", "school financial literacy",
+    "financial literacy curriculum", "teaching financial literacy",
+    "money education", "personal finance education",
+    "financial capability", "financial awareness",
+]
+
+"Digital Finance Education" = [
+    "digital finance education", "digital financial literacy",
+    "digital finance for students", "digital finance for children",
+    "digital financial education", "financial technology education",
+    "fintech education", "digital money education",
+    "digital financial skills", "financial technology in schools",
+    "digital economy education",
+]
+
+"Digital Banking and Online Payments" = [
+    "digital banking education", "online banking",
+    "mobile banking education", "mobile payments",
+    "digital payments", "online payment systems",
+    "mobile wallets", "digital wallets",
+    "qr code payments", "cashless transactions",
+    "electronic money", "e-money education",
+    "payment security", "online transactions",
+]
+
+"Money Management and Budgeting" = [
+    "money management education", "budgeting for students",
+    "personal budgeting", "financial planning for children",
+    "saving money education", "savings education",
+    "spending habits", "needs and wants",
+    "income and expenses", "financial decision making",
+    "money management skills", "student budgeting",
+    "financial responsibility",
+]
+
+"Saving, Investment and Entrepreneurship" = [
+    "saving and investment education", "investment literacy",
+    "investment education for students", "interest rates education",
+    "compound interest", "bank savings",
+    "entrepreneurship education", "financial entrepreneurship",
+    "business education for children", "financial goal setting",
+    "risk and return", "financial planning for youth",
+]
+
+"Financial Safety and Consumer Protection" = [
+    "financial safety education", "online financial safety",
+    "financial fraud awareness", "financial scams",
+    "phishing awareness", "cybersecurity in digital banking",
+    "online payment fraud", "identity theft",
+    "financial consumer protection", "safe online transactions",
+    "digital financial risks", "financial privacy",
+    "responsible digital finance", "financial ethics",
+]
+
+"FinTech and Emerging Technologies" = [
+    "financial technology", "fintech in education",
+    "blockchain education", "cryptocurrency education",
+    "digital currency", "central bank digital currency",
+    "artificial intelligence in finance",
+    "ai in financial services", "financial technology literacy",
+    "blockchain for students", "future of digital finance",
+]
+
+"Student Activities and Assessment" = [
+    "financial literacy activities", "financial literacy games",
+    "money management games", "budgeting activities",
+    "financial education worksheets", "financial literacy quizzes",
+    "financial simulations", "classroom financial activities",
+    "student financial projects", "financial decision making activities",
+    "interactive financial learning", "financial literacy assessment",
+]
+
+"Financial Learning Materials" = [
+    "financial literacy lesson plans", "financial education resources",
+    "financial literacy worksheets", "digital finance teaching materials",
+    "financial literacy curriculum resources",
+    "financial education for teachers",
+    "financial literacy classroom resources",
+    "financial literacy textbooks", "financial learning modules",
+    "financial education teaching strategies",
+]
+
+"Teaching and Learning Analytics" = [
+    "financial literacy assessment", "financial literacy measurement",
+    "financial education outcomes", "student financial knowledge",
+    "financial literacy skills assessment",
+    "financial behaviour of students",
+    "financial education research",
+    "financial learning analytics",
+    "financial capability assessment",
+]
+
+"Digital Pedagogy and Teacher Development" = [
+    "teaching digital financial literacy",
+    "teacher training in financial education",
+    "financial literacy teacher professional development",
+    "digital pedagogy in financial education",
+    "financial education teaching strategies",
+    "educational technology in financial literacy",
+    "digital financial literacy in schools",
+    "financial education integration in school curriculum",
+]

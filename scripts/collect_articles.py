@@ -8,6 +8,7 @@ import logging
 import os
 import re
 import time
+import tomllib
 from datetime import date, datetime, timedelta, timezone
 from email.utils import format_datetime
 from pathlib import Path
@@ -15,115 +16,54 @@ from typing import Any
 from urllib.parse import parse_qsl, urlencode, urlparse, urlunparse
 from xml.etree import ElementTree
 
-# ============================================================
-# USER SETTINGS: EDIT THESE VALUES
-# ============================================================
+ROOT = Path(__file__).resolve().parents[1]
+CONFIG_FILE = ROOT / "article_settings.toml"
+try:
+    with CONFIG_FILE.open("rb") as config_file:
+        SETTINGS = tomllib.load(config_file)
+except (OSError, tomllib.TOMLDecodeError) as exc:
+    raise RuntimeError(f"Could not load settings file {CONFIG_FILE}: {exc}") from exc
 
-# Gemini is used only when GENERATE_SUMMARIES=true and a Gemini key is set.
-GEMINI_MODEL = os.getenv("GEMINI_MODEL", "gemini-3.5-flash-lite")
 GENERATE_SUMMARIES = os.getenv("GENERATE_SUMMARIES", "false").strip().lower() == "true"
 GENERATE_OPENAI_DIGEST = (
     os.getenv("GENERATE_OPENAI_DIGEST", "false").strip().lower() == "true"
 )
-SUMMARY_AUDIENCE = os.getenv("SUMMARY_AUDIENCE", "computer science education")
-OPENAI_DIGEST_MODEL = os.getenv("OPENAI_DIGEST_MODEL", "gpt-4.1-mini")
+GEMINI_MODEL = os.getenv("GEMINI_MODEL", SETTINGS["models"]["gemini"])
+OPENAI_DIGEST_MODEL = os.getenv(
+    "OPENAI_DIGEST_MODEL", SETTINGS["models"]["openai_digest"]
+)
+SUMMARY_AUDIENCE = SETTINGS["content"]["summary_audience"]
+DIGEST_SUBJECT = SETTINGS["content"]["digest_subject"]
 
-# Article retention and search age.
-MAX_GLOBAL_ARTICLES = 40
-REGIONAL_ARTICLE_TARGET = 15
-OLDER_ARTICLE_LIMIT_DAYS = 365
+MAX_GLOBAL_ARTICLES = SETTINGS["collection"]["max_global_articles"]
+REGIONAL_ARTICLE_TARGET = SETTINGS["collection"]["regional_article_target"]
+NEPAL_ARTICLE_TARGET = SETTINGS["collection"]["nepal_article_target"]
+OLDER_ARTICLE_LIMIT_DAYS = SETTINGS["collection"]["older_article_limit_days"]
+MAX_SUMMARIES_PER_REGION = SETTINGS["collection"]["max_summaries_per_region"]
+MAX_ARTICLE_TEXT_CHARS = SETTINGS["collection"]["max_article_text_chars"]
+SECONDS_BETWEEN_SEARCH_CALLS = SETTINGS["collection"]["seconds_between_search_calls"]
+SECONDS_BETWEEN_GEMINI_CALLS = SETTINGS["collection"]["seconds_between_gemini_calls"]
+NEPAL_KEYWORDS_PER_SEARCH = SETTINGS["topic_search"]["nepal_keywords_per_search"]
+SUMMARY_MAX_OUTPUT_TOKENS = SETTINGS["summary"]["max_output_tokens"]
+SUMMARY_TEMPERATURE = SETTINGS["summary"]["temperature"]
+SUMMARY_MINIMUM_SOURCE_CHARS = SETTINGS["summary"]["minimum_source_chars"]
+OPENAI_DIGEST_MAX_WORDS = SETTINGS["digest"]["max_words"]
+OPENAI_DIGEST_MAX_OUTPUT_TOKENS = SETTINGS["digest"]["max_output_tokens"]
+SUMMARY_PROMPT = SETTINGS["summary"]["prompt"]
+OPENAI_DIGEST_PROMPT = SETTINGS["digest"]["prompt"]
+TOPIC_KEYWORDS = SETTINGS["topic_keywords"]
 
-# At most MAX_SUMMARIES_PER_REGION newest articles in each region can have summaries.
-MAX_SUMMARIES_PER_REGION = 4
-OPENAI_DIGEST_MAX_WORDS = 500
+SITE_URL = os.getenv("SITE_URL", SETTINGS["site"]["url"]).rstrip("/")
 
-# Limit source text passed to Gemini to reduce token usage.
-MAX_ARTICLE_TEXT_CHARS = 3500
-SECONDS_BETWEEN_SEARCH_CALLS = 1
-SECONDS_BETWEEN_GEMINI_CALLS = 1
-
-# RSS feed links. Override SITE_URL for a custom GitHub Pages domain.
-SITE_URL = os.getenv(
-    "SITE_URL", "https://ajayyadavmit.github.io/cs_ai_article"
-).rstrip("/")
-
-# Tune these phrases to change the relevance score and article tags.
-TOPIC_KEYWORDS = {
-    "CS Education": [
-        "computer science education", "k-12 computer science",
-        "computing education", "computer science curriculum",
-        "programming education", "coding education", "teaching python",
-        "computer science teaching", "cs education",
-    ],
-    "AI Learning Materials": [
-        "ai generated learning materials", "ai-generated worksheets",
-        "ai lesson plan", "ai lesson plans", "ai generated quiz",
-        "ai-generated quiz", "ai teaching materials", "educational content",
-        "generative ai for teachers", "create learning materials",
-        "ai classroom resources", "ai tutor", "intelligent tutoring",
-    ],
-    "Student Activities and Assessment": [
-        "school students", "school children", "student activities",
-        "classroom activities", "coding games", "coding quiz",
-        "programming quiz", "formative assessment", "student assessment",
-        "interactive learning", "unplugged activities", "worksheets",
-    ],
-    "Computational Thinking": [
-        "computational thinking", "algorithmic thinking",
-        "problem solving", "bebras", "computer science concepts",
-    ],
-    "AI in Education": [
-        "generative ai", "artificial intelligence in education",
-        "ai in education", "ai literacy", "large language models",
-        "responsible ai", "ai-powered learning",
-    ],
-    "Teaching and Learning Analytics": [
-        "learning analytics", "teaching analytics", "educational data mining",
-        "student data", "learning data", "adaptive learning",
-    ],
-    "Digital Pedagogy": [
-        "digital pedagogy", "teacher professional development",
-        "educational technology", "digital learning", "personalised learning",
-    ],
-}
-
-# The same subject searches are used for news and research, then results are
-# classified by country. Keep these searches independent of the region tabs.
-SEARCH_QUERIES = [
-    "computer science education",
-    "K-12 computer science curriculum",
-    "AI in education schools",
-    "generative AI teaching and learning",
-    "computational thinking education",
-    "coding education schools",
-    "learning analytics education",
-    "computer science education research",
-]
 REGIONS = ("Global", "USA", "India", "Nepal")
 NEWS_EDITION_SEARCHES = (
     ("India", "IN", "en-IN"),
     ("USA", "US", "en-US"),
 )
-NEPAL_NEWS_SITES = (
-    "kathmandupost.com",
-    "risingnepaldaily.com",
-    "myrepublica.nagariknetwork.com",
-    "edusanjal.com",
-    "techpana.com",
-)
-NEPAL_SEARCH_QUERIES = (
-    '"AI education" Nepal',
-    '"AI in education" Nepal',
-    '"computer science education" Nepal',
-    '"coding education" Nepal',
-    '"digital learning" Nepal',
-)
-
 # ============================================================
 # PATHS, CLIENTS, AND LOGGING
 # ============================================================
 
-ROOT = Path(__file__).resolve().parents[1]
 DATA_DIR = ROOT / "data"
 DATA_FILE = DATA_DIR / "articles.json"
 RSS_FILE = ROOT / "feed.xml"
@@ -276,10 +216,7 @@ def should_update_location(existing: dict[str, Any], candidate: dict[str, Any]) 
         return LOCATION_BASIS_PRIORITY.get(candidate_basis, 0) > LOCATION_BASIS_PRIORITY.get(
             existing_basis, 0
         )
-    return (
-        candidate.get("country") == existing.get("country")
-        and int(candidate.get("score", 0)) > int(existing.get("score", 0))
-    )
+    return False
 
 
 def infer_country(*values: str, publisher_url: str = "") -> str:
@@ -300,48 +237,45 @@ def infer_region(
     return country if country in ("India", "Nepal", "USA") else "Global"
 
 
-def classify_and_score(title: str, description: str = "") -> tuple[int, list[str]]:
-    """Calculate a transparent phrase-based relevance score."""
+def classify_topics(title: str, description: str = "") -> list[str]:
+    """Return configured topics that appear in the article text."""
     text = f"{title} {description}".lower()
     categories = []
-    score = 0
     for category, phrases in TOPIC_KEYWORDS.items():
-        hits = [phrase for phrase in phrases if phrase in text]
-        if hits:
+        if any(phrase in text for phrase in phrases):
             categories.append(category)
-            score += min(len(hits), 4) * 3
-
-    practical_signals = (
-        "lesson plan", "worksheet", "quiz", "classroom activity",
-        "learning materials", "teaching resources", "school students",
-        "school children", "coding game", "student project", "teaching guide",
-        "teacher guide", "assessment tool", "prompt library", "ai tool",
-        "educational model",
-    )
-    score += sum(5 for phrase in practical_signals if phrase in text)
-    education_signals = (
-        "teacher", "student", "school", "classroom", "curriculum",
-        "learning", "teaching", "education", "pedagogy",
-    )
-    score += min(sum(phrase in text for phrase in education_signals), 5)
-    has_ai = re.search(r"\b(ai|artificial intelligence)\b", text)
-    has_education_context = any(
-        phrase in text for phrase in ("teacher", "student", "school", "classroom", "education")
-    )
-    if has_ai and has_education_context:
-        score += 5
-        if "AI in Education" not in categories:
-            categories.append("AI in Education")
-    return score, categories or ["Education Technology"]
+    return categories
 
 
-def passes_news_filters(score: int, age: int | None, region_hint: str) -> bool:
-    minimum_score = 3 if region_hint == "Nepal" else 6
-    if age is not None and (age < 0 or age > OLDER_ARTICLE_LIMIT_DAYS):
+def topic_search_queries() -> list[str]:
+    """Build one broad search query per topic category from its keywords."""
+    return [
+        "(" + " OR ".join(f'"{phrase}"' for phrase in phrases) + ")"
+        for phrases in TOPIC_KEYWORDS.values()
+    ]
+
+
+def nepal_topic_search_queries() -> list[str]:
+    """Build smaller Nepal-qualified searches from the configured topic phrases."""
+    phrases = list(dict.fromkeys(
+        phrase
+        for topic_phrases in TOPIC_KEYWORDS.values()
+        for phrase in topic_phrases
+    ))
+    return [
+        "(" + " OR ".join(
+            f'"{phrase}"'
+            for phrase in phrases[index:index + NEPAL_KEYWORDS_PER_SEARCH]
+        )
+        + ") Nepal"
+        for index in range(0, len(phrases), NEPAL_KEYWORDS_PER_SEARCH)
+    ]
+
+
+def passes_news_filters(categories: list[str], age: int | None) -> bool:
+    if not categories:
         return False
-    if age is None and score < 15:
-        return False
-    return score >= minimum_score
+    return age is None or 0 <= age <= OLDER_ARTICLE_LIMIT_DAYS
 
 
 def discover_articles() -> list[dict[str, Any]]:
@@ -351,19 +285,15 @@ def discover_articles() -> list[dict[str, Any]]:
     from bs4 import BeautifulSoup
 
     http = get_session()
+    search_queries = topic_search_queries()
     query_specs = [
         (query, country_code, language, region)
-        for query in SEARCH_QUERIES
+        for query in search_queries
         for region, country_code, language in NEWS_EDITION_SEARCHES
     ]
     query_specs.extend(
-        (query, "US", "en-US", "Nepal")
-        for query in NEPAL_SEARCH_QUERIES
-    )
-    nepal_topic_query = " OR ".join(f'"{query}"' for query in SEARCH_QUERIES)
-    query_specs.extend(
-        (f"site:{site} ({nepal_topic_query})", "US", "en-US", "Nepal")
-        for site in NEPAL_NEWS_SITES
+        (query, "US", "en-US", "")
+        for query in nepal_topic_search_queries()
     )
     found: dict[str, dict[str, Any]] = {}
 
@@ -391,10 +321,10 @@ def discover_articles() -> list[dict[str, Any]]:
             description = BeautifulSoup(
                 entry.get("summary", ""), "html.parser"
             ).get_text(" ", strip=True)
-            score, categories = classify_and_score(title, description)
+            categories = classify_topics(title, description)
             published = parse_entry_date(entry)
             age = age_in_days(published)
-            if not passes_news_filters(score, age, edition_country):
+            if not passes_news_filters(categories, age):
                 continue
 
             source = entry.get("source")
@@ -422,7 +352,6 @@ def discover_articles() -> list[dict[str, Any]]:
                 "published": published,
                 "year": published[:4] if published else "",
                 "description": description,
-                "score": score,
                 "categories": categories,
                 "region": country if country in ("USA", "India", "Nepal") else "Global",
                 "country": country,
@@ -492,8 +421,8 @@ def parse_crossref_item(item: dict[str, Any]) -> dict[str, Any] | None:
         for affiliation in (author.get("affiliation") or [])
         if isinstance(affiliation, dict)
     )
-    score, categories = classify_and_score(title, abstract)
-    if score < 6:
+    categories = classify_topics(title, abstract)
+    if not categories:
         return None
     published = crossref_published_date(item)
     age = age_in_days(published)
@@ -523,7 +452,6 @@ def parse_crossref_item(item: dict[str, Any]) -> dict[str, Any] | None:
         "year": published[:4] if published else "",
         "description": abstract[:1200],
         "affiliations": affiliations,
-        "score": score,
         "categories": categories,
         "region": country if country in ("USA", "India", "Nepal") else "Global",
         "country": country,
@@ -542,7 +470,7 @@ def discover_research_papers() -> list[dict[str, Any]]:
     http = get_session()
     start_date = (TODAY - timedelta(days=OLDER_ARTICLE_LIMIT_DAYS)).isoformat()
     found: dict[str, dict[str, Any]] = {}
-    for query in SEARCH_QUERIES:
+    for query in topic_search_queries():
         params = {
             "query.bibliographic": query,
             "filter": f"from-pub-date:{start_date},until-pub-date:{TODAY.isoformat()}",
@@ -565,7 +493,7 @@ def discover_research_papers() -> list[dict[str, Any]]:
             if not article:
                 continue
             key = article["url"]
-            if key not in found or article["score"] > found[key]["score"]:
+            if key not in found:
                 found[key] = article
         time.sleep(SECONDS_BETWEEN_SEARCH_CALLS)
 
@@ -621,27 +549,25 @@ def generate_gist(article: dict[str, Any], article_text: str) -> str:
     from google import genai
 
     source_text = article_text.strip()
-    if len(source_text) < 80:
+    if len(source_text) < SUMMARY_MINIMUM_SOURCE_CHARS:
         source_text = (article.get("description") or "").strip()
-    if len(source_text) < 80:
+    if len(source_text) < SUMMARY_MINIMUM_SOURCE_CHARS:
         raise ValueError("The article text or RSS description is too short to summarize.")
 
-    prompt = f"""Write a factual 100-255 word gist for a reader interested in {SUMMARY_AUDIENCE}.
-Use only information supported by this source. Return plain text with these labels:
-Main idea: ...
-Classroom use: ...
-Why it is useful: ...
-Problem Identified: ....
-
-Title: {article.get('title', '')}
-Source text:
-{source_text[:MAX_ARTICLE_TEXT_CHARS]}"""
+    prompt = SUMMARY_PROMPT.format(
+        audience=SUMMARY_AUDIENCE,
+        title=article.get("title", ""),
+        source_text=source_text[:MAX_ARTICLE_TEXT_CHARS],
+    )
     client = genai.Client(api_key=GEMINI_API_KEY)
     try:
         response = client.models.generate_content(
             model=GEMINI_MODEL,
             contents=prompt,
-            config={"max_output_tokens": 220, "temperature": 0.8},
+            config={
+                "max_output_tokens": SUMMARY_MAX_OUTPUT_TOKENS,
+                "temperature": SUMMARY_TEMPERATURE,
+            },
         )
     finally:
         client.close()
@@ -703,18 +629,7 @@ def generate_openai_digest() -> dict[str, Any]:
             "OpenAI digest generation was requested, but OPENAI_API_KEY is not configured."
         )
 
-    prompt = """Search for recent computer science education and AI in education
-news, blogs, videos, classroom experiments, and research. Summarize the most useful recent
-developments in at most 1000 words. Focus on what the work suggests about where
-computer science education research or AI Education research are going. Be factual, avoid
-unsupported claims, and cite the web sources you use.
-
-Write in separate paragraph about the "PROBLEMS in the Computer SCIENCE EDUCATION"
-
-Format the response as readable Markdown: begin with a short overview, then use
-short sections with level-three headings on their own lines and blank lines
-between sections. Use concise paragraphs or bullets. Do not put source URLs in
-the prose; the application displays citations separately."""
+    prompt = OPENAI_DIGEST_PROMPT.format(digest_subject=DIGEST_SUBJECT)
     response = get_session().post(
         "https://api.openai.com/v1/responses",
         headers={"Authorization": f"Bearer {OPENAI_API_KEY}"},
@@ -722,7 +637,7 @@ the prose; the application displays citations separately."""
             "model": OPENAI_DIGEST_MODEL,
             "tools": [{"type": "web_search"}],
             "input": prompt,
-            "max_output_tokens": 1500,
+            "max_output_tokens": OPENAI_DIGEST_MAX_OUTPUT_TOKENS,
         },
         timeout=320,
     )
@@ -772,8 +687,13 @@ def load_database() -> dict[str, dict[str, Any]]:
         item.setdefault("summary_status", "pending")
         existing_country = item.get("country", "")
         existing_region = item.get("region", "")
-        saved_edition = existing_country if item.get("location_basis") == "news edition" else ""
-        if not saved_edition and existing_region in ("USA", "India", "Nepal"):
+        saved_edition = (
+            existing_country
+            if item.get("location_basis") == "news edition"
+            and existing_country in ("USA", "India")
+            else ""
+        )
+        if not saved_edition and existing_region in ("USA", "India"):
             saved_edition = existing_region
         country, location_basis = infer_location(
             item.get("title", ""),
@@ -806,7 +726,6 @@ def sort_articles(articles: list[dict[str, Any]]) -> None:
         key=lambda item: (
             bool(item.get("published")),
             item.get("published", ""),
-            int(item.get("score", 0)),
         ),
         reverse=True,
     )
@@ -865,7 +784,7 @@ def apply_article_quotas(articles: list[dict[str, Any]]) -> list[dict[str, Any]]
         ("Global", MAX_GLOBAL_ARTICLES),
         ("USA", REGIONAL_ARTICLE_TARGET),
         ("India", REGIONAL_ARTICLE_TARGET),
-        ("Nepal", REGIONAL_ARTICLE_TARGET),
+        ("Nepal", NEPAL_ARTICLE_TARGET),
     ):
         regional = [item for item in articles if item.get("region") == region]
         retained.extend(regional[:limit])
@@ -977,8 +896,7 @@ def main(digest_only: bool = False, summaries_only: bool = False) -> None:
         key = clean_url(article["url"])
         if key in database:
             old = database[key]
-            old["score"] = max(int(old.get("score", 0)), article["score"])
-            old["categories"] = sorted(set(old.get("categories", []) + article["categories"]))
+            old["categories"] = article["categories"]
             if should_update_location(old, article):
                 old["region"] = article["region"]
                 old["country"] = article.get("country", "")
@@ -1001,6 +919,12 @@ def main(digest_only: bool = False, summaries_only: bool = False) -> None:
 
     retained = []
     for article in database.values():
+        article["categories"] = classify_topics(
+            article.get("title", ""), article.get("description", "")
+        )
+        article.pop("score", None)
+        if not article["categories"]:
+            continue
         age = age_in_days(article.get("published", ""))
         if age is None or age <= OLDER_ARTICLE_LIMIT_DAYS:
             retained.append(article)

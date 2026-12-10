@@ -61,23 +61,43 @@ class RegionClassificationTests(unittest.TestCase):
             "USA",
         )
 
-    def test_ai_teacher_story_passes_relevance_filter(self):
-        score, categories = collect_articles.classify_and_score(
-            "Nepal's teachers are using AI almost blindly"
-        )
+    def test_relevant_financial_education_is_classified(self):
+        finance_topics = {
+            "Financial Literacy Education": ["financial literacy education"]
+        }
+        with patch.object(collect_articles, "TOPIC_KEYWORDS", finance_topics):
+            categories = collect_articles.classify_topics(
+                "Financial literacy education in schools",
+                "Students learn budgeting and saving.",
+            )
 
-        self.assertGreaterEqual(score, 6)
-        self.assertIn("AI in Education", categories)
+        self.assertIn("Financial Literacy Education", categories)
+        self.assertTrue(collect_articles.passes_news_filters(categories, 30))
 
-    def test_nepal_supplement_accepts_on_topic_moderate_score(self):
-        score, _ = collect_articles.classify_and_score(
-            "Computer Science education in Nepal: progress and challenges"
-        )
+    def test_unrelated_classroom_research_is_rejected(self):
+        finance_topics = {
+            "Financial Literacy Education": ["financial literacy education"]
+        }
+        with patch.object(collect_articles, "TOPIC_KEYWORDS", finance_topics):
+            categories = collect_articles.classify_topics(
+                "A classroom activity about chemical reactions",
+                "The study examines teaching and student learning.",
+            )
 
-        self.assertGreaterEqual(score, 3)
-        self.assertTrue(collect_articles.passes_news_filters(score, 30, "Nepal"))
-        self.assertFalse(collect_articles.passes_news_filters(score, 30, "USA"))
-        self.assertFalse(collect_articles.passes_news_filters(score, 500, "Nepal"))
+        self.assertEqual(categories, [])
+        self.assertFalse(collect_articles.passes_news_filters(categories, 30))
+
+    def test_topic_matches_still_obey_article_age_limit(self):
+        finance_topics = {
+            "Financial Literacy Education": ["financial education"]
+        }
+        with patch.object(collect_articles, "TOPIC_KEYWORDS", finance_topics):
+            categories = collect_articles.classify_topics(
+                "Financial education curriculum for school students"
+            )
+
+        self.assertTrue(collect_articles.passes_news_filters(categories, 30))
+        self.assertFalse(collect_articles.passes_news_filters(categories, 500))
 
 
 class SummaryScopeTests(unittest.TestCase):
@@ -153,7 +173,6 @@ class ArticleQuotaTests(unittest.TestCase):
                 "url": f"https://example.org/{region}/{index}",
                 "region": region,
                 "published": f"2026-03-{index:02d}",
-                "score": 10,
             } for index in range(1, count + 1))
 
         retained = collect_articles.apply_article_quotas(articles)
@@ -203,15 +222,19 @@ class CrossrefTests(unittest.TestCase):
 
         fake_bs4 = SimpleNamespace(BeautifulSoup=Text)
         record = {
-            "title": ["Computer science education research in India"],
-            "abstract": "This study examines programming education in schools.",
+            "title": ["Financial education research in India"],
+            "abstract": "This study examines financial literacy education in schools.",
             "DOI": "10.1234/example",
             "URL": "https://doi.org/10.1234/example",
             "published": {"date-parts": [[2026, 4]]},
             "author": [{"given": "Asha", "family": "Rao"}],
             "container-title": ["Journal of Computing Education"],
         }
-        with patch.dict("sys.modules", {"bs4": fake_bs4}):
+        finance_topics = {"Financial Literacy Education": ["financial education"]}
+        with (
+            patch.dict("sys.modules", {"bs4": fake_bs4}),
+            patch.object(collect_articles, "TOPIC_KEYWORDS", finance_topics),
+        ):
             article = collect_articles.parse_crossref_item(record)
 
         self.assertIsNotNone(article)
@@ -230,8 +253,8 @@ class CrossrefTests(unittest.TestCase):
 
         fake_bs4 = SimpleNamespace(BeautifulSoup=Text)
         record = {
-            "title": ["Computer science education study"],
-            "abstract": "A study of classroom programming education.",
+            "title": ["Financial literacy education study"],
+            "abstract": "A study of classroom financial education.",
             "DOI": "10.1234/nepal",
             "URL": "https://doi.org/10.1234/nepal",
             "published": {"date-parts": [[2026, 4]]},
@@ -242,7 +265,13 @@ class CrossrefTests(unittest.TestCase):
             }],
             "container-title": ["Computing Education Research"],
         }
-        with patch.dict("sys.modules", {"bs4": fake_bs4}):
+        finance_topics = {
+            "Financial Literacy Education": ["financial literacy education"]
+        }
+        with (
+            patch.dict("sys.modules", {"bs4": fake_bs4}),
+            patch.object(collect_articles, "TOPIC_KEYWORDS", finance_topics),
+        ):
             article = collect_articles.parse_crossref_item(record)
 
         self.assertIsNotNone(article)
