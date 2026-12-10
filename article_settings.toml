@@ -196,7 +196,7 @@ Keep the response under 500 words. Cite factual claims with web citations. Do no
     "generative ai for teachers", "create learning materials",
     "ai classroom resources", "ai tutor", "intelligent tutoring",
 ]
-"Student Activities and Assessment" = [
+"Student Activities and Assessment Coding" = [
     "school students", "school children", "student activities",
     "classroom activities", "coding games", "coding quiz",
     "programming quiz", "formative assessment", "student assessment",
@@ -211,10 +211,7 @@ Keep the response under 500 words. Cite factual claims with web citations. Do no
     "ai in education", "ai literacy", "large language models",
     "responsible ai", "ai-powered learning",
 ]
-"Teaching and Learning Analytics" = [
-    "learning analytics", "teaching analytics", "educational data mining",
-    "student data", "learning data", "adaptive learning",
-]
+
 "Digital Pedagogy" = [
     "digital pedagogy", "teacher professional development",
     "educational technology", "digital learning", "personalised learning",

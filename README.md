@@ -4,14 +4,17 @@
 # Publish with GitHub Pages
 To publish the website, enable GitHub Pages for the repository using the `main` branch and root folder.
 
-# project as a `data-driven` template : Adapting the template to another subject
-change the `Search_queries`, `Topic_keywords`, and region in `scripts/collect_articles.py` to adapt the template to a different subject. 
+# Data Driven Project Template : Adapting to another subject
+Edit [`article_settings.toml`](article_settings.toml) to adapt the collector. Search queries are generated from `topic_keywords`; there is no separate `SEARCH_QUERIES` list.
 
-1. Replace `SEARCH_QUERIES` with common topic searches.
-2. Change `TOPIC_KEYWORDS` to represent the new subject's categories.
-3. Update `COUNTRY_NAMES` in the collector and `countryNames` in the browser if different country labels are needed. Discovery should remain based on the common searches.
-4. Update the site copy in `header.html`, `footer.html`, and `index.html`.
-5. Adjust `SITE_URL` for the deployment URL.
+1. Replace the categories and phrases under `[topic_keywords]`. They drive search, filtering, and article labels.
+2. Update `[content]`, `[summary].prompt`, and `[digest].prompt` for the new audience and subject.
+3. Adjust `[topic_search]` and `[collection]` to tune Nepal search breadth, article limits, lookback, and request pacing.
+4. To change region labels, update `REGIONS` and country detection in the collector, the region configuration in `assets/js/app.js`, and the tabs in `index.html`.
+5. Update site copy in `header.html`, `footer.html`, and `index.html`.
+6. Set `[site].url` for the deployment URL. `SITE_URL` in the environment overrides this value.
+
+The GitHub workflow does not need changes for topic or prompt edits. Keep API keys in GitHub Secrets or local environment variables, never in the TOML file.
 
 The front end is `data-driven`.
 
@@ -27,7 +30,7 @@ In GitHub, go to **Actions → Collect education articles → Run workflow**. Le
 ## Architecture
 * Separated presentation from collection: index.html, styles.css, and app.js render data; header.html and footer.html load as separate fragments. The Python collector no longer generates or edits the page.
 * Added four region tabs, scoped search, article-type labels, collection dates, and gist controls that appear only when a summary exists.
-- Updated collect_articles.py to gather web articles through Google News RSS and research records through Crossref, assign regions, write JSON and RSS, and make Gemini summaries opt-in. Summaries are limited to the newest two articles per region.
+- Updated collect_articles.py to gather web articles through Google News RSS and research records through Crossref, match topic phrases, assign regions, write JSON and RSS, and make Gemini summaries opt-in. Summary eligibility is configured in article_settings.toml.
 - Added feed.xml and updated the workflow to stage only the article data and feed—not the manually maintained templates—in cs-education-digest.yml.
 
 ```text
@@ -36,7 +39,7 @@ In GitHub, go to **Actions → Collect education articles → Run workflow**. Le
                                   v
                     scripts/collect_articles.py
                     - Search Google News RSS and Crossref
-                    - Score and region-tag results
+                    - Match configured topic phrases and region-tag results
                     - Optional Gemini gists
                     - Write article data and RSS
                     - Optional OpenAI web-search education digest
@@ -63,7 +66,8 @@ In GitHub, go to **Actions → Collect education articles → Run workflow**. Le
 
 | File/folder | Responsibility | Changed by Actions? |
 |---|---|---|
-| `scripts/collect_articles.py` | Search Google News and Crossref, relevance scoring, region/type labels, optional Gemini summaries, JSON and RSS output | No |
+| `article_settings.toml` | User-editable topics, prompts, model defaults, collection limits, and search settings | No |
+| `scripts/collect_articles.py` | Search Google News and Crossref, topic matching, region/type labels, optional AI features, JSON and RSS output | No |
 | `data/articles.json` | Collected article records consumed by the website | **Yes** |
 | `data/ai_education_digest.json` | Optional OpenAI web-search education digest and citations | Yes, with manual run |
 | `feed.xml` | Public RSS 2.0 feed generated | **Yes** |
@@ -78,35 +82,26 @@ The workflow has a collection job that publishes `data/articles.json` and `feed.
 
 ## Article collection settings
 
-Edit the clearly marked settings near the top of [`scripts/collect_articles.py`](scripts/collect_articles.py):
+Edit [`article_settings.toml`](article_settings.toml) for persistent collector defaults. API keys and workflow feature flags remain environment-controlled.
 
 | Setting | Purpose |
 |---|---|
-| `GEMINI_MODEL` | Gemini model name; may also be overridden with the `GEMINI_MODEL` environment variable. |
-| `GENERATE_SUMMARIES` | Defaults to `false`; the workflow's manual-run checkbox enables it for that run only. |
-| `SUMMARY_AUDIENCE` | Audience/topic phrase included in the optional Gemini gist prompt; override through the environment when adapting the template. |
-| `MAX_GLOBAL_ARTICLES` | Maximum number of Global articles retained. Default: 40. |
-| `REGIONAL_ARTICLE_TARGET` | Maximum number of Regional articles retained per tab.  |
-| `OLDER_ARTICLE_LIMIT_DAYS` | Older items are retained only up to this age. |
-| `MAX_SUMMARIES_PER_REGION` | Maximum number of newest records eligible for gist summaries in each  Region. Default: 2. |
-| `OPENAI_DIGEST_MODEL` | OpenAI model used for the optional web-search education digest. Default: `gpt-4.1-mini`. |
-| `GENERATE_OPENAI_DIGEST` | Defaults to `false`; explicitly enables generation of the separate OpenAI education digest. |
-| `OPENAI_DIGEST_MAX_WORDS` | Maximum word count for the digest body. Source URLs are stored separately and do not count toward this limit. Default: 500. |
-| `MAX_ARTICLE_TEXT_CHARS` | Upper bound on publisher text sent to Gemini. Default: 3,500 characters. |
-| `SECONDS_BETWEEN_SEARCH_CALLS` | Delay between Crossref API queries. |
-| `SECONDS_BETWEEN_GEMINI_CALLS` | Delay between summary requests. |
-| `SITE_URL` | Base site URL included in the RSS channel; defaults to this repository's GitHub Pages URL. Override with the `SITE_URL` environment variable for a custom domain. |
-| `SEARCH_QUERIES` | The shared subject searches sent to Google News RSS and Crossref. |
-| `TOPIC_KEYWORDS` | Relevance scoring and topic labels; these are not search queries. |
-| `REGIONS` | Region labels used when selecting the newest summary-eligible records. |
+| `[topic_keywords]` | Category names and phrases used to generate searches, filter matches, and label articles. |
+| `[summary].prompt` | Gemini gist prompt; supports `{audience}`, `{title}`, and `{source_text}`. |
+| `[digest].prompt` | OpenAI web-search prompt; supports `{digest_subject}`. |
+| `[content]` | Summary audience and digest subject. |
+| `[models]` | Default Gemini and OpenAI model names. `GEMINI_MODEL` and `OPENAI_DIGEST_MODEL` environment variables override them. |
+| `[collection]` | Article caps, lookback period, summary eligibility, text limit, and request delays. |
+| `[topic_search].nepal_keywords_per_search` | Number of topic phrases combined per Nepal-qualified Google News query. |
+| `[site].url` | Default RSS channel URL. The `SITE_URL` environment variable overrides it. |
+| `GENERATE_SUMMARIES`, `GENERATE_OPENAI_DIGEST` | Workflow-controlled feature flags; both default to `false`. |
+| `GEMINI_API_KEY`, `OPENAI_API_KEY` | API keys supplied through local environment variables or GitHub Secrets. Do not put keys in the TOML file. |
 
 ### Article collection and locations
 
-The same `SEARCH_QUERIES` are used for every search. Google News runs them through US-English and India-English editions. 
----
- The Nepal  searches use a different  threshold . News searches look back up to 365 days; relevant older results are retained. Crossref uses the common queries for scholarly publication metadata and checks author affiliations when available, requesting up to 25 records per query.
+Google News and Crossref searches are generated from the phrases under `[topic_keywords]`. Google News runs category searches through US-English and India-English editions, and runs additional Nepal-qualified queries in batches configured by `[topic_search].nepal_keywords_per_search`. The search lookback and retention limits are configured in `[collection]`.
 
-Location is an approximate signal for where computer-science education work is happening, not a verified geographic fact. The collector uses explicit country names, relevant place/institution names, recognized publication domains (including `.in`, `.np`, `.com.np`, `.us` and selected known local publishers).
+Location is an approximate signal, not a verified geographic fact. The collector uses country names, place and institution names, and recognized publisher domains. Region labels are shared with the frontend; changing them requires coordinated updates to the collector, `assets/js/app.js`, and `index.html`.
 
 Google News RSS and Crossref article collection run without an AI key. Optional article gists use Gemini and require `GEMINI_API_KEY`; the optional education digest uses OpenAI web search and requires `OPENAI_API_KEY`. 
 
@@ -120,7 +115,7 @@ Google News RSS and Crossref article collection run without an AI key. Optional 
 
 The scheduled run only collects articles and updates the RSS feed. The AI jobs run only when selected in a manual workflow dispatch. The Gemini key is only needed if you also want the separate article gists.
 
-Only the newest two articles per region are summary-eligible (up to eight articles total). Gists request 35–55 words, send at most 3,500 source characters, and cap generated output at 150 tokens. 
+The newest four articles per region are summary-eligible (up to 16 total). The gist prompt in `article_settings.toml` aims for 200–355 words and sends at most 3,500 source characters. Output is currently capped at 220 tokens, which may truncate a gist before it reaches that word count; increase `[summary].max_output_tokens` if longer gists are needed.
 
 Article collection does not require an AI key. The collection job commits the article JSON and RSS before the optional AI jobs start. Gists and the OpenAI digest each run in their own job, so one feature failing does not prevent the collection or the other feature from being committed.
 
@@ -232,7 +227,7 @@ Layout and component rules are grouped by page area in the same stylesheet (head
 | `publisher`, `author` | Publisher and author, where available |
 | `published`, `year`, `first_seen`, `collected_at` | Publication date, year, first discovery date, and latest collection run date |
 | `description` | Short source description from the feed |
-| `score`, `categories` | Phrase-based relevance score and topic labels |
+| `categories` | Topic labels matched from the configured topic phrases |
 | `region` | `Global`, `USA`, `India`, or `Nepal` |
 | `source`, `content_type` | Discovery source (`Google News` or `Crossref`) and UI type label |
 | `summary`, `summary_status` | Optional gist and its status (`pending`, `ok`, `error`, or `not_requested`) |
