@@ -5,11 +5,11 @@
 To publish the website, enable GitHub Pages for the repository using the `main` branch and root folder.
 
 # Data Driven Project Template : Adapting to another subject
-Edit [`article_settings.toml`](article_settings.toml) to adapt the collector. Search queries are generated from `topic_keywords`; there is no separate `SEARCH_QUERIES` list.
+Edit [`article_settings.toml`](article_settings.toml) to adapt the collector. Search queries are generated from `topic_keywords`.
 
 1. Replace the categories and phrases under `[topic_keywords]`. They drive search, filtering, and article labels.
 2. Update `[content]`, `[summary].prompt`, and `[digest].prompt` for the new audience and subject.
-3. Adjust `[topic_search]` and `[collection]` to tune Nepal search breadth, article limits, lookback, and request pacing.
+3. Adjust `[topic_search]` and `[collection]` to tune Nepal search breadth, article.
 4. To change region labels, update `REGIONS` and country detection in the collector, the region configuration in `assets/js/app.js`, and the tabs in `index.html`.
 5. Update site copy in `header.html`, `footer.html`, and `index.html`.
 6. Set `[site].url` for the deployment URL. `SITE_URL` in the environment overrides this value.
@@ -21,11 +21,11 @@ The front end is `data-driven`.
 
 ## Workflow Github
 
-Article collection is already automatic when you manually run the workflow—you don’t need to select a separate option.
+Article collection is already automatic on every Page Deployment.
 
-In GitHub, go to **Actions → Collect education articles → Run workflow**. Leave both optional inputs unchecked to collect articles and update the RSS feed only. Select **Generate an OpenAI web-search education digest with source links** to refresh the AI Education Digest tab. Add the `OPENAI_API_KEY` repository secret first; the key is used only by the manual digest job. Select **Use Gemini for short summaries** only if you also want the separate article gists.
-
-
+- In GitHub, go to **Actions → Collect education articles → Run workflow**. Leave both optional inputs unchecked to collect articles and update the RSS feed only. 
+- Select **Generate an OpenAI web-search education digest with source links** to refresh the AI Education Digest tab. Add the `OPENAI_API_KEY` repository secret first; the key is used only by the manual digest job. 
+- Select **Use Gemini for short summaries** only if you also want the separate article gists.
 
 ## Architecture
 * Separated presentation from collection: index.html, styles.css, and app.js render data; header.html and footer.html load as separate fragments. The Python collector no longer generates or edits the page.
